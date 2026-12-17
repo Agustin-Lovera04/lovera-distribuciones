@@ -8,6 +8,7 @@ export const categories = [
   { id: "sc-johnson", label: "Off!, Raid y limpieza" },
   { id: "nivea", label: "Nivea" },
   { id: "bebidas", label: "Bebidas" },
+  { id: "almacen", label: "Almacén", note: "Aceites, yerbas y granolas" },
 ];
 
 // Tipos de bebida. ► PARA AGREGAR UNO NUEVO: sumá una línea acá y listo
