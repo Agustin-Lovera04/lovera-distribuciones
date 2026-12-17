@@ -1,0 +1,16 @@
+.trade { padding: 56px 0 72px; overflow: hidden; background: var(--night); background-image: var(--spotlight); color: var(--cream); }
+.trade h2 { line-height: 1.02; }
+.trade__text p { max-width: 430px; margin: 20px 0 24px; }
+.trade__stage { position: relative; width: 100%; max-width: 400px; height: 330px; margin: 48px auto 0; }
+.trade__item { position: absolute; }
+.trade__item img { display: block; width: auto; max-width: none; height: 100%; }
+.trade__item .trade__reflection { position: absolute; top: 100%; left: 0; opacity: 0.3; transform: scaleY(-1); -webkit-mask-image: linear-gradient(transparent 70%, #000); mask-image: linear-gradient(transparent 70%, #000); }
+
+@media (min-width: 1000px) {
+  .trade { padding: 90px 0 130px; }
+  .trade__inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+  .trade__text { width: 40%; }
+  .trade__text p { font-size: 21px; }
+  .trade__stage { flex: none; width: 53%; max-width: 700px; height: 560px; margin: 0; }
+}
+@media (min-width: 1000px) and (max-width: 1300px) { .trade__stage { height: 440px; } }

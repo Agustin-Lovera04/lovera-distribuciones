@@ -1,0 +1,26 @@
+.season { position: relative; height: 470px; overflow: hidden; }
+.season h2 { position: absolute; z-index: 2; left: var(--margin); top: 32px; width: 340px; }
+.season__image { position: absolute; }
+.season__image img { display: block; width: auto; max-width: none; }
+.season__foot { position: absolute; z-index: 3; left: var(--margin); bottom: 28px; width: 180px; font-weight: 600; }
+
+.season--day { background: radial-gradient(circle at 60% 62%, #fff0bd, #ffc75a 26%, #f0892b 58%, #cf5a17); color: #3a1503; }
+.season--day .button { background: #3a1503; border-color: #3a1503; color: #fff; }
+.season--day .season__image { left: 55%; top: 140px; }
+.season--day img { height: 400px; transform: rotate(9deg); filter: drop-shadow(0 30px 40px rgba(122, 45, 0, 0.6)); }
+
+.season--night { background: radial-gradient(circle at 60% 60%, #1f5a52, #0d302f 40%, #04100f 88%); color: var(--cream); }
+.season--night .button { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+.season--night .season__image { left: 52%; top: 200px; }
+.season--night img { height: 330px; transform: rotate(-8deg); filter: drop-shadow(0 30px 50px #000); }
+
+@media (min-width: 900px) {
+  .day-night { display: flex; }
+  .season { flex: 1; height: 800px; }
+  .season h2 { top: 56px; width: 90%; max-width: 560px; }
+  .season__foot { bottom: 56px; width: 200px; font-size: 19px; }
+  .season--day .season__image { left: 51%; top: 230px; }
+  .season--day img { height: 640px; }
+  .season--night .season__image { left: 51%; top: 350px; }
+  .season--night img { height: 560px; }
+}

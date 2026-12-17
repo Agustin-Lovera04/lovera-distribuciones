@@ -35,12 +35,10 @@ export default function CookieBanner() {
     >
       <div className="cookie-banner__content">
         <div className="cookie-banner__text">
-          <h2 className="cookie-banner__title">Tu privacidad nos importa</h2>
+          <h2 className="cookie-banner__title">Aviso de privacidad</h2>
 
           <p>
-            Utilizamos almacenamiento local para recordar tu elección sobre este
-            aviso. Para más información sobre el tratamiento de datos, consultá
-            nuestra política de privacidad.
+            Guardamos tu pedido y esta elección en tu navegador, para que no los pierdas.
           </p>
 
           <Link className="cookie-banner__link" to="/privacidad">

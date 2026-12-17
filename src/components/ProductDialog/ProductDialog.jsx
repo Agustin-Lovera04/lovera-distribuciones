@@ -1,0 +1,47 @@
+import { useEffect, useRef } from 'react'
+import Quantity from '../Quantity.jsx'
+import { CloseIcon } from '../Icons/Icons.jsx'
+import { formatPrice } from '../../utils/formatPrice.js'
+import { assetUrl } from '../../utils/assetUrl.js'
+import { getBulk, getDescription } from '../../utils/bulk.js'
+import './productDialog.css'
+
+// Detalle del producto: foto grande y descripción completa.
+export default function ProductDialog({ product, onClose }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    ref.current.showModal()
+  }, [])
+
+  const bulk = getBulk(product)
+  const description = getDescription(product)
+  const soldOut = product.available === false || !product.price
+
+  return (
+    <dialog
+      ref={ref}
+      className="detail"
+      aria-labelledby="detail-title"
+      onClose={onClose}
+      onClick={(e) => e.target === ref.current && ref.current.close()}
+    >
+      <div className="detail__inner">
+        <button type="button" className="icon-button detail__close" onClick={() => ref.current.close()} aria-label="Cerrar">
+          <CloseIcon />
+        </button>
+        <img src={assetUrl(product.image)} alt={product.name} />
+        <div className="detail__body">
+          <h2 id="detail-title">{product.name}</h2>
+          <p className="detail__price">{soldOut ? 'Sin stock' : formatPrice(product.price)}</p>
+          {bulk && (
+            <p className="card__bulk">
+              {formatPrice(bulk.price)} c/u llevando {bulk.qty}
+            </p>
+          )}
+          {description && <p className="detail__text">{description}</p>}
+          <Quantity product={product} />
+        </div>
+      </div>
+    </dialog>
+  )
+}

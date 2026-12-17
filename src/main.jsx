@@ -2,7 +2,7 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
 // Tipografías incluidas en el sitio (no se piden a Google)
-import '@fontsource-variable/newsreader'
+import '@fontsource/league-gothic'
 import '@fontsource-variable/hanken-grotesk'
 // Animaciones de entrada
 import 'aos/dist/aos.css'

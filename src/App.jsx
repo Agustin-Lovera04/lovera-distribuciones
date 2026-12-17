@@ -8,6 +8,7 @@ import Home from './pages/Home.jsx'
 import Privacidad from './pages/Privacidad.jsx'
 import Terminos from './pages/Terminos.jsx'
 import NotFound from './pages/NotFound.jsx'
+import { SearchProvider } from './context/SearchContext.jsx'
 import CookieBanner from './components/CookieBanner/CookieBanner.jsx'
 
 function ScrollToTop() {
@@ -25,6 +26,7 @@ export default function App() {
   }, [])
 
   return (
+    <SearchProvider>
     <div className="app-shell">
       <ScrollToTop />
       <Header />
@@ -40,5 +42,6 @@ export default function App() {
       <OrderBar />
       <CookieBanner/>
     </div>
+    </SearchProvider>
   )
 }

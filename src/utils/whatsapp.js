@@ -32,3 +32,8 @@ export function buildWhatsAppOrderLink(cartItems) {
 
   return `https://wa.me/${business.whatsappNumber}?text=${encoded}`
 }
+
+// Link de WhatsApp con un mensaje ya escrito.
+export function waLink(message) {
+  return `https://wa.me/${business.whatsappNumber}?text=${encodeURIComponent(message)}`
+}

@@ -9,7 +9,7 @@ export default function SearchBar({
   onSubmit,
   id = 'buscador',
   label = 'Buscar productos por nombre',
-  placeholder = 'Buscar producto por nombre',
+  placeholder = 'Buscar producto',
 }) {
   return (
     <form
@@ -17,7 +17,7 @@ export default function SearchBar({
       role="search"
       onSubmit={(e) => {
         e.preventDefault()
-        if (onSubmit) onSubmit()
+        if (onSubmit) onSubmit(e)
       }}
     >
       <label htmlFor={id} className="visually-hidden">{label}</label>

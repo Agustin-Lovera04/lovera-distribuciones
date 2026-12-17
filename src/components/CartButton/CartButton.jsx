@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react'
 import { useCart } from '../../context/CartContext.jsx'
 import CartDrawer from '../Cart/CartDrawer.jsx'
-import { CartIcon } from '../Icons/Icons.jsx'
 import './cartButton.css'
 
 export default function CartButton() {
@@ -31,13 +30,8 @@ export default function CartButton() {
         aria-expanded={open}
         aria-label={label}
       >
-        <CartIcon size={26} />
-        {totalItems > 0 && (
-          // key = cantidad: el número "salta" cada vez que cambia
-          <span key={totalItems} className="cart-button__badge" aria-hidden="true">
-            {totalItems}
-          </span>
-        )}
+        <span className="cart-button__long">Tu pedido</span>
+        <span className="cart-button__short">Pedido</span> ({totalItems})
       </button>
       {open && <CartDrawer onClose={close} />}
     </>

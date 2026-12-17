@@ -11,29 +11,15 @@ export default function Footer() {
     <footer className="site-footer is-dark" id="contacto">
       <div className="container">
         <div className="site-footer__top">
-          <h2 className="site-footer__title" data-aos="fade-up">Escribinos</h2>
-          <div className="site-footer__links" data-aos="fade-up" data-aos-delay="100">
-            <a
-              href={`https://wa.me/${waDigits}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp (se abre en una pestaña nueva)"
-            >
-              WhatsApp
+          <img className="site-footer__logo" src={logoGold} alt="" width="1692" height="808" loading="lazy" />
+          <div className="site-footer__links">
+            <a href={`https://wa.me/${waDigits}`} target="_blank" rel="noopener noreferrer">
+              WhatsApp 342 407-6088
             </a>
-            <a
-              href={business.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Instagram ${business.instagramHandle} (se abre en una pestaña nueva)`}
-            >
-              Instagram
+            <a href={business.instagram} target="_blank" rel="noopener noreferrer">
+              {business.instagramHandle}
             </a>
           </div>
-        </div>
-
-        <div data-aos="fade-up" data-aos-delay="200">
-          <img className="site-footer__logo" src={logoGold} alt="" width="1692" height="808" />
         </div>
 
         <div className="site-footer__legal">

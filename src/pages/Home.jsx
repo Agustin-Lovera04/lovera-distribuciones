@@ -1,129 +1,119 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { products } from '../data/products.js'
-import { business } from '../config/business.js'
-import logoGold from '../assets/logo-gold.png'
-import SearchBar from '../components/SearchBar/SearchBar.jsx'
-import CategoryFilter from '../components/CategoryFilter/CategoryFilter.jsx'
-import BrandWall from '../components/BrandWall/BrandWall.jsx'
-import Featured from '../components/Featured/Featured.jsx'
-import HeroStage from '../components/HeroStage/HeroStage.jsx'
-import ProductGrid from '../components/ProductGrid/ProductGrid.jsx'
-import { useGoToSection } from '../hooks/useGoToSection.js'
+import { categories } from '../data/categories.js'
+import Hero from '../components/Hero/Hero.jsx'
+import PromoExclusiva from '../components/PromoExclusiva/PromoExclusiva.jsx'
+import DayNight from '../components/DayNight/DayNight.jsx'
+import Trade from '../components/Trade/Trade.jsx'
+import ProductCard from '../components/ProductCard/ProductCard.jsx'
+import ProductDialog from '../components/ProductDialog/ProductDialog.jsx'
+import Catalog from '../components/Catalog/Catalog.jsx'
+import { useSearch } from '../context/SearchContext.jsx'
 import { scrollToId } from '../utils/scrollTo.js'
 import { normalizeText } from '../utils/text.js'
 
-const waDigits = String(business.whatsappNumber).replace(/\D/g, '')
+// Orden del catálogo: por rubro (según categories.js), primero los marcados
+// con featured: true, y al final lo que no tiene stock.
+const rank = (p) => (p.available === false ? 1000 : 0) + categories.findIndex((c) => c.id === p.category) * 10 + (p.featured ? 0 : 1)
+const ordered = [...products].sort((a, b) => rank(a) - rank(b))
+
+// "Lo que más sale": los productos con featured: true en products.js (hasta 8).
+const best = ordered.filter((p) => p.featured && p.available !== false).slice(0, 8)
 
 export default function Home() {
-  const goTo = useGoToSection()
-  const [search, setSearch] = useState('')
+  const { search, setSearch } = useSearch()
   const [category, setCategory] = useState(null)
   const [subcategory, setSubcategory] = useState(null)
+  const [sort, setSort] = useState('')
+  const [open, setOpen] = useState(null) // producto abierto en detalle
 
-  const filtered = useMemo(() => {
-    const term = normalizeText(search.trim())
-    return products.filter((p) => {
-      const matchesCategory = category ? p.category === category : true
-      const matchesSub = subcategory ? p.subcategory === subcategory : true
-      const matchesSearch = term ? normalizeText(p.name).includes(term) : true
-      return matchesCategory && matchesSub && matchesSearch
+  const visible = useMemo(() => {
+    const words = normalizeText(search).split(/\s+/).filter(Boolean)
+    const list = ordered.filter((p) => {
+      // Al buscar por nombre se busca en todo el catálogo.
+      if (words.length > 0) {
+        const text = normalizeText(`${p.name} ${p.category} ${p.subcategory || ''}`)
+        return words.every((w) => text.includes(w))
+      }
+      return (!category || p.category === category) && (!subcategory || p.subcategory === subcategory)
     })
-  }, [search, category, subcategory])
+    if (!sort) return list
+    const price = (p) => (p.available === false || !p.price ? Infinity : p.price)
+    return [...list].sort((a, b) => {
+      if (price(a) === price(b)) return 0
+      if (price(a) === Infinity) return 1
+      if (price(b) === Infinity) return -1
+      return sort === 'asc' ? price(a) - price(b) : price(b) - price(a)
+    })
+  }, [search, category, subcategory, sort])
 
-  const featured = useMemo(
-    () => products.filter((p) => p.featured && p.available !== false).slice(0, 5),
-    []
-  )
+  // Al empezar a escribir en el buscador, baja al catálogo para ver los resultados.
+  const searching = search.trim() !== ''
+  useEffect(() => {
+    if (searching) scrollToId('catalogo')
+  }, [searching])
 
   function changeCategory(id) {
+    setSearch('')
     setCategory(id)
     setSubcategory(null)
   }
 
-  function resetFilters() {
-    setSearch('')
-    setCategory(null)
-    setSubcategory(null)
-  }
-
-  function selectFromWall(id, sub) {
-    setSearch('')
-    setCategory(id)
-    setSubcategory(sub || null)
-    setTimeout(() => scrollToId('catalogo'), 40) // tras aplicar el filtro
+  function searchFor(text) {
+    setSearch(text)
+    scrollToId('catalogo')
   }
 
   return (
     <>
-      {/* ---------- PRIMERA PANTALLA ----------
-          Dos bloques independientes: texto (izquierda) e imágenes (derecha).
-          Las imágenes se configuran en src/config/hero.js */}
-      <section className="hero is-dark" aria-labelledby="hero-title">
-        <div className="hero__text">
-          <h1 className="hero__logo" id="hero-title">
-            <img src={logoGold} alt="Lovera Distribuciones" width="1692" height="808" />
-          </h1>
-          <div className="hero__meta" data-aos="fade-up" data-aos-delay="300">
-            <p>Distribuidora en Santa Fe: bebidas, cuidado personal, limpieza y snacks.</p>
-            <a className="button button--gold" href="#/" onClick={goTo('catalogo')}>
-              Ver catálogo
-            </a>
-          </div>
-        </div>
-        <HeroStage />
+      <Hero onCatalog={() => scrollToId('catalogo')} />
+      <PromoExclusiva />
+
+      <section className="steps" id="como-pedir" aria-label="Cómo pedir">
+        <ol className="container steps__list">
+          <li>
+            <strong>Elegís</strong>
+            Precios a la vista, por unidad o por caja.
+          </li>
+          <li>
+            <strong>Pedís por WhatsApp</strong>
+            El mensaje se arma solo. No pagás en la web.
+          </li>
+          <li>
+            <strong>Coordinamos</strong>
+            Confirmamos stock, pago y entrega.
+          </li>
+        </ol>
       </section>
 
-      <BrandWall
+      <section className="best container" aria-labelledby="best-title">
+        <h2 id="best-title">Lo que más sale</h2>
+        <ul className="grid">
+          {best.map((product) => (
+            <li key={product.id}>
+              <ProductCard product={product} onOpen={setOpen} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <Catalog
+        products={visible}
         search={search}
-        onSearchChange={setSearch}
-        onSearchSubmit={() => scrollToId('catalogo')}
-        onSelect={selectFromWall}
+        category={search.trim() ? null : category}
+        subcategory={subcategory}
+        sort={sort}
+        onCategory={changeCategory}
+        onSubcategory={setSubcategory}
+        onSort={setSort}
+        onReset={() => changeCategory(null)}
+        onOpen={setOpen}
       />
 
-      <Featured products={featured} />
+      <DayNight onSearch={searchFor} />
+      <Trade />
 
-      <section className="container catalog" id="catalogo" aria-labelledby="catalog-title">
-        <h2 className="catalog__title" id="catalog-title" data-aos="fade-up">
-          Catálogo
-        </h2>
-
-        {products.length === 0 ? (
-          <div className="catalog__empty" data-aos="fade-up" data-aos-delay="100">
-            <p>Estamos actualizando el catálogo. Escribinos por WhatsApp y te pasamos la lista de productos.</p>
-            <a className="button" href={`https://wa.me/${waDigits}`} target="_blank" rel="noopener noreferrer">
-              Escribir por WhatsApp
-            </a>
-          </div>
-        ) : (
-          <div className="catalog__layout">
-            <aside className="catalog__aside" aria-label="Buscar y filtrar">
-              <SearchBar value={search} onChange={setSearch} />
-              <CategoryFilter
-                active={category}
-                onChange={changeCategory}
-                activeSub={subcategory}
-                onSubChange={setSubcategory}
-              />
-            </aside>
-            <ProductGrid products={filtered} onReset={resetFilters} />
-          </div>
-        )}
-      </section>
-
-      <section className="howto" id="como-pedir" aria-labelledby="howto-title">
-        <div className="container howto__inner">
-          <h2 className="howto__title" id="howto-title" data-aos="fade-up">
-            Cómo pedir
-          </h2>
-          <ol className="howto__list">
-            <li data-aos="fade-up" data-aos-delay="100">Elegís lo que necesitás del catálogo.</li>
-            <li data-aos="fade-up" data-aos-delay="200">Ajustás las cantidades en tu pedido.</li>
-            <li data-aos="fade-up" data-aos-delay="300">
-              Lo enviás por WhatsApp y te confirmamos precio, stock y entrega.
-            </li>
-          </ol>
-        </div>
-      </section>
+      {open && <ProductDialog product={open} onClose={() => setOpen(null)} />}
     </>
   )
 }

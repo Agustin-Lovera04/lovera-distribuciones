@@ -1,13 +1,13 @@
 export const products = [
        {
     id: "Promo1", // único, sin espacios, no lo cambies después
-    name: "PROMO EXCLUSIVA. - Promo semanal",
-    category: "bebeidas", // bebidas | powerful | croppers | nivea | sc-johnson
-    subcategory: "", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11999, // solo número, sin $ ni puntos
+    name: "PACK x4 Terra Andina Malbec - Promo semanal",
+    category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
+    subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
+    price: 14600, // solo número, sin $ ni puntos
     image: "/products/TerraAndina.jpeg",
     description:
-      "Doña Paula Terra Andina - Pack de 3u. $3.999 c/u",
+      "Doña Paula Terra Andina Malbec 750ml - Pack de 4 u. $3.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   }, 
@@ -16,10 +16,10 @@ export const products = [
     name: "PACK DE 3u. - Promo semanal",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11999, // solo número, sin $ ni puntos
+    price: 12500, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
     description:
-      "Body Milk Nutritiva Piel Extra Seca 125ml -  Pack de 3u. $3.999 c/u",
+      "Body Milk Nutritiva Piel Extra Seca 125ml - Pack de 3u. $4.167 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
@@ -36,11 +36,22 @@ export const products = [
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
   {
+    id: "Promo4",
+    name: "PACK x2 Croft Twist - Promo semanal",
+    category: "bebidas",
+    subcategory: "aperitivos",
+    price: 20700,
+    image: "/products/CroftTwist.jpg",
+    description: "Croft Twist 750ml - Pack de 2 u. $10.350 c/u",
+    available: true,
+    featured: true,
+  },
+  {
     id: "3150", // único, sin espacios, no lo cambies después
     name: "Sir Edward's 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 24900, // solo número, sin $ ni puntos
+    price: 26000, // solo número, sin $ ni puntos
     image: "/products/SirEdward700.png",
     description:
       " whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
@@ -52,7 +63,7 @@ export const products = [
     name: "Sir Edward's 2000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 60850, // solo número, sin $ ni puntos
+    price: 63300, // solo número, sin $ ni puntos
     image: "/products/SirEdward700.png",
     description:
       " whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
@@ -64,7 +75,7 @@ export const products = [
     name: "Jura Bourbon Cask 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 127900, // solo número, sin $ ni puntos
+    price: 133000, // solo número, sin $ ni puntos
     image: "/products/JuraCask.jpg",
     description:
       "whisky escocés single malt originario de la remota isla de Jura, caracterizado por un perfil suave, fresco, frutado y equilibrado.",
@@ -76,7 +87,7 @@ export const products = [
     name: "Jura 12 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 179500, // solo número, sin $ ni puntos
+    price: 186800, // solo número, sin $ ni puntos
     image: "/products/Jura12a.jpg",
     description:
       "whisky escocés de malta (single malt) elaborado en la remota isla de Jura, Escocia, reconocido por su perfil equilibrado entre dulzor, fruta y un sutil toque ahumado y marino. Madurado durante 12 años.",
@@ -88,7 +99,7 @@ export const products = [
     name: "Jura 18 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 374600, // solo número, sin $ ni puntos
+    price: 389100, // solo número, sin $ ni puntos
     image: "/products/Jura18a.jpg",
     description:
       "Madura durante 18 años en barricas de roble blanco americano que previamente contuvieron bourbon, y luego recibe un acabado especial en barricas de vino tinto Premier Grand Cru Classé de Burdeos (Francia).",
@@ -100,7 +111,7 @@ export const products = [
     name: "The Dalmore 12 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 242800, // solo número, sin $ ni puntos
+    price: 256100, // solo número, sin $ ni puntos
     image: "/products/Dalmore12a.jpg",
     description:
       "Una obra maestra de las Highlands escocesas, reconocida mundialmente por su elegancia, complejidad y su característico emblema del ciervo de 12 puntas (símbolo del clan Mackenzie). Madurado 9 años en roble blanco y 3 en exclusivas barricas de jerez Matusalem Oloroso de 30 años.",
@@ -112,7 +123,7 @@ export const products = [
     name: "The Dalmore 15 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 534900, // solo número, sin $ ni puntos
+    price: 556500, // solo número, sin $ ni puntos
     image: "/products/Dalmore15a.jpg",
     description:
       "Añejado primero en roble de bourbon y luego terminado en tres estilos diferentes de Jerez (Apostoles, Amoroso y Matusalem Oloroso). Es mucho más untuoso, denso y complejo, con notas marcadas de mermelada de naranja, canela, clavo de olor y fruta navideña.",
@@ -124,7 +135,7 @@ export const products = [
     name: "The Dalmore 18 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 1200000, // solo número, sin $ ni puntos
+    price: 1280400, // solo número, sin $ ni puntos
     image: "/products/Dalmore18a.jpg",
     description:
       "Una obra maestra de maduración prolongada. Pasa 14 años en roble americano y 4 años finales en botas de Jerez Matusalem Oloroso de 30 años. Ofrece una profundidad sublime con recuerdos de chocolate amargo, café espresso, regaliz y cítricos maduros. Un whisky de colección y alta gama.",
@@ -136,7 +147,7 @@ export const products = [
     name: "Bruichladdich Classic Laddie 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 117500, // solo número, sin $ ni puntos
+    price: 122400, // solo número, sin $ ni puntos
     image: "/products/BruichladdichClassic.jpg",
     description:
       "Whiskies artesanales puros de la mítica isla de Islay, sin filtrado en frío ni colorantes. Desde la elegancia floral y costera hasta la potencia intensamente ahumada de la turba.",
@@ -148,7 +159,7 @@ export const products = [
     name: "Glen Moray Classic Sherry Cask 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 82500, // solo número, sin $ ni puntos
+    price: 85400, // solo número, sin $ ni puntos
     image: "/products/GlenMoraySherry.jpg",
     description:
       "Solo los mejores barriles de jerez Oloroso se utilizan para madurar este extraordinario single malt. La inconfundible vainilla y el roble del Elgin Classic aún son evidentes pero, se amalgaman con vibrantes sabores de frutos secos y notas terrosas provenientes de su paso por barricas ex-jerez, logrando así un whisky multifacético.",
@@ -160,7 +171,7 @@ export const products = [
     name: "Glen Moray Heritage 12 Años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 143000, // solo número, sin $ ni puntos
+    price: 148800, // solo número, sin $ ni puntos
     image: "/products/GlenMoray12a.jpg",
     description:
       "Whisky escocés de malta única (single malt) procedente de la región de Speyside, añejado en barricas de roble americano ex-bourbon.",
@@ -172,7 +183,7 @@ export const products = [
     name: "Glen Moray Heritage 15 Años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 205000, // solo número, sin $ ni puntos
+    price: 219200, // solo número, sin $ ni puntos
     image: "/products/GlenMoray15a.jpg",
     description:
       "Whisky escocés de malta (Single Malt Scotch Whisky) originario de la región de Speyside, añejado durante 15 años en una combinación de barricas de roble americano y barricas de jerez (sherry)",
@@ -184,7 +195,7 @@ export const products = [
     name: "Glen Moray Heritage 18 Años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 420000, // solo número, sin $ ni puntos
+    price: 439200, // solo número, sin $ ni puntos
     image: "/products/GlenMoray18a.jpg",
     description:
       "Whisky escocés de pura malta (single malt) de Speyside, añejado íntegramente durante 18 años en barricas de roble americano de primer uso",
@@ -196,7 +207,7 @@ export const products = [
     name: "Chivas Regal 12 years old 1000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 79999, // solo número, sin $ ni puntos
+    price: 92600, // solo número, sin $ ni puntos
     image: "/products/Chivas1lt.jpg",
     description:
       "Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
@@ -208,7 +219,7 @@ export const products = [
     name: "Chivas Regal 12 years old 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 52000, // solo número, sin $ ni puntos
+    price: 54400, // solo número, sin $ ni puntos
     image: "/products/Chivas1lt.jpg",
     description:
       "Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
@@ -220,7 +231,7 @@ export const products = [
     name: "Chivas Regal Mizunara 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 104000, // solo número, sin $ ni puntos
+    price: 110700, // solo número, sin $ ni puntos
     image: "/products/ChivasMizunara.jpg",
     description:
       "Whisky escocés blended único, caracterizado por un acabado parcial en barricas de roble japonés Mizunara, una de las maderas más escasas, porosas y valoradas del mundo.",
@@ -232,7 +243,7 @@ export const products = [
     name: "Chivas Regal XV Gold 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 112000, // solo número, sin $ ni puntos
+    price: 116900, // solo número, sin $ ni puntos
     image: "/products/ChivasGold.jpg",
     description:
       "Whisky escocés blended de 15 años que destaca por su acabado selectivo en barricas que previamente contuvieron Cognac Grande Champagne.",
@@ -244,7 +255,7 @@ export const products = [
     name: "Ballantine's 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 29999, // solo número, sin $ ni puntos
+    price: 30900, // solo número, sin $ ni puntos
     image: "/products/Ballantine.jpg",
     description:
       "Ballantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
@@ -256,7 +267,7 @@ export const products = [
     name: "Ballantine's 7YO Bourbon Finish 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 41500, // solo número, sin $ ni puntos
+    price: 42600, // solo número, sin $ ni puntos
     image: "/products/Balla7Yo.png",
     description:
       "El Ballantine's 7 Años Bourbon Finish es un whisky escocés blended que combina 7 años de añejamiento en barricas de roble con un paso final por barricas de bourbonBallantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
@@ -268,7 +279,7 @@ export const products = [
     name: "Jameson 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 39500, // solo número, sin $ ni puntos
+    price: 42100, // solo número, sin $ ni puntos
     image: "/products/Jameson.jpg",
     description:
       "Whisky irlandés blend triple destilado, reconocido mundialmente por su suavidad y versatilidad",
@@ -280,7 +291,7 @@ export const products = [
     name: "Glenlivet 12 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 94300, // solo número, sin $ ni puntos
+    price: 98700, // solo número, sin $ ni puntos
     image: "/products/GlenLivet.jpg",
     description:
       "The Glenlivet 12 Años Single Malt es un referente mundial de la categoría Scotch Single Malt, considerado también como el whisky Single Malt Patrón de la región Speyside.",
@@ -292,7 +303,7 @@ export const products = [
     name: "Blenders Pride 1000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 14990, // solo número, sin $ ni puntos
+    price: 15700, // solo número, sin $ ni puntos
     image: "/products/Blenders.jpg",
     description:
       "Blend nacional de perfil suave y accesible, elaborado con una combinación de maltas escocesas añejas y alcoholes de grano locales",
@@ -304,7 +315,7 @@ export const products = [
     name: "Doble V 1000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "whisky", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 7800, // solo número, sin $ ni puntos
+    price: 8300, // solo número, sin $ ni puntos
     image: "/products/DobleV.jpg",
     description:
       "Disfruta del sabor equilibrado y la suavidad del Whisky Nacional Doble V. Una excelente opción por su gran relación calidad-precio, perfecta para compartir con amigos, armar tragos o sumar a tu barra.",
@@ -316,7 +327,7 @@ export const products = [
     name: "Corralejo Blanco 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "tequila", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 69900, // solo número, sin $ ni puntos
+    price: 74900, // solo número, sin $ ni puntos
     image: "/products/CorralejoBlanco.jpg",
     description:
       "Tequila 100% de agave, que se obtiene de la doble destilación de los mostos fermentados del agave azul Tequilana Weber. Tequila Corralejo es de sabor suave pero con un carácter fuerte, cuenta con una amplia gama de tonalidades propias de la madera del roble americano donde se reposa.",
@@ -328,7 +339,7 @@ export const products = [
     name: "Corralejo Reposado 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "tequila", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 87500, // solo número, sin $ ni puntos
+    price: 92500, // solo número, sin $ ni puntos
     image: "/products/CorralejoReposado.jpg",
     description:
       "Destilado 100% de agave azul (Tequilana Weber), originario de Pénjamo, Guanajuato, México. Se destaca por su inconfundible botella azul de vidrio soplado y un proceso de reposo de 4 meses",
@@ -340,7 +351,7 @@ export const products = [
     name: "Corralejo Añejo 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "tequila", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 113000, // solo número, sin $ ni puntos
+    price: 118900, // solo número, sin $ ni puntos
     image: "/products/CorralejoAñejo.jpg",
     description:
       "Destilado 100% de agave azul (Tequilana Weber), elaborado en la histórica Hacienda de Corralejo en Pénjamo, Guanajuato, México.",
@@ -352,7 +363,7 @@ export const products = [
     name: "Rose Strawberry Cream 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "tequila", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 51900, // solo número, sin $ ni puntos
+    price: 53600, // solo número, sin $ ni puntos
     image: "/products/RoseTequila.jpg",
     description:
       "Tequila Rose Strawberry Cream es un licor que combina crema de leche con sabor a frutillas y un toque sutil de tequila (15% ABV).",
@@ -364,7 +375,7 @@ export const products = [
     name: "Broker’s Gin 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 28900, // solo número, sin $ ni puntos
+    price: 29500, // solo número, sin $ ni puntos
     image: "/products/BrokerGin.jpg",
     description:
       "Gin inglés clásico y fresco, con enebro marcado, cítricos y especias suaves. El equilibrado ideal para un Gin Tonic perfecto o para impresionar a amantes de los cócteles de autor.  Ganador a el Mejor Gin del mundo",
@@ -376,7 +387,7 @@ export const products = [
     name: "The Botanist Islay 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 76000, // solo número, sin $ ni puntos
+    price: 79200, // solo número, sin $ ni puntos
     image: "/products/Botanistslay.jpg",
     description:
       "Ginebra seca artesanal prémium originaria de la isla de Islay, Escocia, elaborada en la destilería Bruichladdich",
@@ -388,7 +399,7 @@ export const products = [
     name: "Beefeater 1000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 32890, // solo número, sin $ ni puntos
+    price: 34300, // solo número, sin $ ni puntos
     image: "/products/Beefeater1000.jpg",
     description:
       "Beefeater London Dry Gin es una ginebra icónica de estilo London Dry, elaborada en el corazón de Londres con una receta tradicional que se mantiene desde el siglo XIX.",
@@ -400,7 +411,7 @@ export const products = [
     name: "Beefeater Blood Orange 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 32999, // solo número, sin $ ni puntos
+    price: 34300, // solo número, sin $ ni puntos
     image: "/products/BeefeaterOrange.jpg",
     description:
       "Gin elaborado mediante la fusión de cáscaras de naranja. De aroma y sabor cítrico fresco, a naranja, perfectamente armonizados con las notas clásicas de enebro y otros cítricos.",
@@ -412,7 +423,7 @@ export const products = [
     name: "Beefeater Pink 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 32999, // solo número, sin $ ni puntos
+    price: 34300, // solo número, sin $ ni puntos
     image: "/products/BeefeaterPink.jpg",
     description:
       "Ginebra rosada y vibrante que combina la receta tradicional de Beefeater London Dry con un toque natural y dulce de frutillas.",
@@ -424,7 +435,7 @@ export const products = [
     name: "Brighton 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "gin", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 12900, // solo número, sin $ ni puntos
+    price: 13900, // solo número, sin $ ni puntos
     image: "/products/Brighton.jpg",
     description:
       "Gin de origen nacional (desarrollado por Pernod Ricard Argentina) de estilo clásico, pensado como una opción equilibrada, accesible y versátil para coctelería.",
@@ -436,7 +447,7 @@ export const products = [
     name: "Santa T. Gran Reserva 5 años 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 41500, // solo número, sin $ ni puntos
+    price: 43100, // solo número, sin $ ni puntos
     image: "/products/Santa T. Gran Reserva 5 años.jpg",
     description:
       "Ron añejo venezolano de cuerpo suave, ideal para disfrutar solo, con hielo o en cócteles como el Cuba Libre",
@@ -448,7 +459,7 @@ export const products = [
     name: "Santa Teresa 1796 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 108000, // solo número, sin $ ni puntos
+    price: 114000, // solo número, sin $ ni puntos
     image: "/products/Santa Teresa 1796.jpg",
     description:
       "Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
@@ -460,7 +471,7 @@ export const products = [
     name: "Havana Club 3 Años 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 23400, // solo número, sin $ ni puntos
+    price: 24400, // solo número, sin $ ni puntos
     image: "/products/havana3a.jpg",
     description:
       "Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
@@ -472,7 +483,7 @@ export const products = [
     name: "Malibu 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 22200, // solo número, sin $ ni puntos
+    price: 23200, // solo número, sin $ ni puntos
     image: "/products/Malibu.jpg",
     description: "Licor de ron caribeño con extracto natural de coco",
     available: true, // false = muestra "Sin stock"
@@ -483,7 +494,7 @@ export const products = [
     name: "Bardinet Napoleon 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "conac", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 25900, // solo número, sin $ ni puntos
+    price: 26900, // solo número, sin $ ni puntos
     image: "/products/Bardinet.jpg",
     description:
       "Destilado francés de origen tradicional, elaborado y envejecido en barricas de roble en las cavas de Bardinet cerca de Burdeos",
@@ -495,7 +506,7 @@ export const products = [
     name: "Soberano 1000ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "conac", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 53200, // solo número, sin $ ni puntos
+    price: 55400, // solo número, sin $ ni puntos
     image: "/products/Soberano.jpg",
     description:
       "Brandy español criado por el sistema de soleras y criaderas en botas de Jerez que antes tuvieron vino. De ahí salen sus notas de pasas y madera dulce. Se toma solo, con hielo o con cola.",
@@ -507,7 +518,7 @@ export const products = [
     name: "Lepanto 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "conac", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 207000, // solo número, sin $ ni puntos
+    price: 215700, // solo número, sin $ ni puntos
     image: "/products/Lepanto.jpg",
     description:
       "Una joya única de Jerez. El Brandy Lepanto Solera Gran Reserva es el único brandy producido íntegramente en Jerez mediante doble destilación en alambiques de cobre (método Charentais) y un envejecimiento mínimo de 12 años en botas de roble americano que previamente contuvieron vino Tío Pepe.",
@@ -519,7 +530,7 @@ export const products = [
     name: "Humani Quebranta 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "pisco", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 53700, // solo número, sin $ ni puntos
+    price: 56300, // solo número, sin $ ni puntos
     image: "/products/Pisco.jpg",
     description:
       "Pisco Humani, toda la linea - Quebranta - Acholado - Italia - Torontel.",
@@ -531,7 +542,7 @@ export const products = [
     name: "Humani Mosto Verde Quebranta 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "pisco", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 67000, // solo número, sin $ ni puntos
+    price: 70400, // solo número, sin $ ni puntos
     image: "/products/Humani Mosto Verde Quebranta.jpg",
     description:
       "Destilado peruano de alta gama, elaborado en el Valle de Chincha, Ica, a partir de la fermentación interrumpida de uva Quebranta",
@@ -543,7 +554,7 @@ export const products = [
     name: "Amaretto Disaronno 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 44700, // solo número, sin $ ni puntos
+    price: 46500, // solo número, sin $ ni puntos
     image: "/products/Amaretto Disaronno.jpg",
     description:
       "El Amaretto Disaronno 700ml es el licor italiano más vendido del mundo, reconocido por su sabor agridulce a almendras y su icónica botella rectangular.",
@@ -555,7 +566,7 @@ export const products = [
     name: "Wild Africa Cream 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 27500, // solo número, sin $ ni puntos
+    price: 28600, // solo número, sin $ ni puntos
     image: "/products/WildAfricaCream.png",
     description:
       "Licor crema sudafricano de 17% vol. de alcohol, elaborado con crema fresca de leche de vacas de libre pastoreo, caramelo, vainilla y un suave toque de frutos secos",
@@ -567,7 +578,7 @@ export const products = [
     name: "Wild Africa Chocolate 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 27500, // solo número, sin $ ni puntos
+    price: 28600, // solo número, sin $ ni puntos
     image: "/products/WildChocolate.jpg",
     description:
       "Licor cremoso de origen sudafricano (estilo crema tipo Baileys), caracterizado por su textura aterciopelada y su sabor intenso a cacao combinado con crema fresca y notas de vainilla.",
@@ -579,7 +590,7 @@ export const products = [
     name: "Jerez Tio Pepe Sherry Revolution 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 49200, // solo número, sin $ ni puntos
+    price: 51200, // solo número, sin $ ni puntos
     image: "/products/TioPepe.jpg",
     description:
       "Vino fino seco clásico de España, ideal para destacar en tu catálogo de ventas gracias a su perfil fresco, su versatilidad gastronómica y el prestigio de la bodega González Byass.",
@@ -591,7 +602,7 @@ export const products = [
     name: "Tia Maria 690ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11270, // solo número, sin $ ni puntos
+    price: 11800, // solo número, sin $ ni puntos
     image: "/products/TiaMaria.jpg",
     description:
       "Licor de café número 1 en ventas en la Argentina y el número 2 a nivel mundial, de origen jamaicano, ideal para destacar en una publicación de venta.",
@@ -603,8 +614,8 @@ export const products = [
     name: "Tia Maria Creamy 690ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 1500, // solo número, sin $ ni puntos
-    image: "/p8roducts/TiaMariaCreamy.jpg",
+    price: 16600, // solo número, sin $ ni puntos
+    image: "/products/TiaMariaCreamy.jpg",
     description:
       "Suave y deliciosa crema de licor que fusiona el clásico sabor del café de Tía María con crema fresca de leche y finas esencias de vainilla.",
     available: true, // false = muestra "Sin stock"
@@ -615,7 +626,7 @@ export const products = [
     name: "Cusenier 690ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "licores", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10200, // solo número, sin $ ni puntos
+    price: 10700, // solo número, sin $ ni puntos
     image: "/products/Cusenier.jpg",
     description:
       "Caracao - Cognac - Dulce de leche - Chocolate - Melon - Menta - Frutilla - Huevo - Limoncello. ",
@@ -627,22 +638,10 @@ export const products = [
     name: "Ramazzotti Rosato 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "aperitivos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 9500, // solo número, sin $ ni puntos
+    price: 9800, // solo número, sin $ ni puntos
     image: "/products/Ramazzotti.jpg",
     description:
       "Aperitivo italiano moderno y fresco de color rosado brillante, con una graduación alcohólica del 15%",
-    available: true, // false = muestra "Sin stock"
-    featured: false, // true = aparece en "Destacados" (máximo 3)
-  },
-  {
-    id: "3132", // único, sin espacios, no lo cambies después
-    name: "Croft Twist 750ml",
-    category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
-    subcategory: "aperitivos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 19800, // solo número, sin $ ni puntos
-    image: "/products/CroftTwist.jpg",
-    description:
-      "De color amarillo cálido, es una elegante combinación donde la hierbabuena y las notas cítricas se entrelazan. Una bebida ligera y suave.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -651,7 +650,7 @@ export const products = [
     name: "Fernet Buhero Negro 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "fernet", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 9900, // solo número, sin $ ni puntos
+    price: 11700, // solo número, sin $ ni puntos
     image: "/products/Buhero.jpg",
     description:
       "Fernet artesanal elaborado en Argentina por Pernod Ricard, con una graduación alcohólica del 39%",
@@ -663,7 +662,7 @@ export const products = [
     name: "Fernet Capri 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "fernet", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 5300, // solo número, sin $ ni puntos
+    price: 5550, // solo número, sin $ ni puntos
     image: "/products/Capri.jpg",
     description:
       "CONSULTAR DESCUENTO POR CANTIDAD - Fernet artesanal elaborado en Argentina por Pernod Ricard como 2da marca, con una graduación alcohólica del 40%",
@@ -671,7 +670,7 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "Jagger350", // único, sin espacios, no lo cambies después
+    id: "3084", // único, sin espacios, no lo cambies después
     name: "Jagermeister 350ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "jagger", // solo bebidas: vinos | whisky | ron | conac | gin
@@ -683,7 +682,7 @@ export const products = [
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "Jagger700", // único, sin espacios, no lo cambies después
+    id: "3080", // único, sin espacios, no lo cambies después
     name: "Jagermeister 700ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "jagger", // solo bebidas: vinos | whisky | ron | conac | gin
@@ -695,7 +694,7 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "Jagger1750", // único, sin espacios, no lo cambies después
+    id: "3081", // único, sin espacios, no lo cambies después
     name: "Jagermeister 1750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "jagger", // solo bebidas: vinos | whisky | ron | conac | gin
@@ -711,7 +710,7 @@ export const products = [
     name: "Vino Etchart - Torrontes Privado 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 5600, // solo número, sin $ ni puntos
+    price: 5750, // solo número, sin $ ni puntos
     image: "/products/PrivadoTorrontes.jpg",
     description:
       "Pack 3u. $4.550 c/u ---- Clásico vino blanco argentino originario de Cafayate, Salta, y fue el primer Torrontés varietal comercializado en botella de vidrio en el país (1963)",
@@ -723,7 +722,7 @@ export const products = [
     name: "Vino Cafayate 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 6450, // solo número, sin $ ni puntos
+    price: 6750, // solo número, sin $ ni puntos
     image: "/products/VinosCafayate.jpg",
     description: "Pack 3u. $5.200 c/u ---- Malbec - Cabernet Sauvignon - Syrah",
     available: true, // false = muestra "Sin stock"
@@ -734,7 +733,7 @@ export const products = [
     name: "Vino Cafayate - Rose 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 6450, // solo número, sin $ ni puntos
+    price: 6750, // solo número, sin $ ni puntos
     image: "/products/CafayateRose.jpg",
     description:
       "Pack 3u. $5.200 c/u ---- Rosado joven, fresco y equilibrado, ideal para destacar en la venta de bebidas por su perfil frutal y fácil de tomar.",
@@ -746,7 +745,7 @@ export const products = [
     name: "Vino Cafayate - Dulce Tardio 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 6450, // solo número, sin $ ni puntos
+    price: 6750, // solo número, sin $ ni puntos
     image: "/products/DulceTardio.jpg",
     description:
       "Pack 3u. $5.200 c/u ---- Vino blanco intenso y fragante, ideal para quienes buscan un equilibrio perfecto entre dulzura natural y frescura.",
@@ -758,7 +757,7 @@ export const products = [
     name: "Doña Paula - Seleccion de Bodega - Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 90500, // solo número, sin $ ni puntos
+    price: 94200, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaMalbec.png",
     description:
       "Un Malbec excepcional de 97 puntos (James Suckling), posicionado en el Top 30 de Argentina. Proveniente de los viñedos de altura en Gualtallary, este tinto de alta gama deleita con aromas complejos a frutas negras, notas minerales de grafito y cacao. En boca es amplio, estructurado y de gran concentración, ideal para acompañar carnes rojas a la parrilla gracias a sus 20 meses de crianza en roble francés.",
@@ -770,7 +769,7 @@ export const products = [
     name: "Doña Paula - Parcel - Malbec Alluvia 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 76100, // solo número, sin $ ni puntos
+    price: 79300, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaParcelMalbec.png",
     description:
       "+2 unid. $56.000 ----- El Doña Paula Alluvia Parcel Malbec es un auténtico vino de parcela y el máximo exponente de la bodega. Es un 100% Malbec ultra premium elaborado mediante microvinificaciones a partir de un viñedo único cultivado en cabeza en Gualtallary, Valle de Uco, a 1.350 metros sobre el nivel del mar.",
@@ -778,11 +777,11 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "DoñaPaulaParcelIndios", // único, sin espacios, no lo cambies después
+    id: "3201", // único, sin espacios, no lo cambies después
     name: "Doña Paula - Parcel - Malbec Los Indios 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 74900, // solo número, sin $ ni puntos
+    price: 79300, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaParcelIndios.png",
     description:
       "Pack de 3unid. $49.000 c/u----- Un Malbec de culto con 95 puntos (James Suckling), nacido en el suelo calcáreo de El Cepillo. Este tinto ultra premium impacta con un color violeta profundo y aromas intensos a frutos rojos, flores y sutiles especias",
@@ -794,7 +793,7 @@ export const products = [
     name: "Doña Paula - Altaluvia - Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 39000, // solo número, sin $ ni puntos
+    price: 40700, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaAltaluviaMalbec.jpg",
     description:
       "Pack 3 unid. $29.500 c/u ----- Un extraordinario Malbec de altura calificado con 95 puntos por James Suckling y Medalla Gran Oro (Guarda14). Elaborado con uvas de Gualtallary (Valle de Uco), este tinto de alta gama refleja fielmente su terroir con intensos aromas a ciruela madura, cedro y la clásica mineralidad calcárea de la zona. Sus 16 meses de crianza en roble francés le aportan una elegante textura en capas, con taninos filosos y un final largo y persistente en boca.",
@@ -806,7 +805,7 @@ export const products = [
     name: "Doña Paula - Altaluvia - Chardonnay 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 39999, // solo número, sin $ ni puntos
+    price: 40700, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaAltaluviaChardonnay.jpg",
     description:
       "Pack 3 unid. $29.500 c/u----- Fresca y moderna, es considerada la reina blanca de Altaluvia. Nacido en el clima frío de Gualtallary, este Chardonnay de alta gama destaca por sus aromas cítricos, herbales y notas de frutas tropicales como el ananá. Gracias a su cuidada crianza de 7 meses en barricas de roble francés de segundo uso y otros 7 meses en huevos de concreto, ofrece un paladar amplio, untuoso y de textura vibrante, coronado por una acidez refrescante y un final largo y elegante.",
@@ -818,7 +817,7 @@ export const products = [
     name: "Doña Paula - Altaluvia - Cabernet Franc 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 39999, // solo número, sin $ ni puntos
+    price: 40700, // solo número, sin $ ni puntos
     image: "/products/AltaluviaCabernetFranc.jpg",
     description:
       "Pack 3 unid. $29500 c/u ----- Un Cabernet Franc soberbio y multipremiado, distinguido con 95 puntos por James Suckling. Originario de los suelos calcáreos de Gualtallary, ofrece una nariz salvaje y compleja que combina pimiento rojo asado, pimienta negra, grafito y frescas notas de mentol",
@@ -830,7 +829,7 @@ export const products = [
     name: "Doña Paula - Altitud Series - 1100 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 22500, // solo número, sin $ ni puntos
+    price: 23100, // solo número, sin $ ni puntos
     image: "/products/Altitud1100.jpg",
     description:
       "Pack 3 unid. $17.500 c/u ------ Un sofisticado blend de altura premiado con hasta 93 puntos por James Suckling. Combina Malbec, Syrah y Cabernet Sauvignon de El Cepillo, entregando elegantes aromas florales, notas de rosa mosqueta y especias. Tras 16 meses de crianza en roble francés, ofrece gran volumen en boca, taninos sedosos y un final impecable.",
@@ -842,7 +841,7 @@ export const products = [
     name: "Doña Paula - Altitud Series - 969 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 22500, // solo número, sin $ ni puntos
+    price: 23100, // solo número, sin $ ni puntos
     image: "/products/Altitud969.jpg",
     description:
       "Pack 3 unid. $17.500 c/u ------ Un blend único y expresivo calificado con 93 puntos por James Suckling. Combina Petit Verdot, Bonarda y Malbec de Ugarteche (Luján de Cuyo), un terroir ubicado exactamente a 969 metros sobre el nivel del mar. Al no tener paso por madera y criarse en huevos de cemento, entrega aromas puros a frutos negros, notas mentoladas y una textura súper fresca, fluida y con taninos firmes en boca.",
@@ -854,7 +853,7 @@ export const products = [
     name: "DOÑA PAULA - SAUVAGE BLANC BRUT NATURE 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 17350, // solo número, sin $ ni puntos
+    price: 17900, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaSauvageBlanc.png",
     description:
       "Pack 3unid. $12.000 c/u ------ El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco. ",
@@ -866,7 +865,7 @@ export const products = [
     name: "DOÑA PAULA - Rose Of Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 7600, // solo número, sin $ ni puntos
+    price: 8000, // solo número, sin $ ni puntos
     image: "/products/RoseOfMalbec.png",
     description:
       "Pack 3unid. $5.900 c/u ------ El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco.",
@@ -878,7 +877,7 @@ export const products = [
     name: "DOÑA PAULA - Terra Andina 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 4700, // solo número, sin $ ni puntos
+    price: 4900, // solo número, sin $ ni puntos
     image: "/products/TerraAndina.jpeg",
     description:
       "Pack 3unid. $3.999 c/u ------ Un Malbec joven, amable y muy fresco, ideal para disfrutar todos los días. En nariz regala exquisitos aromas a frutos negros maduros y sutiles notas de vainilla. ",
@@ -890,7 +889,7 @@ export const products = [
     name: "DOÑA PAULA - Single Vineyard 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 15700, // solo número, sin $ ni puntos
+    price: 16100, // solo número, sin $ ni puntos
     image: "/products/SingleVineyardMalbec.jpg",
     description:
       "Pack 3unid. $12.000 c/u ------ Malbec - Syrah - Sauvignon Blanc - Riesaling",
@@ -902,7 +901,7 @@ export const products = [
     name: "DOÑA PAULA - Single Vineyard Pinot Noir 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 15700, // solo número, sin $ ni puntos
+    price: 16100, // solo número, sin $ ni puntos
     image: "/products/SingleVineyardPinotNoir.jpg",
     description:
       "Pack 3unid. $12.000 c/u ------ Un Pinot Noir de altura elegante y fresco, nacido en el suelo calcáreo de Gualtallary. Criado 9 meses en barricas francesas usadas, regala puros aromas a frutas negras, pimienta rosa e higos secos. En boca se destaca por su textura suave, taninos sedosos y un final sutilmente salino y equilibrado.",
@@ -914,7 +913,7 @@ export const products = [
     name: "DOÑA PAULA - Estate Smoked 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10200, // solo número, sin $ ni puntos
+    price: 10700, // solo número, sin $ ni puntos
     image: "/products/EstateSmoked.png",
     description:
       "Un Malbec innovador con un toque ahumado único, nacido en viñedos propios de Luján de Cuyo. Este tinto destaca por sus intensos aromas a frutos rojos maduros, perfectamente integrados con notas ahumadas, de vainilla y especias que simulan los aromas del clásico asado argentino.",
@@ -926,7 +925,7 @@ export const products = [
     name: "DOÑA PAULA - Black Edition Blend 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10200, // solo número, sin $ ni puntos
+    price: 10700, // solo número, sin $ ni puntos
     image: "/products/BlackEdicionBlend.jpg",
     description:
       "Un impactante blend de Luján de Cuyo que combina Malbec, Cabernet Sauvignon y Petit Verdot. Tras un cuidadoso paso por barricas de roble francés, se destaca por su color violeta oscuro y complejos aromas a frutos negros, especias y un toque de grafito. En boca ofrece una textura sedosa, gran volumen y una frescura equilibrada que lo hace ideal para carnes asadas.",
@@ -938,7 +937,7 @@ export const products = [
     name: "DOÑA PAULA - Blue Edition 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10200, // solo número, sin $ ni puntos
+    price: 10700, // solo número, sin $ ni puntos
     image: "/products/BlueEdition.jpg",
     description:
       "Un blend aterciopelado de Ugarteche que combina un cofermentado de Malbec y Pinot Noir con una base de Bonarda. Destaca por su color violeta intenso y frescos aromas a frutos rojos maduros, violetas y sutiles notas especiadas. En boca es redondo y de cuerpo medio, ofreciendo un paladar sedoso, jugoso y con taninos muy amables que invitan a seguir bebiendo.",
@@ -950,7 +949,7 @@ export const products = [
     name: "Los Cardos - Private Collection Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 8100, // solo número, sin $ ni puntos
+    price: 8350, // solo número, sin $ ni puntos
     image: "/products/LosCardosMalbec.jpg",
     description:
       "Pack 3unid. $6400 c/u ------- Un Malbec fresco, con personalidad y una excelente relación precio-calidad, distinguido con 92 puntos Decanter. Los Cardos Private Collection Malbec de Luján de Cuyo ofrece aromas frescos a cerezas negras, ciruelas y notas de tabaco y vainilla debido a sus 6 meses de crianza en roble francés.",
@@ -962,7 +961,7 @@ export const products = [
     name: "Los Cardos - Private Collection Sauvignon Blanc 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 8100, // solo número, sin $ ni puntos
+    price: 8350, // solo número, sin $ ni puntos
     image: "/products/LosCardosSauvignonBlanc.jpg",
     description:
       "Pack 3unid. $6400 c/u ------- Un Sauvignon Blanc súper joven, fresco y vibrante, nacido a 1.000 metros de altura en Tupungato. Los Cardos Private Collection Sauvignon Blanc destaca por sus intensos aromas a fruto de la pasión, pomelo, lima y durazno blanco. ",
@@ -974,7 +973,7 @@ export const products = [
     name: "Doña Paula - Los Cardos - Red Blend 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 6900, // solo número, sin $ ni puntos
+    price: 6950, // solo número, sin $ ni puntos
     image: "/products/LosCardosRedBlend.png",
     description:
       "Pack 3unid. $5500 c/u ------- Un blend ágil, frutado y muy fácil de tomar, ideal para el consumo diario. Elaborado en Luján de Cuyo, combina Malbec, Cabernet Sauvignon, Syrah y Merlot, logrando un equilibrio perfecto.",
@@ -986,7 +985,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - Schroeder Brut Nature 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 25800, // solo número, sin $ ni puntos
+    price: 27000, // solo número, sin $ ni puntos
     image: "/products/SchroederBrutNature.jpg",
     description: "Pack 4unid. $18900 c/u",
     available: true, // false = muestra "Sin stock"
@@ -997,7 +996,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - H. Schroeder Extra Brut 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 20500, // solo número, sin $ ni puntos
+    price: 20900, // solo número, sin $ ni puntos
     image: "/products/H. SchroederExtraBrut.jpg",
     description: "Pack 4unid. $16000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1008,7 +1007,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - H.Schroeder Brut Nature 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 20500, // solo número, sin $ ni puntos
+    price: 20900, // solo número, sin $ ni puntos
     image: "/products/H.SchroederBrutNature.jpg",
     description: "Pack 4unid. $16000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1019,7 +1018,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - H. Schroeder Brut Rose 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 20500, // solo número, sin $ ni puntos
+    price: 20900, // solo número, sin $ ni puntos
     image: "/products/H. SchroederBrutRose.jpg",
     description: "Pack 4unid. $16000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1030,7 +1029,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - Deseado Torrontes 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 16200, // solo número, sin $ ni puntos
+    price: 16900, // solo número, sin $ ni puntos
     image: "/products/DeseadoTorrontes.jpg",
     description: "Pack 2unid. $12000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1041,7 +1040,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - Pinot Noir Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 52900, // solo número, sin $ ni puntos
+    price: 55000, // solo número, sin $ ni puntos
     image: "/products/FS-PinotNoirMalbec.jpg",
     description:
       "Pack 4unid. $42.000 c/u ------- Un original tinto patagónico que fusiona la elegancia del Pinot Noir con la estructura del Malbec. Destaca por sus aromas a frutos rojos, cerezas y sutil vainilla de su paso por roble. En boca es fresco, equilibrado, de cuerpo medio y final refinado.",
@@ -1053,7 +1052,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - Malbec - Merlot - Cabernet - Blend 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 48900, // solo número, sin $ ni puntos
+    price: 50000, // solo número, sin $ ni puntos
     image: "/products/FS-Malbec.jpg",
     description: "Pack 3unid. $40.000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1064,7 +1063,7 @@ export const products = [
     name: "FLIA SCHROEDER - SAURUS BARREL FERMENTED - Malbec 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 24500, // solo número, sin $ ni puntos
+    price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-malbec.jpg",
     description: "Pack 3unid. $20.000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1075,7 +1074,7 @@ export const products = [
     name: "FLIA SCHROEDER - SAURUS BARREL FERMENTED - Cabernet Franc 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 24500, // solo número, sin $ ni puntos
+    price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-malbec.jpg",
     description: "Pack 3unid. $20.000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1086,7 +1085,7 @@ export const products = [
     name: "FLIA SCHROEDER - SAURUS BARREL FERMENTED - Chardonnay 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 24500, // solo número, sin $ ni puntos
+    price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-chardonnay.jpg",
     description: "Pack 3unid. $20.000 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1097,7 +1096,7 @@ export const products = [
     name: "FLIA SCHROEDER - SAURUS SELECT MAGNUM - Malbec y Pinot Noir 1500ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 33300, // solo número, sin $ ni puntos
+    price: 34700, // solo número, sin $ ni puntos
     image: "/products/FS-MagnunMalbec.jpg",
     description:
       "Línea patagónica de alta gama en formato gigante (1,5 L). Destaca por su elegancia, frescura y maduración impecable, perfecta para lucirse en reuniones, asados y celebraciones especiales.",
@@ -1109,7 +1108,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - SAURUS ESTATE - Pinot Noir Rose 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10750, // solo número, sin $ ni puntos
+    price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate-Rose.jpg",
     description: "Pack 4unid. $8500 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1120,7 +1119,7 @@ export const products = [
     name: "FAMILIA SCHROEDER - SAURUS ESTATE - Malbec / Cabernet Sauvignon / Merlot 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10750, // solo número, sin $ ni puntos
+    price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate.jpg",
     description: "Pack 4unid. $8500 c/u",
     available: true, // false = muestra "Sin stock"
@@ -1131,18 +1130,18 @@ export const products = [
     name: "FAMILIA SCHROEDER - SAURUS ESTATE - Sauvignon Blanc 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 10750, // solo número, sin $ ni puntos
+    price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate-SauvignonBlanc.jpg",
     description: "Pack 4unid. $8500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "FS-ESTUCHE PINOT(Estate-Select-Barrel)", // único, sin espacios, no lo cambies después
+    id: "FS-EstuchePinot", // único, sin espacios, no lo cambies después
     name: "FAMILIA SCHROEDER - ESTUCHE PINOT (Estate-Select-Barrel)",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 72000, // solo número, sin $ ni puntos
+    price: 73300, // solo número, sin $ ni puntos
     image: "/products/Estuche-FS.jpg",
     description:
       "El obsequio definitivo para los fanáticos del Pinot Noir patagónico. Este exclusivo estuche de colección reúne la evolución de la cepa emblema de San Patricio del Chañar en tres niveles de complejidad creciente: una botella del joven y fresco Saurus Estate, una del elegante y complejo Saurus Select, y una del sofisticado Saurus Barrel Fermented criado en barricas. Un recorrido de sabor extraordinario e ideal para regalar.",
@@ -1154,7 +1153,7 @@ export const products = [
     name: "Vinos de la Luz - ILUMINADO - Malbec Argentina 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 99999, // solo número, sin $ ni puntos
+    price: 104700, // solo número, sin $ ni puntos
     image: "/products/VinosDeLaLuzMalbec.jpg",
     description:
       "Un Malbec de culto internacional, premiado con 97 puntos y el máximo galardón Best in Show en Decanter.",
@@ -1166,7 +1165,7 @@ export const products = [
     name: "Vinos de la Luz - Callejon Gran Reserva - Malbec - Cabernet - Sangiovese - Petit Verdot - Cabernet Franc - Ancellotta 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 16900, // solo número, sin $ ni puntos
+    price: 17300, // solo número, sin $ ni puntos
     image: "/products/CallejonGranReservaMalbec.jpg",
     description:
       "La línea Callejón del Crimen Gran Reserva de Vinos de la Luz representa el perfil de alta gama, concentración y elegancia pura del Valle de Uco, destacada por sus producciones limitadas y su crianza de 12 meses en roble francés.",
@@ -1178,7 +1177,7 @@ export const products = [
     name: "Vinos de la Luz - Callejon Reserva - Malbec / Cabernet / Cabernet Franc 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11890, // solo número, sin $ ni puntos
+    price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReserva.jpg",
     description:
       "La línea Callejón del Crimen Reserva de Vinos de la Luz se destaca por su frescura, tipicidad varietal del Valle de Uco y un sutil aporte de 6 meses de crianza en roble francés",
@@ -1190,7 +1189,7 @@ export const products = [
     name: "Vinos de la Luz - Callejon Reserva - Sangiovese Rosado 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11890, // solo número, sin $ ni puntos
+    price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReservaRose.jpg",
     description:
       "Un varietal original, de perfil gastronómico y acidez vibrante. Destaca por sus notas frescas a frutas rojas, guindas y un sutil fondo herbal. En boca es fluido, jugoso y muy fácil de tomar.",
@@ -1202,7 +1201,7 @@ export const products = [
     name: "Vinos de la Luz - Callejon Reserva - Chardonnay 750ml",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 11890, // solo número, sin $ ni puntos
+    price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReservaChardonnay.jpg",
     description:
       "Blanco fresco, elegante y con sutil complejidad. Elaborado con uvas de Tupungato, combina notas de frutas blancas maduras con toques cítricos y florales. Gracias a su breve contacto con roble, ofrece un paladar untuoso, de excelente acidez y final persistente.",
@@ -1211,40 +1210,40 @@ export const products = [
   },
   //----------------------------------------------------------------------------
   {
-    id: "ProtectorSolarNIVEASUNProtect&Hydrate", // único, sin espacios, no lo cambies después
+    id: "6305", // único, sin espacios, no lo cambies después
     name: "Protector Solar NIVEA SUN Protect & Hydrate 200 ml 30FPS",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 16900, // solo número, sin $ ni puntos
+    price: 15600, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "ProtectorSolarNIVEASUNProtect&Hydrate", // único, sin espacios, no lo cambies después
+    id: "6304", // único, sin espacios, no lo cambies después
     name: "Protector Solar NIVEA SUN Protect & Hydrate 200 ml 50FPS",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 18500, // solo número, sin $ ni puntos
+    price: 17200, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "ProtectorSolarNIVEASUNProtect&Hydrate", // único, sin espacios, no lo cambies después
+    id: "6300", // único, sin espacios, no lo cambies después
     name: "Protector Solar NIVEA SUN Protect & Hydrate 200 ml 70FPS",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 19900, // solo número, sin $ ni puntos
+    price: 18000, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "ProtectorSolarNIVEASUNProtect&HydrateInvisibleFinishFPS50", // único, sin espacios, no lo cambies después
+    id: "6301", // único, sin espacios, no lo cambies después
     name: "Protector Solar NIVEA SUN Protect & Hydrate invisible Finish FPS 50",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 16900, // solo número, sin $ ni puntos
+    price: 16300, // solo número, sin $ ni puntos
     image:
       "/products/ProtectorSolarNIVEASUNProtect&HydrateInvisibleFinishFPS50.png",
     description: "Caja de 12 u. $14.200 c/u",
@@ -1252,27 +1251,27 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
     {
-    id: "ProtectorSolarSwimyPlayKIDS", // único, sin espacios, no lo cambies después
+    id: "6310", // único, sin espacios, no lo cambies después
     name: "NIVEA SUN KIDS SWIM & PLAY FPS60",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 16200, // solo número, sin $ ni puntos
+    price: 15600, // solo número, sin $ ni puntos
     image: "/products/SwimYPlay.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BronceadorSolarNiveaIntenseBronzeFps6x200ml", // único, sin espacios, no lo cambies después
+    id: "6308", // único, sin espacios, no lo cambies después
     name: "Bronceador Solar Nivea Intense Bronze Fps 6 x 200 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 13990, // solo número, sin $ ni puntos
+    price: 12500, // solo número, sin $ ni puntos
     image: "/products/Bronceador Solar Nivea Intense Bronze Fps 6 x 200 ml.png",
     description: "Caja de 12 u. $11.900 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "SérumRellenadorNIVEACellularExpertFiller30ml", // único, sin espacios, no lo cambies después
+    id: "87097", // único, sin espacios, no lo cambies después
     name: "Sérum Rellenador NIVEA Cellular Expert Filler 30 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
@@ -1282,17 +1281,17 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEAFacialQ10DiaFPS3050ml", // único, sin espacios, no lo cambies después
+    id: "6320", // único, sin espacios, no lo cambies después
     name: "NIVEA Facial Q10 Dia FPS 30 50 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 32100, // solo número, sin $ ni puntos
+    price: 32200, // solo número, sin $ ni puntos
     image: "/products/NIVEA Facial Q10 Dia FPS 30 50 ml.png",
     description: "caja de 12 u. $28.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEACremaAnti-ArrugasdeDía45+Reafirmante", // único, sin espacios, no lo cambies después
+    id: "81271", // único, sin espacios, no lo cambies después
     name: "NIVEA Crema Anti-Arrugas de Día 45+ Reafirmante",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
@@ -1302,97 +1301,97 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "AguaMicelarRegeneradoraNivea400ml", // único, sin espacios, no lo cambies después
+    id: "6332", // único, sin espacios, no lo cambies después
     name: "Agua Micelar Regeneradora Nivea 400 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 14800, // solo número, sin $ ni puntos
+    price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Regeneradora Nivea 400 ml.png",
     description: "caja de 10 u. $13.700 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "AguaMicelarNiveaIluminadora400ml", // único, sin espacios, no lo cambies después
+    id: "6334", // único, sin espacios, no lo cambies después
     name: "Agua Micelar Nivea Iluminadora 400 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 14800, // solo número, sin $ ni puntos
+    price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Nivea Iluminadora 400 ml.png",
     description: "caja de 10 u. $13.700 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "AguaMicelarNiveaPielNormal400ml", // único, sin espacios, no lo cambies después
+    id: "6331", // único, sin espacios, no lo cambies después
     name: "Agua Micelar Nivea Piel Normal 400 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 14800, // solo número, sin $ ni puntos
+    price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Nivea Piel Normal 400 ml.png",
     description: "caja de 10 u. $13.700 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEARoseCareAguaMicelarBifásica400ml", // único, sin espacios, no lo cambies después
+    id: "6341", // único, sin espacios, no lo cambies después
     name: "NIVEA Rose Care Agua Micelar Bifásica 400 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 19999, // solo número, sin $ ni puntos
+    price: 16400, // solo número, sin $ ni puntos
     image: "/products/NIVEA Rose Care Agua Micelar Bifásica 400 ml.png",
     description: "caja de 12 u. $14.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "RoseCareGelLimpiadorFacialMicelar", // único, sin espacios, no lo cambies después
+    id: "6342", // único, sin espacios, no lo cambies después
     name: "Rose Care Gel Limpiador Facial Micelar",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 16500, // solo número, sin $ ni puntos
+    price: 17200, // solo número, sin $ ni puntos
     image: "/products/Rose Care Gel Limpiador Facial Micelar.webp",
     description: "caja de 12 u. $15.000 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "FacialDesmaquillantedeojosbifásico", // único, sin espacios, no lo cambies después
+    id: "6335", // único, sin espacios, no lo cambies después
     name: "Facial Desmaquillante de ojos bifásico",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 12900, // solo número, sin $ ni puntos
+    price: 13400, // solo número, sin $ ni puntos
     image: "/products/Facial Desmaquillante de ojos bifásico.png",
     description: "caja de 12 u. $11.700 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "GelExfoliantePurificante75ml", // único, sin espacios, no lo cambies después
+    id: "6337", // único, sin espacios, no lo cambies después
     name: "Gel Exfoliante Purificante 75ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 10900, // solo número, sin $ ni puntos
+    price: 9550, // solo número, sin $ ni puntos
     image: "/products/Gel Exfoliante Purificante 75ml.png",
     description: "caja de 12 u. $8.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "ToallitasDesmaquillantes3en1x25u.", // único, sin espacios, no lo cambies después
+    id: "6340", // único, sin espacios, no lo cambies después
     name: "Toallitas Desmaquillantes 3 en 1 x 25u.",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 0, // solo número, sin $ ni puntos
-    image: "/products/Toallitas Desmaquillantes 3 en 1 x 25u.png",
+    price: 6450, // solo número, sin $ ni puntos
+    image: "/products/Toallitas Desmaquillantes 3 en 1 x 25u.}.png",
     description: "",
-    available: false, // false = muestra "Sin stock"
+    available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "FacialCuidadonutritivo100ml", // único, sin espacios, no lo cambies después
+    id: "6355", // único, sin espacios, no lo cambies después
     name: "Facial Cuidado nutritivo 100 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 5800, // solo número, sin $ ni puntos
+    price: 5850, // solo número, sin $ ni puntos
     image: "/products/Facial Cuidado nutritivo 100 ml.png",
     description: "caja de 24 u. $5.100 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "CremaFacialNivea5en1CuidadoLimpiadoraparaTodotipodePielx100ml", // único, sin espacios, no lo cambies después
+    id: "6352", // único, sin espacios, no lo cambies después
     name: "Crema Facial Nivea 5 en 1 Cuidado Limpiadora para Todo tipo de Piel x 100 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
@@ -1403,17 +1402,17 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "Luminus630SerumPostAcné30ml", // único, sin espacios, no lo cambies después
+    id: "98710", // único, sin espacios, no lo cambies después
     name: "Luminus 630 Serum Post Acné 30 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 39900, // solo número, sin $ ni puntos
     image: "/products/Luminus 630 Serum Post Acné 30 ml.png",
     description: "",
-    available: true, // false = muestra "Sin stock"
+    available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "Luminus630SerumAnti-Edad30ml", // único, sin espacios, no lo cambies después
+    id: "98711", // único, sin espacios, no lo cambies después
     name: "Luminus 630 Serum Anti-Edad 30 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
@@ -1423,37 +1422,37 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyMilkNutritivaPielExtraSeca125ml", // único, sin espacios, no lo cambies después
+    id: "6360", // único, sin espacios, no lo cambies después
     name: "Body Milk Nutritiva Piel Extra Seca 125ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 4500, // solo número, sin $ ni puntos
+    price: 4550, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
     description: "caja de 12 u. $3990 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyMilkNutritivaPielExtraSeca250ml", // único, sin espacios, no lo cambies después
+    id: "6361", // único, sin espacios, no lo cambies después
     name: "Body Milk Nutritiva Piel Extra Seca 250ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7700, // solo número, sin $ ni puntos
+    price: 7850, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
     description: "caja de 12 u. $6900 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyMilkNutritivaPielExtraSeca400ml", // único, sin espacios, no lo cambies después
+    id: "6362", // único, sin espacios, no lo cambies después
     name: "Body Milk Nutritiva Piel Extra Seca 400ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 10400, // solo número, sin $ ni puntos
+    price: 10700, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
     description: "caja de 6 u. $9600 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyHidratacionExpress125ml", // único, sin espacios, no lo cambies después
+    id: "6364", // único, sin espacios, no lo cambies después
     name: "Body Hidratacion Express 125ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 3900, // solo número, sin $ ni puntos
@@ -1463,90 +1462,90 @@ export const products = [
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyHidratacionExpress250ml", // único, sin espacios, no lo cambies después
+    id: "6365", // único, sin espacios, no lo cambies después
     name: "Body Hidratacion Express 250ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6850, // solo número, sin $ ni puntos
+    price: 6750, // solo número, sin $ ni puntos
     image: "/products/Body Hidratacion Express 125ml.png",
     description: "caja de 12 u. $5900 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "BodyHidratacionExpress400ml", // único, sin espacios, no lo cambies después
+    id: "6366", // único, sin espacios, no lo cambies después
     name: "Body Hidratacion Express 400ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 9400, // solo número, sin $ ni puntos
+    price: 9150, // solo número, sin $ ni puntos
     image: "/products/Body Hidratacion Express 125ml.png",
     description: "caja de 12 u. $8100 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEACreme60ml", // único, sin espacios, no lo cambies después
+    id: "6387", // único, sin espacios, no lo cambies después
     name: "NIVEA Creme 60 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 4700, // solo número, sin $ ni puntos
+    price: 5300, // solo número, sin $ ni puntos
     image: "/products/NIVEA Creme 60 ml.png",
     description: "caja de 144 u. $4690 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEACreme150ml", // único, sin espacios, no lo cambies después
+    id: "6389", // único, sin espacios, no lo cambies después
     name: "NIVEA Creme 150 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7999, // solo número, sin $ ni puntos
+    price: 9250, // solo número, sin $ ni puntos
     image: "/products/NIVEA Creme 60 ml.png",
     description: "caja de 12 u. $8200 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEASoft100ml", // único, sin espacios, no lo cambies después
+    id: "6390", // único, sin espacios, no lo cambies después
     name: "NIVEA Soft 100 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7900, // solo número, sin $ ni puntos
+    price: 6000, // solo número, sin $ ni puntos
     image: "/products/NIVEA Soft 100 ml.png",
     description: "caja de 24 u. $5500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "HandCuidadoIntensivo100ml", // único, sin espacios, no lo cambies después
+    id: "6397", // único, sin espacios, no lo cambies después
     name: "Hand Cuidado Intensivo 100ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6999, // solo número, sin $ ni puntos
+    price: 7750, // solo número, sin $ ni puntos
     image: "/products/Hand Cuidado Intensivo 100ml.png",
     description: "caja de 6 u. $6200 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "LipOriginalCare4,8gr", // único, sin espacios, no lo cambies después
+    id: "6405", // único, sin espacios, no lo cambies después
     name: "Lip Original Care 4,8gr",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6900, // solo número, sin $ ni puntos
+    price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Original Care 4,8gr.png",
     description: "caja de 16 u. $6400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "LipCherryShineCare4,8gr", // único, sin espacios, no lo cambies después
+    id: "6407", // único, sin espacios, no lo cambies después
     name: "Lip Cherry Shine Care 4,8gr",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6900, // solo número, sin $ ni puntos
+    price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Cherry Shine Care 4,8gr.png",
     description: "caja de 16 u. $6400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "LipCherryShineCare4,8gr", // único, sin espacios, no lo cambies después
+    id: "6408-6409", // único, sin espacios, no lo cambies después
     name: "Lip Cherry Shine Care - BlackBerry Shine - Vainilla Buttercream 4,8gr",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7200, // solo número, sin $ ni puntos
+    price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Cherry Shine Care 4,8gr.png",
     description:
       "caja de 16 u. $6400 c/u ---- Tambien Contamos con BlackBerry Shine - Vainilla Buttercream",
@@ -1554,20 +1553,20 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "LipMedRepair4,8gr", // único, sin espacios, no lo cambies después
+    id: "6410", // único, sin espacios, no lo cambies después
     name: "Lip Med Repair 4,8gr",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7200, // solo número, sin $ ni puntos
+    price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Med Repair 4,8gr.png",
     description: "caja de 16 u. $6400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "NIVEARollOn50ml", // único, sin espacios, no lo cambies después
+    id: "6418", // único, sin espacios, no lo cambies después
     name: "NIVEA Roll On 50 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 2900, // solo número, sin $ ni puntos
+    price: 2550, // solo número, sin $ ni puntos
     image: "/products/NIVEA Roll On 50 ml.png",
     description:
       "Protect & Care / B&W Clear / B&W Invisible Power / Sensitive Protect / Dry Impact / Pearl & Beauty 48hs / Dry Confort",
@@ -1575,10 +1574,10 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "MenEspumadeAfeitarHidratanteProtect& Care200ml", // único, sin espacios, no lo cambies después
+    id: "6450", // único, sin espacios, no lo cambies después
     name: "Men Espuma de Afeitar Hidratante Protect & Care 200ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 10450, // solo número, sin $ ni puntos
+    price: 11000, // solo número, sin $ ni puntos
     image:
       "/products/Men Espuma de Afeitar Hidratante Protect & Care 200ml.png",
     description: "Caja x12 unid. $9.600 c/u",
@@ -1586,10 +1585,10 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "GelDeAfeitarNiveaMenSensitiveParaPielSensibleX200Ml", // único, sin espacios, no lo cambies después
+    id: "6448", // único, sin espacios, no lo cambies después
     name: "Gel De Afeitar Nivea Men Sensitive Para Piel Sensible X 200 Ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 12100, // solo número, sin $ ni puntos
+    price: 12500, // solo número, sin $ ni puntos
     image:
       "/products/Gel De Afeitar Nivea Men Sensitive Para Piel Sensible X 200 Ml.png",
     description: "Caja x12 unid. $11.100 c/u",
@@ -1597,17 +1596,17 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "JABÓNLÍQUIDOÍNTIMOCUIDADOSUAVE", // único, sin espacios, no lo cambies después
+    id: "6468", // único, sin espacios, no lo cambies después
     name: "JABÓN LÍQUIDO ÍNTIMO CUIDADO SUAVE",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 8200, // solo número, sin $ ni puntos
+    price: 8600, // solo número, sin $ ni puntos
     image: "/products/JABÓN LÍQUIDO ÍNTIMO CUIDADO SUAVE.png",
     description: "Caja x30 unid. $7.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "DesodoranteParaPiesFootDefense", // único, sin espacios, no lo cambies después
+    id: "6497", // único, sin espacios, no lo cambies después
     name: "Desodorante Para Pies Foot Defense",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
@@ -1617,17 +1616,17 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
   {
-    id: "DesodoranteParaPiesSilverActive", // único, sin espacios, no lo cambies después
+    id: "6496", // único, sin espacios, no lo cambies después
     name: "Desodorante Para Pies Silver Active",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7100, // solo número, sin $ ni puntos
+    price: 7450, // solo número, sin $ ni puntos
     image: "/products/DesodoranteParaPiesSilverActive.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
     {
-    id: "Espiralessobresx4", // único, sin espacios, no lo cambies después
+    id: "840", // único, sin espacios, no lo cambies después
     name: "Espirales sobres x4",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 950, // solo número, sin $ ni puntos
@@ -1637,167 +1636,167 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
       {
-    id: "Espiralesestuchex12", // único, sin espacios, no lo cambies después
+    id: "841", // único, sin espacios, no lo cambies después
     name: "Espirales estuche x12",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 2750, // solo número, sin $ ni puntos
+    price: 2800, // solo número, sin $ ni puntos
     image: "/products/Espirales estuche x12.png",
     description: "$2550/u x24",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
         {
-    id: "RaidMMM380cc", // único, sin espacios, no lo cambies después
+    id: "800", // único, sin espacios, no lo cambies después
     name: "Raid MMM 380cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7500, // solo número, sin $ ni puntos
+    price: 7350, // solo número, sin $ ni puntos
     image: "/products/Raid MMM 380cc.png",
     description: "Pack 3unid. $6400c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
           {
-    id: "RaidMMMMAX360cc", // único, sin espacios, no lo cambies después
+    id: "837", // único, sin espacios, no lo cambies después
     name: "Raid MMM MAX 360cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 12900, // solo número, sin $ ni puntos
+    price: 13300, // solo número, sin $ ni puntos
     image: "/products/Raid MMM MAX 360cc.png",
     description: "Pack 3unid. $10.800c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
             {
-    id: "RaidMMMSinOlor380cc", // único, sin espacios, no lo cambies después
+    id: "809", // único, sin espacios, no lo cambies después
     name: "Raid MMM Sin Olor 380cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 9500, // solo número, sin $ ni puntos
+    price: 9750, // solo número, sin $ ni puntos
     image: "/products/Raid MMM Sin Olor 380cc.png",
     description: "Pack 3unid. $8.550c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
               {
-    id: "RaidAparato45Noches", // único, sin espacios, no lo cambies después
+    id: "826", // único, sin espacios, no lo cambies después
     name: "Raid Aparato 45Noches",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 15999, // solo número, sin $ ni puntos
+    price: 15900, // solo número, sin $ ni puntos
     image: "/products/Raid Aparato 45Noches.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                 {
-    id: "RaidRepuesto45Noches ", // único, sin espacios, no lo cambies después
+    id: "822", // único, sin espacios, no lo cambies después
     name: "Raid Repuesto 45Noches ",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 13000, // solo número, sin $ ni puntos
+    price: 13100, // solo número, sin $ ni puntos
     image: "/products/Raid Repuesto 45Noches.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                   {
-    id: "Raidaparatosincable+4tabletas", // único, sin espacios, no lo cambies después
+    id: "823", // único, sin espacios, no lo cambies después
     name: "Raid aparato sin cable + 4 tabletas",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 12200, // solo número, sin $ ni puntos
+    price: 12300, // solo número, sin $ ni puntos
     image: "/products/Raid aparato sin cable + 4 tabletas.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                     {
-    id: "RaidTabletasExpendedorasx24u", // único, sin espacios, no lo cambies después
+    id: "824", // único, sin espacios, no lo cambies después
     name: "Raid Tabletas Expendedoras x24u",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7400, // solo número, sin $ ni puntos
+    price: 7350, // solo número, sin $ ni puntos
     image: "/products/Raid Tabletas Expendedoras x24u.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                       {
-    id: "RaidTabletasExpendedorasx12u", // único, sin espacios, no lo cambies después
+    id: "829", // único, sin espacios, no lo cambies después
     name: "Raid Tabletas Expendedoras x12u",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 4950, // solo número, sin $ ni puntos
+    price: 4650, // solo número, sin $ ni puntos
     image: "/products/Raid Tabletas Expendedoras x12u.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                         {
-    id: "FuyiMMM360cc", // único, sin espacios, no lo cambies después
+    id: "851", // único, sin espacios, no lo cambies después
     name: "Fuyi MMM 360cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 5360, // solo número, sin $ ni puntos
+    price: 5250, // solo número, sin $ ni puntos
     image: "/products/Fuyi MMM  360cc.png",
     description: "Pack 3unid. $4.850c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                           {
-    id: "FuyiTabletasExpendedorax12", // único, sin espacios, no lo cambies después
+    id: "860", // único, sin espacios, no lo cambies después
     name: "Fuyi Tabletas Expendedora x12",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 3850, // solo número, sin $ ni puntos
+    price: 3800, // solo número, sin $ ni puntos
     image: "/products/Fuyi Tabletas Expendedora x12.png",
     description: "Pack 3unid. $3.400c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                             {
-    id: "OffFamilyAerosol x165cc", // único, sin espacios, no lo cambies después
+    id: "706", // único, sin espacios, no lo cambies después
     name: "Off Family Aerosol  x165 cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 5999, // solo número, sin $ ni puntos
+    price: 6700, // solo número, sin $ ni puntos
     image: "/products/Off Family Aerosol  x165 cc.png",
     description: "Pack 3unid. $5.450c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
                               {
-    id: "OffFamilyBonusx290cc", // único, sin espacios, no lo cambies después
+    id: "709", // único, sin espacios, no lo cambies después
     name: "Off Family Bonus x290cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 12999, // solo número, sin $ ni puntos
+    price: 12600, // solo número, sin $ ni puntos
     image: "/products/Off Family Bonus x290cc.png",
     description: "Pack 3unid. $10.800c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                 {
-    id: "OffFamilyCremax60gr", // único, sin espacios, no lo cambies después
+    id: "702", // único, sin espacios, no lo cambies después
     name: "Off Family Crema x60gr",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 3750, // solo número, sin $ ni puntos
+    price: 3650, // solo número, sin $ ni puntos
     image: "/products/Off Family Crema x60gr.png",
     description: "Pack 3unid. $3.400c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                   {
-    id: "LysoformGatilloMultisuperficies500cc", // único, sin espacios, no lo cambies después
+    id: "640", // único, sin espacios, no lo cambies después
     name: "Lysoform Gatillo Multisuperficies 500cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7550, // solo número, sin $ ni puntos
-    image: "/products/Lysoform Gatillo Multisuperficies 500cc.png",
+    price: 7200, // solo número, sin $ ni puntos
+    image: "/products/FLysoform Gatillo Multisuperficies 500cc.png",
     description: "Pack 3unid. $6.500c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                     {
-    id: "LysoformCrema", // único, sin espacios, no lo cambies después
+    id: "629", // único, sin espacios, no lo cambies después
     name: "Lysoform Crema",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 4450, // solo número, sin $ ni puntos
+    price: 4650, // solo número, sin $ ni puntos
     image: "/products/Lysoform Crema.png",
     description: "Pack 3unid. $4.000c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                       {
-    id: "MrMusculoCocinaDoyPackx450cc", // único, sin espacios, no lo cambies después
+    id: "653", // único, sin espacios, no lo cambies después
     name: "Mr Musculo Cocina DoyPack x450 cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2450, // solo número, sin $ ni puntos
@@ -1807,83 +1806,316 @@ export const products = [
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                         {
-    id: "MrMusculoBañoTotalDoyPackx450cc", // único, sin espacios, no lo cambies después
+    id: "647", // único, sin espacios, no lo cambies después
     name: "Mr Musculo Baño Total DoyPack x450 cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 2450, // solo número, sin $ ni puntos
+    price: 2500, // solo número, sin $ ni puntos
     image: "/products/Mr Musculo Baño Total DoyPack x450 cc.png",
     description: "Pack 5unid. $2.200c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                           {
-    id: "MrMusculoVidrioyMultiusoDPx450cc", // único, sin espacios, no lo cambies después
+    id: "602", // único, sin espacios, no lo cambies después
     name: "Mr Musculo Vidrio y Multiuso DP x450cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 2450, // solo número, sin $ ni puntos
+    price: 2700, // solo número, sin $ ni puntos
     image: "/products/Mr Musculo Vidrio y Multiuso DP x450cc.png",
     description: "Pack 5unid. $2.200c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                             {
-    id: "GladeLiquidoFloralPerfectionx4LTs", // único, sin espacios, no lo cambies después
+    id: "192", // único, sin espacios, no lo cambies después
     name: "Glade Liquido Floral / Lavanda / Liquido Harmony Perfection  x 4 LTs",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 7950, // solo número, sin $ ni puntos
+    price: 8000, // solo número, sin $ ni puntos
     image: "/products/Glade Liquido Floral Perfection  x 4 LTs.png",
     description: "Pack 2unid. $7.450c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                               {
-    id: "GladeAerosolLavandax255cc", // único, sin espacios, no lo cambies después
+    id: "283", // único, sin espacios, no lo cambies después
     name: "Glade Aerosol x255 cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 3999, // solo número, sin $ ni puntos
+    price: 2650, // solo número, sin $ ni puntos
     image: "/products/Glade Aerosol Lavanda x255 cc.png",
     description: "Pack 3unid. $3.550c/u ------ Limon - Placer y Frutos Rojos -  Naranjo y Orquideas - Vainilla -  Placer Floral y Frutos Rojos  - Tropical Floral - Mañana de Campo - Potpurri  - Algodon  - I Love You - Paraiso Azul - Aluminio Floral Vibes - Aluminio Coco Vibes - Lavanda",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                                 {
-    id: "BlemAerosolOriginalx360cc", // único, sin espacios, no lo cambies después
+    id: "101", // único, sin espacios, no lo cambies después
     name: "Blem Aerosol Original x360cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6500, // solo número, sin $ ni puntos
+    price: 6650, // solo número, sin $ ni puntos
     image: "/products/Blem Aerosol Original x360cc.png",
     description: "Pack 3unid. $5.750c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                                  {
-    id: "BlemAerosolLimonparaAceroMetal", // único, sin espacios, no lo cambies después
+    id: "116", // único, sin espacios, no lo cambies después
     name: "Blem Aerosol Limon para Acero Metal",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 6500, // solo número, sin $ ni puntos
+    price: 6650, // solo número, sin $ ni puntos
     image: "/products/Blem Aerosol Limon para Acero Metal.png",
     description: "Pack 3unid. $5.750c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                                    {
-    id: "GladeAceiteFullaPrecioRTO", // único, sin espacios, no lo cambies después
+    id: "327", // único, sin espacios, no lo cambies después
     name: "Glade Aceite Full a Precio RTO",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 21900, // solo número, sin $ ni puntos
+    price: 22300, // solo número, sin $ ni puntos
     image: "/products/Glade Aceite Full a Precio RTO.png",
     description: "Pack 2unid. $19.800c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
                                                      {
-    id: "GladeAceiteNatural", // único, sin espacios, no lo cambies después
+    id: "397", // único, sin espacios, no lo cambies después
     name: "Glade Aceite Natural",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 14570, // solo número, sin $ ni puntos
+    price: 14600, // solo número, sin $ ni puntos
     image: "/products/Glade Aceite Natural.png",
     description: "Pack 2unid. $11.900c/u ----- Naranjo y Orquideas - Vainilla -  Limon Refrescante - Naranjo y Orquideas - Placer Floral y Frutos Rojos -   Harmony  - Lavanda -  Trop y Coco  - Twin Coco VIbes - Tropical Floral - Twin Vainilla",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
+  },
+
+  // ===== ALMACÉN (aceites, granolas, yerbas) =====
+  {
+    id: "5140",
+    name: "Aceite de Oliva Virgen Extra Olei & Co Clásico 500ml",
+    category: "almacen",
+    subcategory: "",
+    price: 18600,
+    image: "/products/5140.png",
+    description: "Corazón de Lunlunta. Aceite de oliva virgen extra en botella de 500 ml.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "5148",
+    name: "Aceite de Oliva Virgen Extra Olei & Co Blend Jarra 250ml",
+    category: "almacen",
+    subcategory: "",
+    price: 14500,
+    image: "/products/5148.png",
+    description: "Corazón de Lunlunta. Blend virgen extra en jarra de 250 ml.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "5141",
+    name: "Aceite de Oliva Virgen Extra Olei & Co Bidón 2L",
+    category: "almacen",
+    subcategory: "",
+    price: 61900,
+    image: "/products/5141.png",
+    description: "Corazón de Lunlunta. Aceite de oliva virgen extra en bidón de 2 litros.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "5149",
+    name: "Estuche Olei & Co x6 (4 aceites + 2 acetos) 28ml",
+    category: "almacen",
+    subcategory: "",
+    price: 30700,
+    image: "/products/5149.png",
+    description: "Corazón de Lunlunta. Estuche con 4 aceites de oliva y 2 acetos de 28 ml.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3468",
+    name: "Granola Protein Chocolate GoNatural 250g",
+    category: "almacen",
+    subcategory: "",
+    price: 8300,
+    image: "/products/3468.png",
+    description: "Proteína vegetal, cereales, miel, frutos secos y chocolate amargo.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3467",
+    name: "Granola Protein Manzana GoNatural 250g",
+    category: "almacen",
+    subcategory: "",
+    price: 8300,
+    image: "/products/3467.png",
+    description: "Proteína vegetal, cereales, fibra natural, cubos de manzana y miel.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3445",
+    name: "Granola Crunch GoNatural 290g",
+    category: "almacen",
+    subcategory: "",
+    price: 4450,
+    image: "/products/3445.png",
+    description: "Coco, maní y pasas de uva.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3446",
+    name: "Granola Berries GoNatural 290g",
+    category: "almacen",
+    subcategory: "",
+    price: 7250,
+    image: "/products/3446.png",
+    description: "Quinoa, frutillas, cranberries, almendras y pasas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3447",
+    name: "Granola Seeds & Nuts GoNatural 290g",
+    category: "almacen",
+    subcategory: "",
+    price: 6350,
+    image: "/products/3447.png",
+    description: "Avena, semillas de girasol, almendras, quinoa, avellanas y miel.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3302",
+    name: "Yerba Cachamai Tradicional 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 2050,
+    image: "/products/3302.png",
+    description: "Yerba mate tradicional.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3303",
+    name: "Yerba Cachamai Tradicional 1kg",
+    category: "almacen",
+    subcategory: "",
+    price: 3850,
+    image: "/products/3303.png",
+    description: "Yerba mate tradicional.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3304",
+    name: "Yerba Cachamate Hierbas Digestivas con Manzanilla 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 1750,
+    image: "/products/3304.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3305",
+    name: "Yerba Cachamate Hierbas Digestivas con Manzanilla 1kg",
+    category: "almacen",
+    subcategory: "",
+    price: 3250,
+    image: "/products/3305.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3306",
+    name: "Yerba Cachamate Hierbas Digestivas con Boldo 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 1750,
+    image: "/products/3306.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3307",
+    name: "Yerba Cachamate Hierbas Digestivas con Boldo 1kg",
+    category: "almacen",
+    subcategory: "",
+    price: 3250,
+    image: "/products/3307.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3308",
+    name: "Yerba Cachamate Hierbas Serranas Cedrón y Menta 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 1750,
+    image: "/products/3308.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3309",
+    name: "Yerba Cachamate Hierbas Serranas Menta y Peperina 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 1750,
+    image: "/products/3309.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3310",
+    name: "Yerba Cachamate Hierbas Pampeanas Menta y Eucalipto 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 2250,
+    image: "/products/3310.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3311",
+    name: "Yerba Cachamate Hierbas del Litoral Lemongrass y Cedrón 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 2250,
+    image: "/products/3311.png",
+    description: "Yerba mate compuesta con hierbas.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3312",
+    name: "Yerba Cachamate Naranja 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 2250,
+    image: "/products/3312.png",
+    description: "Yerba mate saborizada.",
+    available: true,
+    featured: false,
+  },
+  {
+    id: "3313",
+    name: "Yerba Cachamate Coco 500g",
+    category: "almacen",
+    subcategory: "",
+    price: 2250,
+    image: "/products/3313.png",
+    description: "Yerba mate saborizada.",
+    available: true,
+    featured: false,
   },
 ];

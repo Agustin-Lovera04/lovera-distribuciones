@@ -1,4 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useReducer } from 'react'
+import { products } from '../data/products.js'
+import { activeOffers } from '../config/promo.js'
 
 const STORAGE_KEY = 'lovera-cart-v1'
 const MAX_QTY = 99 // tope razonable para evitar errores de tipeo / abuso
@@ -24,10 +26,13 @@ function readInitialCart() {
           item.price >= 0 &&
           typeof item.quantity === 'number'
       )
-      .map((item) => ({
-        ...item,
-        quantity: clampQty(item.quantity),
-      }))
+      // Se toma el precio actual, no el guardado. Lo que ya no está a la venta
+      // (o era de una promo apagada) se quita del pedido.
+      .flatMap((item) => {
+        const current = [...activeOffers, ...products].find((p) => p.id === item.id)
+        if (!current || current.available === false || !current.price) return []
+        return [{ id: current.id, name: current.name, price: current.price, image: current.image, quantity: clampQty(item.quantity) }]
+      })
   } catch {
     return []
   }

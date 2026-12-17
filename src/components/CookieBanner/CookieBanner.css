@@ -3,12 +3,12 @@
   right: 24px;
   bottom: 24px;
   z-index: 9999;
-  width: min(440px, calc(100% - 32px));
+  width: 400px;
   padding: 24px;
   color: #f8f5ed;
-  background: #171717;
-  border: 1px solid rgba(212, 175, 55, 0.5);
-  border-radius: 14px;
+  background: var(--navy);
+  border: 1px solid var(--gold);
+  border-radius: 0;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
   animation: cookie-banner-enter 0.3s ease-out;
 }
@@ -21,7 +21,7 @@
 
 .cookie-banner__title {
   margin: 0 0 10px;
-  color: #d4af37;
+  color: var(--gold);
   font-size: 1.15rem;
   line-height: 1.4;
 }
@@ -52,8 +52,8 @@
 .cookie-banner__button {
   min-height: 44px;
   padding: 10px 18px;
-  border: 1px solid #d4af37;
-  border-radius: 7px;
+  border: 1px solid var(--gold);
+  border-radius: 0;
   font: inherit;
   font-size: 0.9rem;
   font-weight: 600;
@@ -65,8 +65,8 @@
 
 .cookie-banner__button--primary {
   flex: 1;
-  color: #171717;
-  background: #d4af37;
+  color: var(--navy);
+  background: var(--gold);
 }
 
 .cookie-banner__button--primary:hover {
@@ -79,7 +79,7 @@
 }
 
 .cookie-banner__button--secondary:hover {
-  color: #171717;
+  color: var(--navy);
   background: #f8f5ed;
   border-color: #f8f5ed;
 }
@@ -104,18 +104,19 @@
 
 @media (max-width: 480px) {
   .cookie-banner {
-    right: 16px;
-    bottom: 16px;
-    width: calc(100% - 32px);
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
     padding: 20px;
   }
 
   .cookie-banner__actions {
-    flex-direction: column;
+    flex-direction: row;
   }
 
   .cookie-banner__button {
-    width: 100%;
+    flex: 1;
   }
 }
 

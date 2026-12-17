@@ -1,0 +1,26 @@
+.promo-bar { display: block; padding: 11px var(--margin); background: var(--gold); color: var(--navy); text-align: center; font-size: 16px; line-height: 1.3; text-decoration: none; }
+.promo-bar:hover { background: var(--gold-light); }
+
+.promo { padding: 56px 0; background: var(--gold); color: var(--navy); }
+.promo__head { margin-bottom: 24px; }
+.promo__head h2 { font-size: 96px; }
+.promo__head p { margin: 8px 0 0; font-size: 20px; font-weight: 700; }
+.promo__list { display: flex; flex-direction: column; gap: 16px; }
+.offer { flex: 1; display: flex; flex-direction: column; background: #fff; }
+.offer img { width: 100%; height: 260px; padding: 20px; object-fit: contain; }
+.offer__body { flex: 1; display: flex; flex-direction: column; padding: 4px 20px 24px; }
+.offer h3 { font-family: var(--font-text); font-size: 22px; font-weight: 700; line-height: 1.25; text-transform: none; }
+.offer__text { margin: 8px 0 0; }
+.offer__price { margin: auto 0 0; padding-top: 16px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+.offer__price s { font-size: 20px; color: var(--ink-muted); }
+.offer__price strong { font-family: var(--font-display); font-size: 84px; font-weight: 400; line-height: 1; }
+
+@media (min-width: 900px) {
+  .promo { padding: 80px 0; }
+  .promo__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
+  .promo__head h2 { font-size: 170px; }
+  .promo__list { flex-direction: row; }
+  .offer { flex-direction: row; }
+  .offer img { width: 44%; height: 400px; }
+  .offer__body { padding: 32px 32px 32px 8px; }
+}

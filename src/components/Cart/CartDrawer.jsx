@@ -122,10 +122,10 @@ export default function CartDrawer({ onClose }) {
                 <strong>{formatPrice(totalPrice)}</strong>
               </div>
               <p className="cart-drawer__note">
-                Precios informativos. El negocio confirma precio, stock y entrega al recibir tu mensaje.
+                Te confirmamos precio, stock y entrega por WhatsApp. Si llevás por caja o pack, te pasamos el precio con descuento.
               </p>
               <a className="button button--block" href={whatsappLink} target="_blank" rel="noopener noreferrer">
-                Confirmar pedido por WhatsApp
+                Enviar pedido por WhatsApp
               </a>
               <button type="button" className="text-button" onClick={clear}>
                 Vaciar carrito
