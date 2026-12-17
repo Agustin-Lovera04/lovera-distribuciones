@@ -6,17 +6,25 @@ import '@fontsource/league-gothic'
 import '@fontsource-variable/hanken-grotesk'
 // Animaciones de entrada
 import 'aos/dist/aos.css'
-import App from './App.jsx'
-import { CartProvider } from './context/CartContext.jsx'
+import { loadPrices } from './data/livePrices.js'
 import './index.css'
 
-// HashRouter: evita 404 al refrescar o compartir links en GitHub Pages.
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <HashRouter>
-      <CartProvider>
-        <App />
-      </CartProvider>
-    </HashRouter>
-  </React.StrictMode>
-)
+// Primero se leen los precios de la planilla y después se dibuja la web.
+async function start() {
+  await loadPrices()
+  const { default: App } = await import('./App.jsx')
+  const { CartProvider } = await import('./context/CartContext.jsx')
+
+  // HashRouter: evita 404 al refrescar o compartir links en GitHub Pages.
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      <HashRouter>
+        <CartProvider>
+          <App />
+        </CartProvider>
+      </HashRouter>
+    </React.StrictMode>
+  )
+}
+
+start()

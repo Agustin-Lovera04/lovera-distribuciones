@@ -2,6 +2,8 @@
 // Ej: "Caja de 12 u. $14.200 c/u"  ->  { qty: 12, price: 14200 }
 // Si no hay, o no conviene frente al precio unitario, devuelve null.
 export function getBulk(product) {
+  // Si el precio vino de la planilla, manda ese.
+  if (product.bulk !== undefined) return product.bulk
   const text = product.description || ''
   const qty = text.match(/^(?:caja|pack)[^\d$]*(\d+)/i)
   const price = text.match(/\$\s*([\d.]+)\s*(?:c\s*)?\/\s*u/i)

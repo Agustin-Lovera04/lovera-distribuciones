@@ -54,7 +54,7 @@ export const products = [
     price: 26000, // solo número, sin $ ni puntos
     image: "/products/SirEdward700.png",
     description:
-      " whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
+      "Pack de 3 u. $23.950 c/u ---- whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -66,7 +66,7 @@ export const products = [
     price: 63300, // solo número, sin $ ni puntos
     image: "/products/SirEdward700.png",
     description:
-      " whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
+      "Pack de 3 u. $58.400 c/u ---- whisky escocés tipo Blended Scotch Whisky (mezcla de whiskies de malta y de grano), elaborado en Escocia y perteneciente al grupo francés La Martiniquaise-Bardinet.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -78,7 +78,7 @@ export const products = [
     price: 133000, // solo número, sin $ ni puntos
     image: "/products/JuraCask.jpg",
     description:
-      "whisky escocés single malt originario de la remota isla de Jura, caracterizado por un perfil suave, fresco, frutado y equilibrado.",
+      "Pack de 3 u. $122.750 c/u ---- whisky escocés single malt originario de la remota isla de Jura, caracterizado por un perfil suave, fresco, frutado y equilibrado.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -90,7 +90,7 @@ export const products = [
     price: 186800, // solo número, sin $ ni puntos
     image: "/products/Jura12a.jpg",
     description:
-      "whisky escocés de malta (single malt) elaborado en la remota isla de Jura, Escocia, reconocido por su perfil equilibrado entre dulzor, fruta y un sutil toque ahumado y marino. Madurado durante 12 años.",
+      "Pack de 3 u. $172.400 c/u ---- whisky escocés de malta (single malt) elaborado en la remota isla de Jura, Escocia, reconocido por su perfil equilibrado entre dulzor, fruta y un sutil toque ahumado y marino. Madurado durante 12 años.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -102,7 +102,7 @@ export const products = [
     price: 389100, // solo número, sin $ ni puntos
     image: "/products/Jura18a.jpg",
     description:
-      "Madura durante 18 años en barricas de roble blanco americano que previamente contuvieron bourbon, y luego recibe un acabado especial en barricas de vino tinto Premier Grand Cru Classé de Burdeos (Francia).",
+      "Pack de 3 u. $359.100 c/u ---- Madura durante 18 años en barricas de roble blanco americano que previamente contuvieron bourbon, y luego recibe un acabado especial en barricas de vino tinto Premier Grand Cru Classé de Burdeos (Francia).",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -114,7 +114,7 @@ export const products = [
     price: 256100, // solo número, sin $ ni puntos
     image: "/products/Dalmore12a.jpg",
     description:
-      "Una obra maestra de las Highlands escocesas, reconocida mundialmente por su elegancia, complejidad y su característico emblema del ciervo de 12 puntas (símbolo del clan Mackenzie). Madurado 9 años en roble blanco y 3 en exclusivas barricas de jerez Matusalem Oloroso de 30 años.",
+      "Pack de 3 u. $236.400 c/u ---- Una obra maestra de las Highlands escocesas, reconocida mundialmente por su elegancia, complejidad y su característico emblema del ciervo de 12 puntas (símbolo del clan Mackenzie). Madurado 9 años en roble blanco y 3 en exclusivas barricas de jerez Matusalem Oloroso de 30 años.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -126,7 +126,7 @@ export const products = [
     price: 556500, // solo número, sin $ ni puntos
     image: "/products/Dalmore15a.jpg",
     description:
-      "Añejado primero en roble de bourbon y luego terminado en tres estilos diferentes de Jerez (Apostoles, Amoroso y Matusalem Oloroso). Es mucho más untuoso, denso y complejo, con notas marcadas de mermelada de naranja, canela, clavo de olor y fruta navideña.",
+      "Pack de 3 u. $513.700 c/u ---- Añejado primero en roble de bourbon y luego terminado en tres estilos diferentes de Jerez (Apostoles, Amoroso y Matusalem Oloroso). Es mucho más untuoso, denso y complejo, con notas marcadas de mermelada de naranja, canela, clavo de olor y fruta navideña.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -138,7 +138,7 @@ export const products = [
     price: 1280400, // solo número, sin $ ni puntos
     image: "/products/Dalmore18a.jpg",
     description:
-      "Una obra maestra de maduración prolongada. Pasa 14 años en roble americano y 4 años finales en botas de Jerez Matusalem Oloroso de 30 años. Ofrece una profundidad sublime con recuerdos de chocolate amargo, café espresso, regaliz y cítricos maduros. Un whisky de colección y alta gama.",
+      "Pack de 3 u. $1.181.900 c/u ---- Una obra maestra de maduración prolongada. Pasa 14 años en roble americano y 4 años finales en botas de Jerez Matusalem Oloroso de 30 años. Ofrece una profundidad sublime con recuerdos de chocolate amargo, café espresso, regaliz y cítricos maduros. Un whisky de colección y alta gama.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -150,7 +150,7 @@ export const products = [
     price: 122400, // solo número, sin $ ni puntos
     image: "/products/BruichladdichClassic.jpg",
     description:
-      "Whiskies artesanales puros de la mítica isla de Islay, sin filtrado en frío ni colorantes. Desde la elegancia floral y costera hasta la potencia intensamente ahumada de la turba.",
+      "Pack de 3 u. $112.950 c/u ---- Whiskies artesanales puros de la mítica isla de Islay, sin filtrado en frío ni colorantes. Desde la elegancia floral y costera hasta la potencia intensamente ahumada de la turba.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -162,7 +162,7 @@ export const products = [
     price: 85400, // solo número, sin $ ni puntos
     image: "/products/GlenMoraySherry.jpg",
     description:
-      "Solo los mejores barriles de jerez Oloroso se utilizan para madurar este extraordinario single malt. La inconfundible vainilla y el roble del Elgin Classic aún son evidentes pero, se amalgaman con vibrantes sabores de frutos secos y notas terrosas provenientes de su paso por barricas ex-jerez, logrando así un whisky multifacético.",
+      "Pack de 3 u. $78.800 c/u ---- Solo los mejores barriles de jerez Oloroso se utilizan para madurar este extraordinario single malt. La inconfundible vainilla y el roble del Elgin Classic aún son evidentes pero, se amalgaman con vibrantes sabores de frutos secos y notas terrosas provenientes de su paso por barricas ex-jerez, logrando así un whisky multifacético.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -174,7 +174,7 @@ export const products = [
     price: 148800, // solo número, sin $ ni puntos
     image: "/products/GlenMoray12a.jpg",
     description:
-      "Whisky escocés de malta única (single malt) procedente de la región de Speyside, añejado en barricas de roble americano ex-bourbon.",
+      "Pack de 3 u. $137.300 c/u ---- Whisky escocés de malta única (single malt) procedente de la región de Speyside, añejado en barricas de roble americano ex-bourbon.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -186,7 +186,7 @@ export const products = [
     price: 219200, // solo número, sin $ ni puntos
     image: "/products/GlenMoray15a.jpg",
     description:
-      "Whisky escocés de malta (Single Malt Scotch Whisky) originario de la región de Speyside, añejado durante 15 años en una combinación de barricas de roble americano y barricas de jerez (sherry)",
+      "Pack de 3 u. $202.300 c/u ---- Whisky escocés de malta (Single Malt Scotch Whisky) originario de la región de Speyside, añejado durante 15 años en una combinación de barricas de roble americano y barricas de jerez (sherry)",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -198,7 +198,7 @@ export const products = [
     price: 439200, // solo número, sin $ ni puntos
     image: "/products/GlenMoray18a.jpg",
     description:
-      "Whisky escocés de pura malta (single malt) de Speyside, añejado íntegramente durante 18 años en barricas de roble americano de primer uso",
+      "Pack de 3 u. $405.400 c/u ---- Whisky escocés de pura malta (single malt) de Speyside, añejado íntegramente durante 18 años en barricas de roble americano de primer uso",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -210,7 +210,7 @@ export const products = [
     price: 92600, // solo número, sin $ ni puntos
     image: "/products/Chivas1lt.jpg",
     description:
-      "Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
+      "Pack de 3 u. $85.450 c/u ---- Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -222,7 +222,7 @@ export const products = [
     price: 54400, // solo número, sin $ ni puntos
     image: "/products/Chivas1lt.jpg",
     description:
-      "Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
+      "Pack de 3 u. $50.200 c/u ---- Blended Scotch Whisky añejado por un mínimo de 12 años en barricas de roble americano y europeo.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -234,7 +234,7 @@ export const products = [
     price: 110700, // solo número, sin $ ni puntos
     image: "/products/ChivasMizunara.jpg",
     description:
-      "Whisky escocés blended único, caracterizado por un acabado parcial en barricas de roble japonés Mizunara, una de las maderas más escasas, porosas y valoradas del mundo.",
+      "Pack de 3 u. $102.100 c/u ---- Whisky escocés blended único, caracterizado por un acabado parcial en barricas de roble japonés Mizunara, una de las maderas más escasas, porosas y valoradas del mundo.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -246,7 +246,7 @@ export const products = [
     price: 116900, // solo número, sin $ ni puntos
     image: "/products/ChivasGold.jpg",
     description:
-      "Whisky escocés blended de 15 años que destaca por su acabado selectivo en barricas que previamente contuvieron Cognac Grande Champagne.",
+      "Pack de 3 u. $107.900 c/u ---- Whisky escocés blended de 15 años que destaca por su acabado selectivo en barricas que previamente contuvieron Cognac Grande Champagne.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -258,7 +258,7 @@ export const products = [
     price: 30900, // solo número, sin $ ni puntos
     image: "/products/Ballantine.jpg",
     description:
-      "Ballantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
+      "Pack de 3 u. $28.450 c/u ---- Ballantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -270,7 +270,7 @@ export const products = [
     price: 42600, // solo número, sin $ ni puntos
     image: "/products/Balla7Yo.png",
     description:
-      "El Ballantine's 7 Años Bourbon Finish es un whisky escocés blended que combina 7 años de añejamiento en barricas de roble con un paso final por barricas de bourbonBallantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
+      "Pack de 3 u. $39.250 c/u ---- El Ballantine's 7 Años Bourbon Finish es un whisky escocés blended que combina 7 años de añejamiento en barricas de roble con un paso final por barricas de bourbonBallantine’s Finest es un complejo, refinado y elegante whisky blended escocés, su sabor se considera ideal para satisfacer el estilo moderno. El color dorado claro de la marca y su inconfundible sabor provienen de una compleja mezcla de whiskies de malta y granos seleccionados especialmente.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -282,7 +282,7 @@ export const products = [
     price: 42100, // solo número, sin $ ni puntos
     image: "/products/Jameson.jpg",
     description:
-      "Whisky irlandés blend triple destilado, reconocido mundialmente por su suavidad y versatilidad",
+      "Pack de 3 u. $38.850 c/u ---- Whisky irlandés blend triple destilado, reconocido mundialmente por su suavidad y versatilidad",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -294,7 +294,7 @@ export const products = [
     price: 98700, // solo número, sin $ ni puntos
     image: "/products/GlenLivet.jpg",
     description:
-      "The Glenlivet 12 Años Single Malt es un referente mundial de la categoría Scotch Single Malt, considerado también como el whisky Single Malt Patrón de la región Speyside.",
+      "Pack de 3 u. $91.100 c/u ---- The Glenlivet 12 Años Single Malt es un referente mundial de la categoría Scotch Single Malt, considerado también como el whisky Single Malt Patrón de la región Speyside.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -306,7 +306,7 @@ export const products = [
     price: 15700, // solo número, sin $ ni puntos
     image: "/products/Blenders.jpg",
     description:
-      "Blend nacional de perfil suave y accesible, elaborado con una combinación de maltas escocesas añejas y alcoholes de grano locales",
+      "Pack de 3 u. $14.450 c/u ---- Blend nacional de perfil suave y accesible, elaborado con una combinación de maltas escocesas añejas y alcoholes de grano locales",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -318,7 +318,7 @@ export const products = [
     price: 8300, // solo número, sin $ ni puntos
     image: "/products/DobleV.jpg",
     description:
-      "Disfruta del sabor equilibrado y la suavidad del Whisky Nacional Doble V. Una excelente opción por su gran relación calidad-precio, perfecta para compartir con amigos, armar tragos o sumar a tu barra.",
+      "Pack de 3 u. $7.650 c/u ---- Disfruta del sabor equilibrado y la suavidad del Whisky Nacional Doble V. Una excelente opción por su gran relación calidad-precio, perfecta para compartir con amigos, armar tragos o sumar a tu barra.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -330,7 +330,7 @@ export const products = [
     price: 74900, // solo número, sin $ ni puntos
     image: "/products/CorralejoBlanco.jpg",
     description:
-      "Tequila 100% de agave, que se obtiene de la doble destilación de los mostos fermentados del agave azul Tequilana Weber. Tequila Corralejo es de sabor suave pero con un carácter fuerte, cuenta con una amplia gama de tonalidades propias de la madera del roble americano donde se reposa.",
+      "Pack de 3 u. $69.050 c/u ---- Tequila 100% de agave, que se obtiene de la doble destilación de los mostos fermentados del agave azul Tequilana Weber. Tequila Corralejo es de sabor suave pero con un carácter fuerte, cuenta con una amplia gama de tonalidades propias de la madera del roble americano donde se reposa.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -342,7 +342,7 @@ export const products = [
     price: 92500, // solo número, sin $ ni puntos
     image: "/products/CorralejoReposado.jpg",
     description:
-      "Destilado 100% de agave azul (Tequilana Weber), originario de Pénjamo, Guanajuato, México. Se destaca por su inconfundible botella azul de vidrio soplado y un proceso de reposo de 4 meses",
+      "Pack de 3 u. $85.300 c/u ---- Destilado 100% de agave azul (Tequilana Weber), originario de Pénjamo, Guanajuato, México. Se destaca por su inconfundible botella azul de vidrio soplado y un proceso de reposo de 4 meses",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -354,7 +354,7 @@ export const products = [
     price: 118900, // solo número, sin $ ni puntos
     image: "/products/CorralejoAñejo.jpg",
     description:
-      "Destilado 100% de agave azul (Tequilana Weber), elaborado en la histórica Hacienda de Corralejo en Pénjamo, Guanajuato, México.",
+      "Pack de 3 u. $109.700 c/u ---- Destilado 100% de agave azul (Tequilana Weber), elaborado en la histórica Hacienda de Corralejo en Pénjamo, Guanajuato, México.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -366,7 +366,7 @@ export const products = [
     price: 53600, // solo número, sin $ ni puntos
     image: "/products/RoseTequila.jpg",
     description:
-      "Tequila Rose Strawberry Cream es un licor que combina crema de leche con sabor a frutillas y un toque sutil de tequila (15% ABV).",
+      "Pack de 3 u. $49.450 c/u ---- Tequila Rose Strawberry Cream es un licor que combina crema de leche con sabor a frutillas y un toque sutil de tequila (15% ABV).",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -378,7 +378,7 @@ export const products = [
     price: 29500, // solo número, sin $ ni puntos
     image: "/products/BrokerGin.jpg",
     description:
-      "Gin inglés clásico y fresco, con enebro marcado, cítricos y especias suaves. El equilibrado ideal para un Gin Tonic perfecto o para impresionar a amantes de los cócteles de autor.  Ganador a el Mejor Gin del mundo",
+      "Pack de 4 u. $22.100 c/u ---- Gin inglés clásico y fresco, con enebro marcado, cítricos y especias suaves. El equilibrado ideal para un Gin Tonic perfecto o para impresionar a amantes de los cócteles de autor.  Ganador a el Mejor Gin del mundo",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -390,7 +390,7 @@ export const products = [
     price: 79200, // solo número, sin $ ni puntos
     image: "/products/Botanistslay.jpg",
     description:
-      "Ginebra seca artesanal prémium originaria de la isla de Islay, Escocia, elaborada en la destilería Bruichladdich",
+      "Pack de 3 u. $73.050 c/u ---- Ginebra seca artesanal prémium originaria de la isla de Islay, Escocia, elaborada en la destilería Bruichladdich",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -402,7 +402,7 @@ export const products = [
     price: 34300, // solo número, sin $ ni puntos
     image: "/products/Beefeater1000.jpg",
     description:
-      "Beefeater London Dry Gin es una ginebra icónica de estilo London Dry, elaborada en el corazón de Londres con una receta tradicional que se mantiene desde el siglo XIX.",
+      "Pack de 3 u. $31.550 c/u ---- Beefeater London Dry Gin es una ginebra icónica de estilo London Dry, elaborada en el corazón de Londres con una receta tradicional que se mantiene desde el siglo XIX.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -414,7 +414,7 @@ export const products = [
     price: 34300, // solo número, sin $ ni puntos
     image: "/products/BeefeaterOrange.jpg",
     description:
-      "Gin elaborado mediante la fusión de cáscaras de naranja. De aroma y sabor cítrico fresco, a naranja, perfectamente armonizados con las notas clásicas de enebro y otros cítricos.",
+      "Pack de 3 u. $31.600 c/u ---- Gin elaborado mediante la fusión de cáscaras de naranja. De aroma y sabor cítrico fresco, a naranja, perfectamente armonizados con las notas clásicas de enebro y otros cítricos.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -426,7 +426,7 @@ export const products = [
     price: 34300, // solo número, sin $ ni puntos
     image: "/products/BeefeaterPink.jpg",
     description:
-      "Ginebra rosada y vibrante que combina la receta tradicional de Beefeater London Dry con un toque natural y dulce de frutillas.",
+      "Pack de 3 u. $31.600 c/u ---- Ginebra rosada y vibrante que combina la receta tradicional de Beefeater London Dry con un toque natural y dulce de frutillas.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -438,7 +438,7 @@ export const products = [
     price: 13900, // solo número, sin $ ni puntos
     image: "/products/Brighton.jpg",
     description:
-      "Gin de origen nacional (desarrollado por Pernod Ricard Argentina) de estilo clásico, pensado como una opción equilibrada, accesible y versátil para coctelería.",
+      "Pack de 3 u. $12.800 c/u ---- Gin de origen nacional (desarrollado por Pernod Ricard Argentina) de estilo clásico, pensado como una opción equilibrada, accesible y versátil para coctelería.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -450,7 +450,7 @@ export const products = [
     price: 43100, // solo número, sin $ ni puntos
     image: "/products/Santa T. Gran Reserva 5 años.jpg",
     description:
-      "Ron añejo venezolano de cuerpo suave, ideal para disfrutar solo, con hielo o en cócteles como el Cuba Libre",
+      "Pack de 3 u. $39.750 c/u ---- Ron añejo venezolano de cuerpo suave, ideal para disfrutar solo, con hielo o en cócteles como el Cuba Libre",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -462,7 +462,7 @@ export const products = [
     price: 114000, // solo número, sin $ ni puntos
     image: "/products/Santa Teresa 1796.jpg",
     description:
-      "Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
+      "Pack de 3 u. $105.200 c/u ---- Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -474,7 +474,7 @@ export const products = [
     price: 24400, // solo número, sin $ ni puntos
     image: "/products/havana3a.jpg",
     description:
-      "Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
+      "Pack de 3 u. $22.500 c/u ---- Destilado súper premium de origen venezolano, reconocido a nivel internacional por su exclusivo método de añejamiento artesanal.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -485,7 +485,7 @@ export const products = [
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 23200, // solo número, sin $ ni puntos
     image: "/products/Malibu.jpg",
-    description: "Licor de ron caribeño con extracto natural de coco",
+    description: "Pack de 3 u. $21.350 c/u ---- Licor de ron caribeño con extracto natural de coco",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -497,7 +497,7 @@ export const products = [
     price: 26900, // solo número, sin $ ni puntos
     image: "/products/Bardinet.jpg",
     description:
-      "Destilado francés de origen tradicional, elaborado y envejecido en barricas de roble en las cavas de Bardinet cerca de Burdeos",
+      "Pack de 3 u. $24.800 c/u ---- Destilado francés de origen tradicional, elaborado y envejecido en barricas de roble en las cavas de Bardinet cerca de Burdeos",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -509,7 +509,7 @@ export const products = [
     price: 55400, // solo número, sin $ ni puntos
     image: "/products/Soberano.jpg",
     description:
-      "Brandy español criado por el sistema de soleras y criaderas en botas de Jerez que antes tuvieron vino. De ahí salen sus notas de pasas y madera dulce. Se toma solo, con hielo o con cola.",
+      "Pack de 3 u. $51.100 c/u ---- Brandy español criado por el sistema de soleras y criaderas en botas de Jerez que antes tuvieron vino. De ahí salen sus notas de pasas y madera dulce. Se toma solo, con hielo o con cola.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -521,7 +521,7 @@ export const products = [
     price: 215700, // solo número, sin $ ni puntos
     image: "/products/Lepanto.jpg",
     description:
-      "Una joya única de Jerez. El Brandy Lepanto Solera Gran Reserva es el único brandy producido íntegramente en Jerez mediante doble destilación en alambiques de cobre (método Charentais) y un envejecimiento mínimo de 12 años en botas de roble americano que previamente contuvieron vino Tío Pepe.",
+      "Pack de 3 u. $199.050 c/u ---- Una joya única de Jerez. El Brandy Lepanto Solera Gran Reserva es el único brandy producido íntegramente en Jerez mediante doble destilación en alambiques de cobre (método Charentais) y un envejecimiento mínimo de 12 años en botas de roble americano que previamente contuvieron vino Tío Pepe.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -533,7 +533,7 @@ export const products = [
     price: 56300, // solo número, sin $ ni puntos
     image: "/products/Pisco.jpg",
     description:
-      "Pisco Humani, toda la linea - Quebranta - Acholado - Italia - Torontel.",
+      "Pack de 3 u. $51.900 c/u ---- Pisco Humani, toda la linea - Quebranta - Acholado - Italia - Torontel.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -545,7 +545,7 @@ export const products = [
     price: 70400, // solo número, sin $ ni puntos
     image: "/products/Humani Mosto Verde Quebranta.jpg",
     description:
-      "Destilado peruano de alta gama, elaborado en el Valle de Chincha, Ica, a partir de la fermentación interrumpida de uva Quebranta",
+      "Pack de 4 u. $52.750 c/u ---- Destilado peruano de alta gama, elaborado en el Valle de Chincha, Ica, a partir de la fermentación interrumpida de uva Quebranta",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -557,7 +557,7 @@ export const products = [
     price: 46500, // solo número, sin $ ni puntos
     image: "/products/Amaretto Disaronno.jpg",
     description:
-      "El Amaretto Disaronno 700ml es el licor italiano más vendido del mundo, reconocido por su sabor agridulce a almendras y su icónica botella rectangular.",
+      "Pack de 3 u. $42.850 c/u ---- El Amaretto Disaronno 700ml es el licor italiano más vendido del mundo, reconocido por su sabor agridulce a almendras y su icónica botella rectangular.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -569,7 +569,7 @@ export const products = [
     price: 28600, // solo número, sin $ ni puntos
     image: "/products/WildAfricaCream.png",
     description:
-      "Licor crema sudafricano de 17% vol. de alcohol, elaborado con crema fresca de leche de vacas de libre pastoreo, caramelo, vainilla y un suave toque de frutos secos",
+      "Pack de 3 u. $26.350 c/u ---- Licor crema sudafricano de 17% vol. de alcohol, elaborado con crema fresca de leche de vacas de libre pastoreo, caramelo, vainilla y un suave toque de frutos secos",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -581,7 +581,7 @@ export const products = [
     price: 28600, // solo número, sin $ ni puntos
     image: "/products/WildChocolate.jpg",
     description:
-      "Licor cremoso de origen sudafricano (estilo crema tipo Baileys), caracterizado por su textura aterciopelada y su sabor intenso a cacao combinado con crema fresca y notas de vainilla.",
+      "Pack de 3 u. $26.350 c/u ---- Licor cremoso de origen sudafricano (estilo crema tipo Baileys), caracterizado por su textura aterciopelada y su sabor intenso a cacao combinado con crema fresca y notas de vainilla.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -593,7 +593,7 @@ export const products = [
     price: 51200, // solo número, sin $ ni puntos
     image: "/products/TioPepe.jpg",
     description:
-      "Vino fino seco clásico de España, ideal para destacar en tu catálogo de ventas gracias a su perfil fresco, su versatilidad gastronómica y el prestigio de la bodega González Byass.",
+      "Pack de 3 u. $47.200 c/u ---- Vino fino seco clásico de España, ideal para destacar en tu catálogo de ventas gracias a su perfil fresco, su versatilidad gastronómica y el prestigio de la bodega González Byass.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -605,7 +605,7 @@ export const products = [
     price: 11800, // solo número, sin $ ni puntos
     image: "/products/TiaMaria.jpg",
     description:
-      "Licor de café número 1 en ventas en la Argentina y el número 2 a nivel mundial, de origen jamaicano, ideal para destacar en una publicación de venta.",
+      "Pack de 3 u. $10.800 c/u ---- Licor de café número 1 en ventas en la Argentina y el número 2 a nivel mundial, de origen jamaicano, ideal para destacar en una publicación de venta.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -617,7 +617,7 @@ export const products = [
     price: 16600, // solo número, sin $ ni puntos
     image: "/products/TiaMariaCreamy.jpg",
     description:
-      "Suave y deliciosa crema de licor que fusiona el clásico sabor del café de Tía María con crema fresca de leche y finas esencias de vainilla.",
+      "Pack de 3 u. $15.250 c/u ---- Suave y deliciosa crema de licor que fusiona el clásico sabor del café de Tía María con crema fresca de leche y finas esencias de vainilla.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -629,7 +629,7 @@ export const products = [
     price: 10700, // solo número, sin $ ni puntos
     image: "/products/Cusenier.jpg",
     description:
-      "Caracao - Cognac - Dulce de leche - Chocolate - Melon - Menta - Frutilla - Huevo - Limoncello. ",
+      "Pack de 3 u. $9.850 c/u ---- Caracao - Cognac - Dulce de leche - Chocolate - Melon - Menta - Frutilla - Huevo - Limoncello.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -641,7 +641,7 @@ export const products = [
     price: 9800, // solo número, sin $ ni puntos
     image: "/products/Ramazzotti.jpg",
     description:
-      "Aperitivo italiano moderno y fresco de color rosado brillante, con una graduación alcohólica del 15%",
+      "Pack de 3 u. $9.050 c/u ---- Aperitivo italiano moderno y fresco de color rosado brillante, con una graduación alcohólica del 15%",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -653,7 +653,7 @@ export const products = [
     price: 11700, // solo número, sin $ ni puntos
     image: "/products/Buhero.jpg",
     description:
-      "Fernet artesanal elaborado en Argentina por Pernod Ricard, con una graduación alcohólica del 39%",
+      "Pack de 3 u. $10.800 c/u ---- Fernet artesanal elaborado en Argentina por Pernod Ricard, con una graduación alcohólica del 39%",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -665,7 +665,7 @@ export const products = [
     price: 5550, // solo número, sin $ ni puntos
     image: "/products/Capri.jpg",
     description:
-      "CONSULTAR DESCUENTO POR CANTIDAD - Fernet artesanal elaborado en Argentina por Pernod Ricard como 2da marca, con una graduación alcohólica del 40%",
+      "Pack de 3 u. $5.100 c/u ---- CONSULTAR DESCUENTO POR CANTIDAD - Fernet artesanal elaborado en Argentina por Pernod Ricard como 2da marca, con una graduación alcohólica del 40%",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -713,7 +713,7 @@ export const products = [
     price: 5750, // solo número, sin $ ni puntos
     image: "/products/PrivadoTorrontes.jpg",
     description:
-      "Pack 3u. $4.550 c/u ---- Clásico vino blanco argentino originario de Cafayate, Salta, y fue el primer Torrontés varietal comercializado en botella de vidrio en el país (1963)",
+      "Pack de 3 u. $5.250 c/u ---- Clásico vino blanco argentino originario de Cafayate, Salta, y fue el primer Torrontés varietal comercializado en botella de vidrio en el país (1963)",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -724,7 +724,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 6750, // solo número, sin $ ni puntos
     image: "/products/VinosCafayate.jpg",
-    description: "Pack 3u. $5.200 c/u ---- Malbec - Cabernet Sauvignon - Syrah",
+    description: "Pack de 4 u. $5.050 c/u ---- Malbec - Cabernet Sauvignon - Syrah",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -736,7 +736,7 @@ export const products = [
     price: 6750, // solo número, sin $ ni puntos
     image: "/products/CafayateRose.jpg",
     description:
-      "Pack 3u. $5.200 c/u ---- Rosado joven, fresco y equilibrado, ideal para destacar en la venta de bebidas por su perfil frutal y fácil de tomar.",
+      "Pack de 4 u. $5.050 c/u ---- Rosado joven, fresco y equilibrado, ideal para destacar en la venta de bebidas por su perfil frutal y fácil de tomar.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -748,7 +748,7 @@ export const products = [
     price: 6750, // solo número, sin $ ni puntos
     image: "/products/DulceTardio.jpg",
     description:
-      "Pack 3u. $5.200 c/u ---- Vino blanco intenso y fragante, ideal para quienes buscan un equilibrio perfecto entre dulzura natural y frescura.",
+      "Pack de 4 u. $5.050 c/u ---- Vino blanco intenso y fragante, ideal para quienes buscan un equilibrio perfecto entre dulzura natural y frescura.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -760,7 +760,7 @@ export const products = [
     price: 94200, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaMalbec.png",
     description:
-      "Un Malbec excepcional de 97 puntos (James Suckling), posicionado en el Top 30 de Argentina. Proveniente de los viñedos de altura en Gualtallary, este tinto de alta gama deleita con aromas complejos a frutas negras, notas minerales de grafito y cacao. En boca es amplio, estructurado y de gran concentración, ideal para acompañar carnes rojas a la parrilla gracias a sus 20 meses de crianza en roble francés.",
+      "Pack de 3 u. $62.750 c/u ---- Un Malbec excepcional de 97 puntos (James Suckling), posicionado en el Top 30 de Argentina. Proveniente de los viñedos de altura en Gualtallary, este tinto de alta gama deleita con aromas complejos a frutas negras, notas minerales de grafito y cacao. En boca es amplio, estructurado y de gran concentración, ideal para acompañar carnes rojas a la parrilla gracias a sus 20 meses de crianza en roble francés.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -772,7 +772,7 @@ export const products = [
     price: 79300, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaParcelMalbec.png",
     description:
-      "+2 unid. $56.000 ----- El Doña Paula Alluvia Parcel Malbec es un auténtico vino de parcela y el máximo exponente de la bodega. Es un 100% Malbec ultra premium elaborado mediante microvinificaciones a partir de un viñedo único cultivado en cabeza en Gualtallary, Valle de Uco, a 1.350 metros sobre el nivel del mar.",
+      "Pack de 3 u. $52.800 c/u ---- El Doña Paula Alluvia Parcel Malbec es un auténtico vino de parcela y el máximo exponente de la bodega. Es un 100% Malbec ultra premium elaborado mediante microvinificaciones a partir de un viñedo único cultivado en cabeza en Gualtallary, Valle de Uco, a 1.350 metros sobre el nivel del mar.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -784,7 +784,7 @@ export const products = [
     price: 79300, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaParcelIndios.png",
     description:
-      "Pack de 3unid. $49.000 c/u----- Un Malbec de culto con 95 puntos (James Suckling), nacido en el suelo calcáreo de El Cepillo. Este tinto ultra premium impacta con un color violeta profundo y aromas intensos a frutos rojos, flores y sutiles especias",
+      "Pack de 3 u. $52.800 c/u ---- Un Malbec de culto con 95 puntos (James Suckling), nacido en el suelo calcáreo de El Cepillo. Este tinto ultra premium impacta con un color violeta profundo y aromas intensos a frutos rojos, flores y sutiles especias",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -796,7 +796,7 @@ export const products = [
     price: 40700, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaAltaluviaMalbec.jpg",
     description:
-      "Pack 3 unid. $29.500 c/u ----- Un extraordinario Malbec de altura calificado con 95 puntos por James Suckling y Medalla Gran Oro (Guarda14). Elaborado con uvas de Gualtallary (Valle de Uco), este tinto de alta gama refleja fielmente su terroir con intensos aromas a ciruela madura, cedro y la clásica mineralidad calcárea de la zona. Sus 16 meses de crianza en roble francés le aportan una elegante textura en capas, con taninos filosos y un final largo y persistente en boca.",
+      "Pack de 3 u. $27.100 c/u ---- Un extraordinario Malbec de altura calificado con 95 puntos por James Suckling y Medalla Gran Oro (Guarda14). Elaborado con uvas de Gualtallary (Valle de Uco), este tinto de alta gama refleja fielmente su terroir con intensos aromas a ciruela madura, cedro y la clásica mineralidad calcárea de la zona. Sus 16 meses de crianza en roble francés le aportan una elegante textura en capas, con taninos filosos y un final largo y persistente en boca.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -808,7 +808,7 @@ export const products = [
     price: 40700, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaAltaluviaChardonnay.jpg",
     description:
-      "Pack 3 unid. $29.500 c/u----- Fresca y moderna, es considerada la reina blanca de Altaluvia. Nacido en el clima frío de Gualtallary, este Chardonnay de alta gama destaca por sus aromas cítricos, herbales y notas de frutas tropicales como el ananá. Gracias a su cuidada crianza de 7 meses en barricas de roble francés de segundo uso y otros 7 meses en huevos de concreto, ofrece un paladar amplio, untuoso y de textura vibrante, coronado por una acidez refrescante y un final largo y elegante.",
+      "Pack de 3 u. $27.100 c/u ---- Fresca y moderna, es considerada la reina blanca de Altaluvia. Nacido en el clima frío de Gualtallary, este Chardonnay de alta gama destaca por sus aromas cítricos, herbales y notas de frutas tropicales como el ananá. Gracias a su cuidada crianza de 7 meses en barricas de roble francés de segundo uso y otros 7 meses en huevos de concreto, ofrece un paladar amplio, untuoso y de textura vibrante, coronado por una acidez refrescante y un final largo y elegante.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -820,7 +820,7 @@ export const products = [
     price: 40700, // solo número, sin $ ni puntos
     image: "/products/AltaluviaCabernetFranc.jpg",
     description:
-      "Pack 3 unid. $29500 c/u ----- Un Cabernet Franc soberbio y multipremiado, distinguido con 95 puntos por James Suckling. Originario de los suelos calcáreos de Gualtallary, ofrece una nariz salvaje y compleja que combina pimiento rojo asado, pimienta negra, grafito y frescas notas de mentol",
+      "Pack de 3 u. $27.100 c/u ---- Un Cabernet Franc soberbio y multipremiado, distinguido con 95 puntos por James Suckling. Originario de los suelos calcáreos de Gualtallary, ofrece una nariz salvaje y compleja que combina pimiento rojo asado, pimienta negra, grafito y frescas notas de mentol",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -832,7 +832,7 @@ export const products = [
     price: 23100, // solo número, sin $ ni puntos
     image: "/products/Altitud1100.jpg",
     description:
-      "Pack 3 unid. $17.500 c/u ------ Un sofisticado blend de altura premiado con hasta 93 puntos por James Suckling. Combina Malbec, Syrah y Cabernet Sauvignon de El Cepillo, entregando elegantes aromas florales, notas de rosa mosqueta y especias. Tras 16 meses de crianza en roble francés, ofrece gran volumen en boca, taninos sedosos y un final impecable.",
+      "Pack de 3 u. $15.350 c/u ---- Un sofisticado blend de altura premiado con hasta 93 puntos por James Suckling. Combina Malbec, Syrah y Cabernet Sauvignon de El Cepillo, entregando elegantes aromas florales, notas de rosa mosqueta y especias. Tras 16 meses de crianza en roble francés, ofrece gran volumen en boca, taninos sedosos y un final impecable.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -844,7 +844,7 @@ export const products = [
     price: 23100, // solo número, sin $ ni puntos
     image: "/products/Altitud969.jpg",
     description:
-      "Pack 3 unid. $17.500 c/u ------ Un blend único y expresivo calificado con 93 puntos por James Suckling. Combina Petit Verdot, Bonarda y Malbec de Ugarteche (Luján de Cuyo), un terroir ubicado exactamente a 969 metros sobre el nivel del mar. Al no tener paso por madera y criarse en huevos de cemento, entrega aromas puros a frutos negros, notas mentoladas y una textura súper fresca, fluida y con taninos firmes en boca.",
+      "Pack de 3 u. $15.350 c/u ---- Un blend único y expresivo calificado con 93 puntos por James Suckling. Combina Petit Verdot, Bonarda y Malbec de Ugarteche (Luján de Cuyo), un terroir ubicado exactamente a 969 metros sobre el nivel del mar. Al no tener paso por madera y criarse en huevos de cemento, entrega aromas puros a frutos negros, notas mentoladas y una textura súper fresca, fluida y con taninos firmes en boca.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -856,7 +856,7 @@ export const products = [
     price: 17900, // solo número, sin $ ni puntos
     image: "/products/DoñaPaulaSauvageBlanc.png",
     description:
-      "Pack 3unid. $12.000 c/u ------ El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco. ",
+      "Pack de 3 u. $11.950 c/u ---- El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -868,7 +868,7 @@ export const products = [
     price: 8000, // solo número, sin $ ni puntos
     image: "/products/RoseOfMalbec.png",
     description:
-      "Pack 3unid. $5.900 c/u ------ El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco.",
+      "Pack de 4 u. $5.950 c/u ---- El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -880,7 +880,7 @@ export const products = [
     price: 4900, // solo número, sin $ ni puntos
     image: "/products/TerraAndina.jpeg",
     description:
-      "Pack 3unid. $3.999 c/u ------ Un Malbec joven, amable y muy fresco, ideal para disfrutar todos los días. En nariz regala exquisitos aromas a frutos negros maduros y sutiles notas de vainilla. ",
+      "Pack de 4 u. $3.650 c/u ---- Un Malbec joven, amable y muy fresco, ideal para disfrutar todos los días. En nariz regala exquisitos aromas a frutos negros maduros y sutiles notas de vainilla.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -892,7 +892,7 @@ export const products = [
     price: 16100, // solo número, sin $ ni puntos
     image: "/products/SingleVineyardMalbec.jpg",
     description:
-      "Pack 3unid. $12.000 c/u ------ Malbec - Syrah - Sauvignon Blanc - Riesaling",
+      "Pack de 4 u. $12.050 c/u ---- Malbec - Syrah - Sauvignon Blanc - Riesaling",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -904,7 +904,7 @@ export const products = [
     price: 16100, // solo número, sin $ ni puntos
     image: "/products/SingleVineyardPinotNoir.jpg",
     description:
-      "Pack 3unid. $12.000 c/u ------ Un Pinot Noir de altura elegante y fresco, nacido en el suelo calcáreo de Gualtallary. Criado 9 meses en barricas francesas usadas, regala puros aromas a frutas negras, pimienta rosa e higos secos. En boca se destaca por su textura suave, taninos sedosos y un final sutilmente salino y equilibrado.",
+      "Pack de 4 u. $12.050 c/u ---- Un Pinot Noir de altura elegante y fresco, nacido en el suelo calcáreo de Gualtallary. Criado 9 meses en barricas francesas usadas, regala puros aromas a frutas negras, pimienta rosa e higos secos. En boca se destaca por su textura suave, taninos sedosos y un final sutilmente salino y equilibrado.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -916,7 +916,7 @@ export const products = [
     price: 10700, // solo número, sin $ ni puntos
     image: "/products/EstateSmoked.png",
     description:
-      "Un Malbec innovador con un toque ahumado único, nacido en viñedos propios de Luján de Cuyo. Este tinto destaca por sus intensos aromas a frutos rojos maduros, perfectamente integrados con notas ahumadas, de vainilla y especias que simulan los aromas del clásico asado argentino.",
+      "Pack de 4 u. $7.950 c/u ---- Un Malbec innovador con un toque ahumado único, nacido en viñedos propios de Luján de Cuyo. Este tinto destaca por sus intensos aromas a frutos rojos maduros, perfectamente integrados con notas ahumadas, de vainilla y especias que simulan los aromas del clásico asado argentino.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -928,7 +928,7 @@ export const products = [
     price: 10700, // solo número, sin $ ni puntos
     image: "/products/BlackEdicionBlend.jpg",
     description:
-      "Un impactante blend de Luján de Cuyo que combina Malbec, Cabernet Sauvignon y Petit Verdot. Tras un cuidadoso paso por barricas de roble francés, se destaca por su color violeta oscuro y complejos aromas a frutos negros, especias y un toque de grafito. En boca ofrece una textura sedosa, gran volumen y una frescura equilibrada que lo hace ideal para carnes asadas.",
+      "Pack de 4 u. $7.950 c/u ---- Un impactante blend de Luján de Cuyo que combina Malbec, Cabernet Sauvignon y Petit Verdot. Tras un cuidadoso paso por barricas de roble francés, se destaca por su color violeta oscuro y complejos aromas a frutos negros, especias y un toque de grafito. En boca ofrece una textura sedosa, gran volumen y una frescura equilibrada que lo hace ideal para carnes asadas.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -940,7 +940,7 @@ export const products = [
     price: 10700, // solo número, sin $ ni puntos
     image: "/products/BlueEdition.jpg",
     description:
-      "Un blend aterciopelado de Ugarteche que combina un cofermentado de Malbec y Pinot Noir con una base de Bonarda. Destaca por su color violeta intenso y frescos aromas a frutos rojos maduros, violetas y sutiles notas especiadas. En boca es redondo y de cuerpo medio, ofreciendo un paladar sedoso, jugoso y con taninos muy amables que invitan a seguir bebiendo.",
+      "Pack de 4 u. $7.950 c/u ---- Un blend aterciopelado de Ugarteche que combina un cofermentado de Malbec y Pinot Noir con una base de Bonarda. Destaca por su color violeta intenso y frescos aromas a frutos rojos maduros, violetas y sutiles notas especiadas. En boca es redondo y de cuerpo medio, ofreciendo un paladar sedoso, jugoso y con taninos muy amables que invitan a seguir bebiendo.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -952,7 +952,7 @@ export const products = [
     price: 8350, // solo número, sin $ ni puntos
     image: "/products/LosCardosMalbec.jpg",
     description:
-      "Pack 3unid. $6400 c/u ------- Un Malbec fresco, con personalidad y una excelente relación precio-calidad, distinguido con 92 puntos Decanter. Los Cardos Private Collection Malbec de Luján de Cuyo ofrece aromas frescos a cerezas negras, ciruelas y notas de tabaco y vainilla debido a sus 6 meses de crianza en roble francés.",
+      "Pack de 4 u. $6.250 c/u ---- Un Malbec fresco, con personalidad y una excelente relación precio-calidad, distinguido con 92 puntos Decanter. Los Cardos Private Collection Malbec de Luján de Cuyo ofrece aromas frescos a cerezas negras, ciruelas y notas de tabaco y vainilla debido a sus 6 meses de crianza en roble francés.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -964,7 +964,7 @@ export const products = [
     price: 8350, // solo número, sin $ ni puntos
     image: "/products/LosCardosSauvignonBlanc.jpg",
     description:
-      "Pack 3unid. $6400 c/u ------- Un Sauvignon Blanc súper joven, fresco y vibrante, nacido a 1.000 metros de altura en Tupungato. Los Cardos Private Collection Sauvignon Blanc destaca por sus intensos aromas a fruto de la pasión, pomelo, lima y durazno blanco. ",
+      "Pack de 4 u. $6.250 c/u ---- Un Sauvignon Blanc súper joven, fresco y vibrante, nacido a 1.000 metros de altura en Tupungato. Los Cardos Private Collection Sauvignon Blanc destaca por sus intensos aromas a fruto de la pasión, pomelo, lima y durazno blanco.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -976,7 +976,7 @@ export const products = [
     price: 6950, // solo número, sin $ ni puntos
     image: "/products/LosCardosRedBlend.png",
     description:
-      "Pack 3unid. $5500 c/u ------- Un blend ágil, frutado y muy fácil de tomar, ideal para el consumo diario. Elaborado en Luján de Cuyo, combina Malbec, Cabernet Sauvignon, Syrah y Merlot, logrando un equilibrio perfecto.",
+      "Pack de 4 u. $5.200 c/u ---- Un blend ágil, frutado y muy fácil de tomar, ideal para el consumo diario. Elaborado en Luján de Cuyo, combina Malbec, Cabernet Sauvignon, Syrah y Merlot, logrando un equilibrio perfecto.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -987,7 +987,7 @@ export const products = [
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 27000, // solo número, sin $ ni puntos
     image: "/products/SchroederBrutNature.jpg",
-    description: "Pack 4unid. $18900 c/u",
+    description: "Pack de 4 u. $20.200 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -998,7 +998,7 @@ export const products = [
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 20900, // solo número, sin $ ni puntos
     image: "/products/H. SchroederExtraBrut.jpg",
-    description: "Pack 4unid. $16000 c/u",
+    description: "Pack de 4 u. $15.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1009,7 +1009,7 @@ export const products = [
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 20900, // solo número, sin $ ni puntos
     image: "/products/H.SchroederBrutNature.jpg",
-    description: "Pack 4unid. $16000 c/u",
+    description: "Pack de 4 u. $15.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1020,7 +1020,7 @@ export const products = [
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 20900, // solo número, sin $ ni puntos
     image: "/products/H. SchroederBrutRose.jpg",
-    description: "Pack 4unid. $16000 c/u",
+    description: "Pack de 4 u. $15.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1031,7 +1031,7 @@ export const products = [
     subcategory: "espumantes", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 16900, // solo número, sin $ ni puntos
     image: "/products/DeseadoTorrontes.jpg",
-    description: "Pack 2unid. $12000 c/u",
+    description: "Pack de 3 u. $11.250 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1043,7 +1043,7 @@ export const products = [
     price: 55000, // solo número, sin $ ni puntos
     image: "/products/FS-PinotNoirMalbec.jpg",
     description:
-      "Pack 4unid. $42.000 c/u ------- Un original tinto patagónico que fusiona la elegancia del Pinot Noir con la estructura del Malbec. Destaca por sus aromas a frutos rojos, cerezas y sutil vainilla de su paso por roble. En boca es fresco, equilibrado, de cuerpo medio y final refinado.",
+      "Pack de 4 u. $41.250 c/u ---- Un original tinto patagónico que fusiona la elegancia del Pinot Noir con la estructura del Malbec. Destaca por sus aromas a frutos rojos, cerezas y sutil vainilla de su paso por roble. En boca es fresco, equilibrado, de cuerpo medio y final refinado.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1054,7 +1054,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 50000, // solo número, sin $ ni puntos
     image: "/products/FS-Malbec.jpg",
-    description: "Pack 3unid. $40.000 c/u",
+    description: "Pack de 4 u. $37.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1065,7 +1065,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-malbec.jpg",
-    description: "Pack 3unid. $20.000 c/u",
+    description: "Pack de 4 u. $18.800 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1076,7 +1076,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-malbec.jpg",
-    description: "Pack 3unid. $20.000 c/u",
+    description: "Pack de 4 u. $18.800 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1087,7 +1087,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 25100, // solo número, sin $ ni puntos
     image: "/products/FS-SAURUS-chardonnay.jpg",
-    description: "Pack 3unid. $20.000 c/u",
+    description: "Pack de 4 u. $18.800 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1099,7 +1099,7 @@ export const products = [
     price: 34700, // solo número, sin $ ni puntos
     image: "/products/FS-MagnunMalbec.jpg",
     description:
-      "Línea patagónica de alta gama en formato gigante (1,5 L). Destaca por su elegancia, frescura y maduración impecable, perfecta para lucirse en reuniones, asados y celebraciones especiales.",
+      "Pack de 3 u. $32.000 c/u ---- Línea patagónica de alta gama en formato gigante (1,5 L). Destaca por su elegancia, frescura y maduración impecable, perfecta para lucirse en reuniones, asados y celebraciones especiales.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1110,7 +1110,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate-Rose.jpg",
-    description: "Pack 4unid. $8500 c/u",
+    description: "Pack de 4 u. $8.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1121,7 +1121,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate.jpg",
-    description: "Pack 4unid. $8500 c/u",
+    description: "Pack de 4 u. $8.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1132,7 +1132,7 @@ export const products = [
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 11300, // solo número, sin $ ni puntos
     image: "/products/FS-SaurusEstate-SauvignonBlanc.jpg",
-    description: "Pack 4unid. $8500 c/u",
+    description: "Pack de 4 u. $8.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1144,7 +1144,7 @@ export const products = [
     price: 73300, // solo número, sin $ ni puntos
     image: "/products/Estuche-FS.jpg",
     description:
-      "El obsequio definitivo para los fanáticos del Pinot Noir patagónico. Este exclusivo estuche de colección reúne la evolución de la cepa emblema de San Patricio del Chañar en tres niveles de complejidad creciente: una botella del joven y fresco Saurus Estate, una del elegante y complejo Saurus Select, y una del sofisticado Saurus Barrel Fermented criado en barricas. Un recorrido de sabor extraordinario e ideal para regalar.",
+      "Pack de 4 u. $54.950 c/u ---- El obsequio definitivo para los fanáticos del Pinot Noir patagónico. Este exclusivo estuche de colección reúne la evolución de la cepa emblema de San Patricio del Chañar en tres niveles de complejidad creciente: una botella del joven y fresco Saurus Estate, una del elegante y complejo Saurus Select, y una del sofisticado Saurus Barrel Fermented criado en barricas. Un recorrido de sabor extraordinario e ideal para regalar.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1156,7 +1156,7 @@ export const products = [
     price: 104700, // solo número, sin $ ni puntos
     image: "/products/VinosDeLaLuzMalbec.jpg",
     description:
-      "Un Malbec de culto internacional, premiado con 97 puntos y el máximo galardón Best in Show en Decanter.",
+      "Pack de 3 u. $96.600 c/u ---- Un Malbec de culto internacional, premiado con 97 puntos y el máximo galardón Best in Show en Decanter.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1168,7 +1168,7 @@ export const products = [
     price: 17300, // solo número, sin $ ni puntos
     image: "/products/CallejonGranReservaMalbec.jpg",
     description:
-      "La línea Callejón del Crimen Gran Reserva de Vinos de la Luz representa el perfil de alta gama, concentración y elegancia pura del Valle de Uco, destacada por sus producciones limitadas y su crianza de 12 meses en roble francés.",
+      "Pack de 6 u. $14.350 c/u ---- La línea Callejón del Crimen Gran Reserva de Vinos de la Luz representa el perfil de alta gama, concentración y elegancia pura del Valle de Uco, destacada por sus producciones limitadas y su crianza de 12 meses en roble francés.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1180,7 +1180,7 @@ export const products = [
     price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReserva.jpg",
     description:
-      "La línea Callejón del Crimen Reserva de Vinos de la Luz se destaca por su frescura, tipicidad varietal del Valle de Uco y un sutil aporte de 6 meses de crianza en roble francés",
+      "Pack de 6 u. $10.250 c/u ---- La línea Callejón del Crimen Reserva de Vinos de la Luz se destaca por su frescura, tipicidad varietal del Valle de Uco y un sutil aporte de 6 meses de crianza en roble francés",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1192,7 +1192,7 @@ export const products = [
     price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReservaRose.jpg",
     description:
-      "Un varietal original, de perfil gastronómico y acidez vibrante. Destaca por sus notas frescas a frutas rojas, guindas y un sutil fondo herbal. En boca es fluido, jugoso y muy fácil de tomar.",
+      "Pack de 6 u. $10.250 c/u ---- Un varietal original, de perfil gastronómico y acidez vibrante. Destaca por sus notas frescas a frutas rojas, guindas y un sutil fondo herbal. En boca es fluido, jugoso y muy fácil de tomar.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1204,7 +1204,7 @@ export const products = [
     price: 12400, // solo número, sin $ ni puntos
     image: "/products/CallejonReservaChardonnay.jpg",
     description:
-      "Blanco fresco, elegante y con sutil complejidad. Elaborado con uvas de Tupungato, combina notas de frutas blancas maduras con toques cítricos y florales. Gracias a su breve contacto con roble, ofrece un paladar untuoso, de excelente acidez y final persistente.",
+      "Pack de 6 u. $10.250 c/u ---- Blanco fresco, elegante y con sutil complejidad. Elaborado con uvas de Tupungato, combina notas de frutas blancas maduras con toques cítricos y florales. Gracias a su breve contacto con roble, ofrece un paladar untuoso, de excelente acidez y final persistente.",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1215,7 +1215,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15600, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
-    description: "",
+    description: "Pack de 3 u. $14.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1225,7 +1225,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 17200, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
-    description: "",
+    description: "Pack de 3 u. $15.800 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1235,7 +1235,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 18000, // solo número, sin $ ni puntos
     image: "/products/ProtectorSolarNIVEASUNProtect&Hydrate.png",
-    description: "",
+    description: "Pack de 3 u. $16.550 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1246,7 +1246,7 @@ export const products = [
     price: 16300, // solo número, sin $ ni puntos
     image:
       "/products/ProtectorSolarNIVEASUNProtect&HydrateInvisibleFinishFPS50.png",
-    description: "Caja de 12 u. $14.200 c/u",
+    description: "Pack de 3 u. $15.000 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1256,7 +1256,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15600, // solo número, sin $ ni puntos
     image: "/products/SwimYPlay.png",
-    description: "",
+    description: "Pack de 3 u. $14.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1266,7 +1266,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 12500, // solo número, sin $ ni puntos
     image: "/products/Bronceador Solar Nivea Intense Bronze Fps 6 x 200 ml.png",
-    description: "Caja de 12 u. $11.900 c/u",
+    description: "Pack de 3 u. $11.450 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1286,7 +1286,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 32200, // solo número, sin $ ni puntos
     image: "/products/NIVEA Facial Q10 Dia FPS 30 50 ml.png",
-    description: "caja de 12 u. $28.400 c/u",
+    description: "Pack de 3 u. $29.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1296,7 +1296,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
     image: "/products/NIVEA Crema Anti-Arrugas de Día 45+ Reafirmante.png",
-    description: "0",
+    description: "",
     available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1306,7 +1306,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Regeneradora Nivea 400 ml.png",
-    description: "caja de 10 u. $13.700 c/u",
+    description: "Pack de 3 u. $14.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1316,7 +1316,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Nivea Iluminadora 400 ml.png",
-    description: "caja de 10 u. $13.700 c/u",
+    description: "Pack de 3 u. $14.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1326,7 +1326,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15800, // solo número, sin $ ni puntos
     image: "/products/Agua Micelar Nivea Piel Normal 400 ml.png",
-    description: "caja de 10 u. $13.700 c/u",
+    description: "Pack de 3 u. $14.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1336,7 +1336,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 16400, // solo número, sin $ ni puntos
     image: "/products/NIVEA Rose Care Agua Micelar Bifásica 400 ml.png",
-    description: "caja de 12 u. $14.400 c/u",
+    description: "Pack de 3 u. $15.100 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1346,7 +1346,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 17200, // solo número, sin $ ni puntos
     image: "/products/Rose Care Gel Limpiador Facial Micelar.webp",
-    description: "caja de 12 u. $15.000 c/u",
+    description: "Pack de 3 u. $15.850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1356,7 +1356,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 13400, // solo número, sin $ ni puntos
     image: "/products/Facial Desmaquillante de ojos bifásico.png",
-    description: "caja de 12 u. $11.700 c/u",
+    description: "Pack de 3 u. $12.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1366,7 +1366,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 9550, // solo número, sin $ ni puntos
     image: "/products/Gel Exfoliante Purificante 75ml.png",
-    description: "caja de 12 u. $8.400 c/u",
+    description: "Pack de 3 u. $8.800 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1386,7 +1386,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 5850, // solo número, sin $ ni puntos
     image: "/products/Facial Cuidado nutritivo 100 ml.png",
-    description: "caja de 24 u. $5.100 c/u",
+    description: "Pack de 3 u. $5.400 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1397,7 +1397,7 @@ export const products = [
     price: 0, // solo número, sin $ ni puntos
     image:
       "/products/Crema Facial Nivea 5 en 1 Cuidado Limpiadora para Todo tipo de Piel x 100 ml.png",
-    description: "0",
+    description: "",
     available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1427,7 +1427,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 4550, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
-    description: "caja de 12 u. $3990 c/u",
+    description: "Pack de 3 u. $4.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1437,7 +1437,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7850, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
-    description: "caja de 12 u. $6900 c/u",
+    description: "Pack de 3 u. $7.250 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1447,7 +1447,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 10700, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
-    description: "caja de 6 u. $9600 c/u",
+    description: "Pack de 3 u. $9.850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1457,7 +1457,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 3900, // solo número, sin $ ni puntos
     image: "/products/Body Hidratacion Express 125ml.png",
-    description: "caja de 12 u. $3500 c/u",
+    description: "Pack de 3 u. $3.550 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1467,7 +1467,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6750, // solo número, sin $ ni puntos
     image: "/products/Body Hidratacion Express 125ml.png",
-    description: "caja de 12 u. $5900 c/u",
+    description: "Pack de 3 u. $6.200 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1477,7 +1477,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 9150, // solo número, sin $ ni puntos
     image: "/products/Body Hidratacion Express 125ml.png",
-    description: "caja de 12 u. $8100 c/u",
+    description: "Pack de 3 u. $8.450 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1487,7 +1487,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 5300, // solo número, sin $ ni puntos
     image: "/products/NIVEA Creme 60 ml.png",
-    description: "caja de 144 u. $4690 c/u",
+    description: "Pack de 3 u. $4.850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1497,7 +1497,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 9250, // solo número, sin $ ni puntos
     image: "/products/NIVEA Creme 60 ml.png",
-    description: "caja de 12 u. $8200 c/u",
+    description: "Pack de 3 u. $8.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1507,7 +1507,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6000, // solo número, sin $ ni puntos
     image: "/products/NIVEA Soft 100 ml.png",
-    description: "caja de 24 u. $5500 c/u",
+    description: "Pack de 3 u. $5.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1517,7 +1517,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7750, // solo número, sin $ ni puntos
     image: "/products/Hand Cuidado Intensivo 100ml.png",
-    description: "caja de 6 u. $6200 c/u",
+    description: "Pack de 3 u. $7.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1527,7 +1527,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Original Care 4,8gr.png",
-    description: "caja de 16 u. $6400 c/u",
+    description: "Pack de 3 u. $6.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1537,7 +1537,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Cherry Shine Care 4,8gr.png",
-    description: "caja de 16 u. $6400 c/u",
+    description: "Pack de 3 u. $6.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1548,7 +1548,7 @@ export const products = [
     price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Cherry Shine Care 4,8gr.png",
     description:
-      "caja de 16 u. $6400 c/u ---- Tambien Contamos con BlackBerry Shine - Vainilla Buttercream",
+      "Pack de 3 u. $6.150 c/u ---- Tambien Contamos con BlackBerry Shine - Vainilla Buttercream",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1558,7 +1558,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6700, // solo número, sin $ ni puntos
     image: "/products/Lip Med Repair 4,8gr.png",
-    description: "caja de 16 u. $6400 c/u",
+    description: "Pack de 3 u. $6.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1569,7 +1569,7 @@ export const products = [
     price: 2550, // solo número, sin $ ni puntos
     image: "/products/NIVEA Roll On 50 ml.png",
     description:
-      "Protect & Care / B&W Clear / B&W Invisible Power / Sensitive Protect / Dry Impact / Pearl & Beauty 48hs / Dry Confort",
+      "Pack de 3 u. $2.350 c/u ---- Protect & Care / B&W Clear / B&W Invisible Power / Sensitive Protect / Dry Impact / Pearl & Beauty 48hs / Dry Confort",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1580,7 +1580,7 @@ export const products = [
     price: 11000, // solo número, sin $ ni puntos
     image:
       "/products/Men Espuma de Afeitar Hidratante Protect & Care 200ml.png",
-    description: "Caja x12 unid. $9.600 c/u",
+    description: "Pack de 3 u. $10.100 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1591,7 +1591,7 @@ export const products = [
     price: 12500, // solo número, sin $ ni puntos
     image:
       "/products/Gel De Afeitar Nivea Men Sensitive Para Piel Sensible X 200 Ml.png",
-    description: "Caja x12 unid. $11.100 c/u",
+    description: "Pack de 3 u. $11.550 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1601,7 +1601,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 8600, // solo número, sin $ ni puntos
     image: "/products/JABÓN LÍQUIDO ÍNTIMO CUIDADO SUAVE.png",
-    description: "Caja x30 unid. $7.300 c/u",
+    description: "Pack de 3 u. $7.900 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1621,7 +1621,7 @@ export const products = [
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7450, // solo número, sin $ ni puntos
     image: "/products/DesodoranteParaPiesSilverActive.png",
-    description: "",
+    description: "Pack de 3 u. $6.850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1631,7 +1631,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 950, // solo número, sin $ ni puntos
     image: "/products/Espirales sobres x4.png",
-    description: "$950c/u x48",
+    description: "Pack de 12 u. $850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1641,7 +1641,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2800, // solo número, sin $ ni puntos
     image: "/products/Espirales estuche x12.png",
-    description: "$2550/u x24",
+    description: "Pack de 3 u. $2.550 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1651,7 +1651,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7350, // solo número, sin $ ni puntos
     image: "/products/Raid MMM 380cc.png",
-    description: "Pack 3unid. $6400c/u",
+    description: "Pack de 3 u. $6.750 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1661,7 +1661,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 13300, // solo número, sin $ ni puntos
     image: "/products/Raid MMM MAX 360cc.png",
-    description: "Pack 3unid. $10.800c/u",
+    description: "Pack de 3 u. $12.200 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1671,7 +1671,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 9750, // solo número, sin $ ni puntos
     image: "/products/Raid MMM Sin Olor 380cc.png",
-    description: "Pack 3unid. $8.550c/u",
+    description: "Pack de 3 u. $8.950 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1681,7 +1681,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 15900, // solo número, sin $ ni puntos
     image: "/products/Raid Aparato 45Noches.png",
-    description: "",
+    description: "Pack de 3 u. $14.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1691,7 +1691,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 13100, // solo número, sin $ ni puntos
     image: "/products/Raid Repuesto 45Noches.png",
-    description: "",
+    description: "Pack de 3 u. $12.050 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1701,7 +1701,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 12300, // solo número, sin $ ni puntos
     image: "/products/Raid aparato sin cable + 4 tabletas.png",
-    description: "",
+    description: "Pack de 3 u. $11.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1711,7 +1711,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7350, // solo número, sin $ ni puntos
     image: "/products/Raid Tabletas Expendedoras x24u.png",
-    description: "",
+    description: "Pack de 3 u. $6.750 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1721,7 +1721,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 4650, // solo número, sin $ ni puntos
     image: "/products/Raid Tabletas Expendedoras x12u.png",
-    description: "",
+    description: "Pack de 3 u. $4.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1731,7 +1731,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 5250, // solo número, sin $ ni puntos
     image: "/products/Fuyi MMM  360cc.png",
-    description: "Pack 3unid. $4.850c/u",
+    description: "Pack de 3 u. $4.850 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1741,7 +1741,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 3800, // solo número, sin $ ni puntos
     image: "/products/Fuyi Tabletas Expendedora x12.png",
-    description: "Pack 3unid. $3.400c/u",
+    description: "Pack de 3 u. $3.450 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1751,7 +1751,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6700, // solo número, sin $ ni puntos
     image: "/products/Off Family Aerosol  x165 cc.png",
-    description: "Pack 3unid. $5.450c/u",
+    description: "Pack de 3 u. $6.650 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1761,7 +1761,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 12600, // solo número, sin $ ni puntos
     image: "/products/Off Family Bonus x290cc.png",
-    description: "Pack 3unid. $10.800c/u",
+    description: "Pack de 3 u. $11.600 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1771,7 +1771,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 3650, // solo número, sin $ ni puntos
     image: "/products/Off Family Crema x60gr.png",
-    description: "Pack 3unid. $3.400c/u",
+    description: "Pack de 3 u. $3.350 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1781,7 +1781,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7200, // solo número, sin $ ni puntos
     image: "/products/FLysoform Gatillo Multisuperficies 500cc.png",
-    description: "Pack 3unid. $6.500c/u",
+    description: "Pack de 3 u. $6.600 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1791,7 +1791,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 4650, // solo número, sin $ ni puntos
     image: "/products/Lysoform Crema.png",
-    description: "Pack 3unid. $4.000c/u",
+    description: "Pack de 3 u. $4.250 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1801,7 +1801,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2450, // solo número, sin $ ni puntos
     image: "/products/Mr Musculo Cocina DoyPack x450 cc.png",
-    description: "Pack 5unid. $2.200c/u",
+    description: "Pack de 3 u. $2.250 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1811,7 +1811,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2500, // solo número, sin $ ni puntos
     image: "/products/Mr Musculo Baño Total DoyPack x450 cc.png",
-    description: "Pack 5unid. $2.200c/u",
+    description: "Pack de 3 u. $2.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1821,7 +1821,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2700, // solo número, sin $ ni puntos
     image: "/products/Mr Musculo Vidrio y Multiuso DP x450cc.png",
-    description: "Pack 5unid. $2.200c/u",
+    description: "Pack de 3 u. $2.450 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1831,7 +1831,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 8000, // solo número, sin $ ni puntos
     image: "/products/Glade Liquido Floral Perfection  x 4 LTs.png",
-    description: "Pack 2unid. $7.450c/u",
+    description: "Pack de 3 u. $7.350 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1841,7 +1841,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2650, // solo número, sin $ ni puntos
     image: "/products/Glade Aerosol Lavanda x255 cc.png",
-    description: "Pack 3unid. $3.550c/u ------ Limon - Placer y Frutos Rojos -  Naranjo y Orquideas - Vainilla -  Placer Floral y Frutos Rojos  - Tropical Floral - Mañana de Campo - Potpurri  - Algodon  - I Love You - Paraiso Azul - Aluminio Floral Vibes - Aluminio Coco Vibes - Lavanda",
+    description: "Pack de 3 u. $2.400 c/u ---- Limon - Placer y Frutos Rojos -  Naranjo y Orquideas - Vainilla -  Placer Floral y Frutos Rojos  - Tropical Floral - Mañana de Campo - Potpurri  - Algodon  - I Love You - Paraiso Azul - Aluminio Floral Vibes - Aluminio Coco Vibes - Lavanda",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1851,7 +1851,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6650, // solo número, sin $ ni puntos
     image: "/products/Blem Aerosol Original x360cc.png",
-    description: "Pack 3unid. $5.750c/u",
+    description: "Pack de 3 u. $6.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1861,7 +1861,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6650, // solo número, sin $ ni puntos
     image: "/products/Blem Aerosol Limon para Acero Metal.png",
-    description: "Pack 3unid. $5.750c/u",
+    description: "Pack de 3 u. $6.150 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1871,7 +1871,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 22300, // solo número, sin $ ni puntos
     image: "/products/Glade Aceite Full a Precio RTO.png",
-    description: "Pack 2unid. $19.800c/u",
+    description: "Pack de 3 u. $20.550 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1881,7 +1881,7 @@ export const products = [
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 14600, // solo número, sin $ ni puntos
     image: "/products/Glade Aceite Natural.png",
-    description: "Pack 2unid. $11.900c/u ----- Naranjo y Orquideas - Vainilla -  Limon Refrescante - Naranjo y Orquideas - Placer Floral y Frutos Rojos -   Harmony  - Lavanda -  Trop y Coco  - Twin Coco VIbes - Tropical Floral - Twin Vainilla",
+    description: "Pack de 3 u. $13.450 c/u ---- Naranjo y Orquideas - Vainilla -  Limon Refrescante - Naranjo y Orquideas - Placer Floral y Frutos Rojos -   Harmony  - Lavanda -  Trop y Coco  - Twin Coco VIbes - Tropical Floral - Twin Vainilla",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
@@ -1894,7 +1894,7 @@ export const products = [
     subcategory: "",
     price: 18600,
     image: "/products/5140.png",
-    description: "Corazón de Lunlunta. Aceite de oliva virgen extra en botella de 500 ml.",
+    description: "Pack de 3 u. $17.100 c/u ---- Corazón de Lunlunta. Aceite de oliva virgen extra en botella de 500 ml.",
     available: true,
     featured: false,
   },
@@ -1905,7 +1905,7 @@ export const products = [
     subcategory: "",
     price: 14500,
     image: "/products/5148.png",
-    description: "Corazón de Lunlunta. Blend virgen extra en jarra de 250 ml.",
+    description: "Pack de 3 u. $13.300 c/u ---- Corazón de Lunlunta. Blend virgen extra en jarra de 250 ml.",
     available: true,
     featured: false,
   },
@@ -1927,7 +1927,7 @@ export const products = [
     subcategory: "",
     price: 30700,
     image: "/products/5149.png",
-    description: "Corazón de Lunlunta. Estuche con 4 aceites de oliva y 2 acetos de 28 ml.",
+    description: "Pack de 3 u. $28.300 c/u ---- Corazón de Lunlunta. Estuche con 4 aceites de oliva y 2 acetos de 28 ml.",
     available: true,
     featured: false,
   },
@@ -1938,7 +1938,7 @@ export const products = [
     subcategory: "",
     price: 8300,
     image: "/products/3468.png",
-    description: "Proteína vegetal, cereales, miel, frutos secos y chocolate amargo.",
+    description: "Pack de 3 u. $7.650 c/u ---- Proteína vegetal, cereales, miel, frutos secos y chocolate amargo.",
     available: true,
     featured: false,
   },
@@ -1949,7 +1949,7 @@ export const products = [
     subcategory: "",
     price: 8300,
     image: "/products/3467.png",
-    description: "Proteína vegetal, cereales, fibra natural, cubos de manzana y miel.",
+    description: "Pack de 3 u. $7.650 c/u ---- Proteína vegetal, cereales, fibra natural, cubos de manzana y miel.",
     available: true,
     featured: false,
   },
@@ -1960,7 +1960,7 @@ export const products = [
     subcategory: "",
     price: 4450,
     image: "/products/3445.png",
-    description: "Coco, maní y pasas de uva.",
+    description: "Pack de 3 u. $4.100 c/u ---- Coco, maní y pasas de uva.",
     available: true,
     featured: false,
   },
@@ -1971,7 +1971,7 @@ export const products = [
     subcategory: "",
     price: 7250,
     image: "/products/3446.png",
-    description: "Quinoa, frutillas, cranberries, almendras y pasas.",
+    description: "Pack de 3 u. $6.700 c/u ---- Quinoa, frutillas, cranberries, almendras y pasas.",
     available: true,
     featured: false,
   },
@@ -1982,7 +1982,7 @@ export const products = [
     subcategory: "",
     price: 6350,
     image: "/products/3447.png",
-    description: "Avena, semillas de girasol, almendras, quinoa, avellanas y miel.",
+    description: "Pack de 3 u. $5.850 c/u ---- Avena, semillas de girasol, almendras, quinoa, avellanas y miel.",
     available: true,
     featured: false,
   },
@@ -2081,7 +2081,7 @@ export const products = [
     subcategory: "",
     price: 2250,
     image: "/products/3310.png",
-    description: "Yerba mate compuesta con hierbas.",
+    description: "Pack de 3 u. $2.200 c/u ---- Yerba mate compuesta con hierbas.",
     available: true,
     featured: false,
   },
@@ -2092,7 +2092,7 @@ export const products = [
     subcategory: "",
     price: 2250,
     image: "/products/3311.png",
-    description: "Yerba mate compuesta con hierbas.",
+    description: "Pack de 3 u. $2.200 c/u ---- Yerba mate compuesta con hierbas.",
     available: true,
     featured: false,
   },
@@ -2103,7 +2103,7 @@ export const products = [
     subcategory: "",
     price: 2250,
     image: "/products/3312.png",
-    description: "Yerba mate saborizada.",
+    description: "Pack de 3 u. $2.200 c/u ---- Yerba mate saborizada.",
     available: true,
     featured: false,
   },
@@ -2114,7 +2114,7 @@ export const products = [
     subcategory: "",
     price: 2250,
     image: "/products/3313.png",
-    description: "Yerba mate saborizada.",
+    description: "Pack de 3 u. $2.200 c/u ---- Yerba mate saborizada.",
     available: true,
     featured: false,
   },
