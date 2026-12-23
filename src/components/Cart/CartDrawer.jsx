@@ -76,7 +76,9 @@ export default function CartDrawer({ onClose }) {
               {items.map((item) => (
                 <li key={item.id} className="cart-item">
                   <div className="cart-item__thumb">
-                    {item.image && <img src={assetUrl(item.image)} alt="" loading="lazy" />}
+                    {item.image && (
+                      <img src={assetUrl(item.image)} alt="" loading="lazy" onError={(e) => (e.currentTarget.style.display = 'none')} />
+                    )}
                   </div>
                   <div className="cart-item__info">
                     <p className="cart-item__name">{item.name}</p>

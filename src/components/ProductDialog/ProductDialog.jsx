@@ -29,7 +29,9 @@ export default function ProductDialog({ product, onClose }) {
         <button type="button" className="icon-button detail__close" onClick={() => ref.current.close()} aria-label="Cerrar">
           <CloseIcon />
         </button>
-        <img src={assetUrl(product.image)} alt={product.name} />
+        {product.image && (
+          <img src={assetUrl(product.image)} alt={product.name} onError={(e) => (e.currentTarget.style.display = 'none')} />
+        )}
         <div className="detail__body">
           <h2 id="detail-title">{product.name}</h2>
           <p className="detail__price">{soldOut ? 'Sin stock' : formatPrice(product.price)}</p>

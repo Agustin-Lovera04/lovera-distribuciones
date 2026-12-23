@@ -352,7 +352,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "tequila", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 118900, // solo número, sin $ ni puntos
-    image: "/products/CorralejoAñejo.jpg",
+    image: "/products/CorralejoAnejo.jpg",
     description:
       "Pack de 3 u. $109.700 c/u ---- Destilado 100% de agave azul (Tequilana Weber), elaborado en la histórica Hacienda de Corralejo en Pénjamo, Guanajuato, México.",
     available: true, // false = muestra "Sin stock"
@@ -448,7 +448,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "ron", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 43100, // solo número, sin $ ni puntos
-    image: "/products/Santa T. Gran Reserva 5 años.jpg",
+    image: "/products/Santa-T-Gran-Reserva-5-anos.jpg",
     description:
       "Pack de 3 u. $39.750 c/u ---- Ron añejo venezolano de cuerpo suave, ideal para disfrutar solo, con hielo o en cócteles como el Cuba Libre",
     available: true, // false = muestra "Sin stock"
@@ -758,7 +758,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 94200, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaMalbec.png",
+    image: "/products/DonaPaulaMalbec.png",
     description:
       "Pack de 3 u. $62.750 c/u ---- Un Malbec excepcional de 97 puntos (James Suckling), posicionado en el Top 30 de Argentina. Proveniente de los viñedos de altura en Gualtallary, este tinto de alta gama deleita con aromas complejos a frutas negras, notas minerales de grafito y cacao. En boca es amplio, estructurado y de gran concentración, ideal para acompañar carnes rojas a la parrilla gracias a sus 20 meses de crianza en roble francés.",
     available: true, // false = muestra "Sin stock"
@@ -770,7 +770,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 79300, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaParcelMalbec.png",
+    image: "/products/DonaPaulaParcelMalbec.png",
     description:
       "Pack de 3 u. $52.800 c/u ---- El Doña Paula Alluvia Parcel Malbec es un auténtico vino de parcela y el máximo exponente de la bodega. Es un 100% Malbec ultra premium elaborado mediante microvinificaciones a partir de un viñedo único cultivado en cabeza en Gualtallary, Valle de Uco, a 1.350 metros sobre el nivel del mar.",
     available: true, // false = muestra "Sin stock"
@@ -782,7 +782,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 79300, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaParcelIndios.png",
+    image: "/products/DonaPaulaParcelIndios.png",
     description:
       "Pack de 3 u. $52.800 c/u ---- Un Malbec de culto con 95 puntos (James Suckling), nacido en el suelo calcáreo de El Cepillo. Este tinto ultra premium impacta con un color violeta profundo y aromas intensos a frutos rojos, flores y sutiles especias",
     available: true, // false = muestra "Sin stock"
@@ -794,7 +794,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 40700, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaAltaluviaMalbec.jpg",
+    image: "/products/DonaPaulaAltaluviaMalbec.jpg",
     description:
       "Pack de 3 u. $27.100 c/u ---- Un extraordinario Malbec de altura calificado con 95 puntos por James Suckling y Medalla Gran Oro (Guarda14). Elaborado con uvas de Gualtallary (Valle de Uco), este tinto de alta gama refleja fielmente su terroir con intensos aromas a ciruela madura, cedro y la clásica mineralidad calcárea de la zona. Sus 16 meses de crianza en roble francés le aportan una elegante textura en capas, con taninos filosos y un final largo y persistente en boca.",
     available: true, // false = muestra "Sin stock"
@@ -806,7 +806,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 40700, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaAltaluviaChardonnay.jpg",
+    image: "/products/DonaPaulaAltaluviaChardonnay.jpg",
     description:
       "Pack de 3 u. $27.100 c/u ---- Fresca y moderna, es considerada la reina blanca de Altaluvia. Nacido en el clima frío de Gualtallary, este Chardonnay de alta gama destaca por sus aromas cítricos, herbales y notas de frutas tropicales como el ananá. Gracias a su cuidada crianza de 7 meses en barricas de roble francés de segundo uso y otros 7 meses en huevos de concreto, ofrece un paladar amplio, untuoso y de textura vibrante, coronado por una acidez refrescante y un final largo y elegante.",
     available: true, // false = muestra "Sin stock"
@@ -854,7 +854,7 @@ export const products = [
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
     price: 17900, // solo número, sin $ ni puntos
-    image: "/products/DoñaPaulaSauvageBlanc.png",
+    image: "/products/DonaPaulaSauvageBlanc.png",
     description:
       "Pack de 3 u. $11.950 c/u ---- El primer espumante de Argentina elaborado 100% con uvas Sauvignon Blanc. Doña Paula Sauvage Blanc rompe esquemas con su color amarillo verdoso y sus intensos aromas cítricos, de ruda y notas de pomelo blanco.",
     available: true, // false = muestra "Sin stock"
@@ -1275,7 +1275,7 @@ export const products = [
     name: "Sérum Rellenador NIVEA Cellular Expert Filler 30 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
-    image: "/products/Sérum Rellenador NIVEA Cellular Expert Filler 30 ml.png",
+    image: "/products/Serum-Rellenador-NIVEA-Cellular-Expert-Filler-30-ml.png",
     description: "",
     available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1295,7 +1295,7 @@ export const products = [
     name: "NIVEA Crema Anti-Arrugas de Día 45+ Reafirmante",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 0, // solo número, sin $ ni puntos
-    image: "/products/NIVEA Crema Anti-Arrugas de Día 45+ Reafirmante.png",
+    image: "/products/NIVEA-Crema-Anti-Arrugas-de-Dia-45-Reafirmante.png",
     description: "",
     available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1335,7 +1335,7 @@ export const products = [
     name: "NIVEA Rose Care Agua Micelar Bifásica 400 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 16400, // solo número, sin $ ni puntos
-    image: "/products/NIVEA Rose Care Agua Micelar Bifásica 400 ml.png",
+    image: "/products/NIVEA-Rose-Care-Agua-Micelar-Bifasica-400-ml.png",
     description: "Pack de 3 u. $15.100 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1355,7 +1355,7 @@ export const products = [
     name: "Facial Desmaquillante de ojos bifásico",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 13400, // solo número, sin $ ni puntos
-    image: "/products/Facial Desmaquillante de ojos bifásico.png",
+    image: "/products/Facial-Desmaquillante-de-ojos-bifasico.png",
     description: "Pack de 3 u. $12.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1375,7 +1375,7 @@ export const products = [
     name: "Toallitas Desmaquillantes 3 en 1 x 25u.",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 6450, // solo número, sin $ ni puntos
-    image: "/products/Toallitas Desmaquillantes 3 en 1 x 25u.}.png",
+    image: "/products/Toallitas Desmaquillantes 3 en 1 x 25u.png",
     description: "",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1406,7 +1406,7 @@ export const products = [
     name: "Luminus 630 Serum Post Acné 30 ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 39900, // solo número, sin $ ni puntos
-    image: "/products/Luminus 630 Serum Post Acné 30 ml.png",
+    image: "/products/Luminus-630-Serum-Post-Acne-30-ml.png",
     description: "",
     available: false, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1600,7 +1600,7 @@ export const products = [
     name: "JABÓN LÍQUIDO ÍNTIMO CUIDADO SUAVE",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 8600, // solo número, sin $ ni puntos
-    image: "/products/JABÓN LÍQUIDO ÍNTIMO CUIDADO SUAVE.png",
+    image: "/products/JABON-LIQUIDO-INTIMO-CUIDADO-SUAVE.png",
     description: "Pack de 3 u. $7.900 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1780,7 +1780,7 @@ export const products = [
     name: "Lysoform Gatillo Multisuperficies 500cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 7200, // solo número, sin $ ni puntos
-    image: "/products/FLysoform Gatillo Multisuperficies 500cc.png",
+    image: "/products/Lysoform Gatillo Multisuperficies 500cc.png",
     description: "Pack de 3 u. $6.600 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
@@ -1810,7 +1810,7 @@ export const products = [
     name: "Mr Musculo Baño Total DoyPack x450 cc",
     category: "sc-johnson", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 2500, // solo número, sin $ ni puntos
-    image: "/products/Mr Musculo Baño Total DoyPack x450 cc.png",
+    image: "/products/Mr-Musculo-Bano-Total-DoyPack-x450-cc.png",
     description: "Pack de 3 u. $2.300 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
