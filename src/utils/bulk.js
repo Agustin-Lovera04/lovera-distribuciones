@@ -3,7 +3,10 @@
 // Si no hay, o no conviene frente al precio unitario, devuelve null.
 export function getBulk(product) {
   // Si el precio vino de la planilla, manda ese.
-  if (product.bulk !== undefined) return product.bulk
+  if (product.bulk !== undefined) {
+    const { bulk } = product
+    return bulk && bulk.qty > 1 && bulk.price < product.price ? bulk : null
+  }
   const text = product.description || ''
   const qty = text.match(/^(?:caja|pack)[^\d$]*(\d+)/i)
   const price = text.match(/\$\s*([\d.]+)\s*(?:c\s*)?\/\s*u/i)
@@ -19,4 +22,11 @@ export function getDescription(product) {
   if (text === '0') return ''
   if (/^(caja|pack|\$)/i.test(text)) return (text.split(/-{3,}/)[1] || '').trim()
   return text.charAt(0).toUpperCase() + text.slice(1)
+}
+
+// Precio de cada unidad según cuántas se llevan: al llegar a la cantidad
+// del pack ("llevando 3"), todas las unidades pasan al precio por cantidad.
+export function getUnitPrice(product, quantity) {
+  const bulk = getBulk(product)
+  return bulk && quantity >= bulk.qty ? bulk.price : product.price
 }

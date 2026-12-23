@@ -1,69 +1,34 @@
-import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import "./CookieBanner.css";
+import { Link } from 'react-router-dom'
+import { useCart } from '../../context/CartContext.jsx'
+import { setConsent, useConsent } from '../../utils/consent.js'
+import { analyticsOn } from '../../utils/track.js'
+import './CookieBanner.css'
 
-const STORAGE_KEY = "lovera-cookie-notice";
-
+// Aviso de privacidad: aparece al entrar y queda hasta que la persona responde.
+// Con la medición activada pide permiso; sin ella, solo informa.
 export default function CookieBanner() {
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const savedChoice = sessionStorage.getItem(STORAGE_KEY);
-
-    if (!savedChoice) {
-      setVisible(true);
-    }
-  }, []);
-
-  function acceptNotice() {
-    sessionStorage.setItem(STORAGE_KEY, "accepted");
-    setVisible(false);
-  }
-
-  function dismissNotice() {
-    sessionStorage.setItem(STORAGE_KEY, "dismissed");
-    setVisible(false);
-  }
-
-  if (!visible) return null;
+  const { totalItems } = useCart()
+  const consent = useConsent()
+  if (consent) return null
 
   return (
-    <aside
-      className="cookie-banner"
-      role="dialog"
-      aria-label="Aviso sobre cookies"
-    >
-      <div className="cookie-banner__content">
-        <div className="cookie-banner__text">
-          <h2 className="cookie-banner__title">Aviso de privacidad</h2>
-
-          <p>
-            Guardamos tu pedido y esta elección en tu navegador, para que no los pierdas.
-          </p>
-
-          <Link className="cookie-banner__link" to="/privacidad">
-            Privacidad
-          </Link>
-        </div>
-
-        <div className="cookie-banner__actions">
-          <button
-            type="button"
-            className="cookie-banner__button cookie-banner__button--primary"
-            onClick={acceptNotice}
-          >
-            Aceptar
+    <section className={`cookie-banner ${totalItems > 0 ? 'cookie-banner--raised' : ''}`} aria-label="Aviso de privacidad y cookies">
+      <p>
+        {analyticsOn
+          ? 'Guardamos tu pedido en este navegador y, si aceptás, medimos el uso del sitio sin cookies. '
+          : 'Guardamos tu pedido en este navegador. No usamos cookies de seguimiento. '}
+        <Link to="/privacidad">Privacidad</Link> y <Link to="/terminos">términos</Link>.
+      </p>
+      <div className="cookie-banner__actions">
+        {analyticsOn && (
+          <button type="button" onClick={() => setConsent('necessary')}>
+            Solo lo necesario
           </button>
-
-          <button
-            type="button"
-            className="cookie-banner__button cookie-banner__button--secondary"
-            onClick={dismissNotice}
-          >
-            Cerrar
-          </button>
-        </div>
+        )}
+        <button type="button" onClick={() => setConsent(analyticsOn ? 'accepted' : 'necessary')}>
+          {analyticsOn ? 'Aceptar' : 'Entendido'}
+        </button>
       </div>
-    </aside>
-  );
+    </section>
+  )
 }

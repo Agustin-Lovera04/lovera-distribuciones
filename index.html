@@ -13,10 +13,40 @@
     <meta property="og:description" content="Armá tu pedido y enviálo por WhatsApp." />
     <meta property="og:image" content="https://agustin-lovera04.github.io/lovera-distribuciones/og-image.jpg" />
 
+    <meta property="og:url" content="https://agustin-lovera04.github.io/lovera-distribuciones/" />
+    <meta property="og:locale" content="es_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://agustin-lovera04.github.io/lovera-distribuciones/" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Lovera Distribuciones",
+        "url": "https://agustin-lovera04.github.io/lovera-distribuciones/",
+        "image": "https://agustin-lovera04.github.io/lovera-distribuciones/og-image.jpg",
+        "telephone": "+5493424076088",
+        "address": { "@type": "PostalAddress", "addressLocality": "Santa Fe", "addressCountry": "AR" },
+        "sameAs": ["https://instagram.com/loveradistribuciones.sf"]
+      }
+    </script>
+
+    <!-- Adelanta la conexión con la planilla de precios -->
+    <link rel="preconnect" href="https://docs.google.com" crossorigin />
     <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
+    <!-- Pantalla de espera mientras se leen los precios (React la reemplaza) -->
+    <style>
+      .boot { height: 100vh; overflow: hidden; background: radial-gradient(circle at 76% 45%, #28477f, #122650 34%, #060d20 62%, #040916); }
+      .boot::before { content: ''; display: block; height: 64px; background: #081430; }
+      .boot::after { content: ''; display: block; width: 30%; height: 3px; background: #e0b868; animation: boot 1.1s ease-in-out infinite alternate; }
+      @keyframes boot { to { transform: translateX(234%); } }
+      @media (min-width: 900px) { .boot::before { height: 88px; } }
+      @media (prefers-reduced-motion: reduce) { .boot::after { width: 100%; animation: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="boot" role="status" aria-label="Cargando catálogo"></div></div>
+    <noscript>Para ver el catálogo activá JavaScript, o escribinos por WhatsApp al 342 407-6088.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

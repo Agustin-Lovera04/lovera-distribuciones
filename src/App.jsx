@@ -7,6 +7,7 @@ import OrderBar from './components/OrderBar/OrderBar.jsx'
 import Home from './pages/Home.jsx'
 import Privacidad from './pages/Privacidad.jsx'
 import Terminos from './pages/Terminos.jsx'
+import Arrepentimiento from './pages/Arrepentimiento.jsx'
 import NotFound from './pages/NotFound.jsx'
 import { SearchProvider } from './context/SearchContext.jsx'
 import CookieBanner from './components/CookieBanner/CookieBanner.jsx'
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/privacidad" element={<Privacidad />} />
           <Route path="/terminos" element={<Terminos />} />
+          <Route path="/arrepentimiento" element={<Arrepentimiento />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

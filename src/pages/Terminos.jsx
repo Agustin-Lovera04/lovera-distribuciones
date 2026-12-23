@@ -1,48 +1,60 @@
-import { business } from "../config/business.js";
+import { Link } from 'react-router-dom'
+import { business } from '../config/business.js'
+import AlcoholNotice from '../components/AlcoholNotice.jsx'
+import SellerData from '../components/SellerData.jsx'
 
 export default function Terminos() {
   return (
     <div className="container legal-page">
       <h1>Términos y condiciones</h1>
 
-      <h2>Qué es este sitio</h2>
+      <h2>Quién vende</h2>
+      <SellerData />
+
+      <h2>Cómo se compra</h2>
       <p>
-        {business.name} publica acá un catálogo de productos a modo informativo.
-        No es una tienda online con pago en línea: el pedido se arma en el
-        navegador y se envía como mensaje de WhatsApp al negocio, quien confirma
-        manualmente precio, stock y forma de pago.
+        {business.name} publica un catálogo. Elegís los productos, revisás tu pedido y tocás “Enviar pedido por
+        WhatsApp”: se abre una conversación con el detalle ya escrito, que podés corregir antes de mandarlo. En este
+        sitio no se paga ni se cargan datos de tarjetas.
+      </p>
+      <p>
+        La compra se concreta cuando te confirmamos por WhatsApp el stock, el precio final, la forma de pago y la
+        entrega, y vos aceptás.
       </p>
 
-      <h2>Precios y disponibilidad</h2>
+      <h2>Precios</h2>
       <p>
-        Los precios y totales que se muestran en el sitio son estimativos,
-        calculados en tu navegador, y pueden no reflejar modificaciones
-        recientes. La disponibilidad de cada producto se confirma al recibir el
-        pedido por WhatsApp. Ningún precio mostrado acá constituye una oferta en
-        firme ni un comprobante de pago.
+        Están en pesos argentinos. El precio por cantidad se aplica solo cuando llevás esa cantidad o más del mismo
+        producto. El total del carrito es estimado y no incluye el envío: si tiene costo, te lo informamos antes de
+        que confirmes. Las promociones valen mientras estén publicadas y haya stock.
       </p>
 
-      <h2>Cómo se confirma un pedido</h2>
+      <h2>Entrega, cambios y garantía</h2>
       <p>
-        Al presionar "Confirmar pedido por WhatsApp" se abre una conversación
-        con el número oficial del negocio con el detalle de tu pedido. La compra
-        se concreta recién cuando el negocio confirma por ese medio
-        disponibilidad, precio final y forma de entrega o pago.
+        El lugar, el plazo y el costo de entrega se acuerdan por WhatsApp antes de confirmar. Si un producto llega
+        fallado, equivocado o dañado, escribinos y lo resolvemos. Tenés además la garantía legal que establece la Ley
+        24.240 de Defensa del Consumidor.
       </p>
 
-      <h2>Entregas, cambios y cancelaciones</h2>
-      <p className="pending">
-        Se mantiene comunicacion directa con nosotrs y se brindara soporte
-        adecuado para cada situacion.
+      <h2>Derecho de arrepentimiento</h2>
+      <p>
+        En compras a distancia tenés 10 días corridos para arrepentirte, sin costo. Se pide desde el{' '}
+        <Link to="/arrepentimiento">Botón de arrepentimiento</Link>.
       </p>
 
-      <h2>Aviso</h2>
+      <h2>Bebidas alcohólicas</h2>
+      <AlcoholNotice />
+      <p>Solo vendemos bebidas alcohólicas a mayores de 18 años.</p>
+
+      <h2>Consultas y reclamos</h2>
       <p>
-        Este texto describe el funcionamiento real del sitio y no debe tomarse
-        como garantía de cumplimiento de la Ley de Defensa del Consumidor
-        (24.240) ni de otra normativa argentina vigente sobre venta a distancia.
-        Se recomienda revisión legal antes de publicar.
+        Los atiende {business.legal.razonSocial} por WhatsApp o email, en los datos de arriba. Si no quedás conforme,
+        podés reclamar en{' '}
+        <a href="https://www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-del-consumidor" target="_blank" rel="noopener noreferrer">
+          Defensa del Consumidor
+        </a>
+        .
       </p>
     </div>
-  );
+  )
 }

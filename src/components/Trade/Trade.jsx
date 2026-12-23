@@ -1,5 +1,8 @@
+import { useEffect, useRef, useState } from 'react'
 import { assetUrl } from '../../utils/assetUrl.js'
 import { waLink } from '../../utils/whatsapp.js'
+import { track } from '../../utils/track.js'
+import AlcoholNotice from '../AlcoholNotice.jsx'
 import './trade.css'
 
 // Sección para kioscos y negocios. Cada producto: archivo de public/hero/,
@@ -14,6 +17,15 @@ const lineup = [
 ]
 
 export default function Trade() {
+  // Los productos llegan de a uno cuando la sección entra en pantalla.
+  const stage = useRef(null)
+  const [arrived, setArrived] = useState(false)
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => entry.isIntersecting && setArrived(true), { threshold: 0.25 })
+    observer.observe(stage.current)
+    return () => observer.disconnect()
+  }, [])
+
   return (
     <section className="trade" id="negocios" aria-labelledby="trade-title">
       <div className="container trade__inner">
@@ -25,13 +37,15 @@ export default function Trade() {
             href={waLink('Hola! Tengo un negocio y quiero la lista mayorista.')}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => track('lista-mayorista')}
           >
             Pedir lista mayorista
           </a>
+          <AlcoholNotice />
         </div>
-        <div className="trade__stage" data-aos="fade-up">
-          {lineup.map((p) => (
-            <div key={p.src} className="trade__item" style={{ height: `${p.height}%`, left: `${p.left}%`, bottom: `${p.bottom}%` }}>
+        <div className="trade__stage" ref={stage} data-arrived={arrived}>
+          {lineup.map((p, i) => (
+            <div key={p.src} className="trade__item" style={{ height: `${p.height}%`, left: `${p.left}%`, bottom: `${p.bottom}%`, '--order': i }}>
               <img src={assetUrl(`hero/${p.src}.webp`)} alt="" loading="lazy" />
               <img className="trade__reflection" src={assetUrl(`hero/${p.src}.webp`)} alt="" loading="lazy" />
             </div>

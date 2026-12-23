@@ -1,17 +1,40 @@
-.hero { overflow: hidden; background: var(--night); background-image: var(--spotlight); color: var(--cream); }
-.hero__inner { position: relative; max-width: 1440px; height: 640px; margin: 0 auto; }
+.hero { overflow: hidden; background: var(--night); background-image: var(--grain), var(--spotlight); color: var(--cream); }
+.hero__inner { position: relative; max-width: 1440px; height: clamp(500px, 100svh - var(--header) - var(--utility), 660px); margin: 0 auto; }
 
-.hero h1 { position: absolute; z-index: 3; left: var(--margin); top: 22px; font-size: 88px; line-height: 0.86; white-space: nowrap; }
-.hero__disc { position: absolute; left: 47%; top: 130px; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle at 64% 40%, #eec678, #bd8b36 46%, #7a5418 72%); }
-.hero__bottle { position: absolute; z-index: 2; left: 73%; top: 20px; }
-.hero__bottle img { display: block; width: auto; max-width: none; height: 500px; transform: rotate(9deg); filter: drop-shadow(-14px 14px 18px rgba(42, 21, 0, 0.6)); }
+.hero h1 { position: absolute; z-index: 3; left: var(--margin); top: 22px; font-size: 82px; line-height: 0.86; white-space: nowrap; }
+.hero h1 button { display: block; padding: 0; background: none; border: 0; color: inherit; font: inherit; line-height: inherit; text-align: left; text-transform: inherit; transition: opacity 0.4s; }
+.hero h1.is-focused button:not(.is-on) { opacity: 0.45; }
+.hero :focus-visible { outline-color: var(--gold); }
+.hero__disc { position: absolute; left: 47%; top: 130px; width: 360px; height: 360px; border-radius: 50%; overflow: hidden; }
+.hero__light { position: absolute; inset: 0; opacity: 0; transition: opacity 0.7s ease-out; }
+.hero__light.is-on { opacity: 1; }
+.hero__light--vino { background: radial-gradient(circle at 64% 40%, #eec678, #bd8b36 46%, #7a5418 72%); }
+.hero__light--piel { background: radial-gradient(circle at 64% 40%, #ffdf8f, #ee8b32 48%, #a33f0e 76%); }
+.hero__light--off { background: radial-gradient(circle at 64% 40%, #5fb39b, #1e6a5c 46%, #0a302d 76%); }
+/* El escenario mide lo que mide la botella; los otros productos se centran en él */
+.hero__stage { --tall: 500px; position: absolute; z-index: 2; left: 75%; top: 20px; width: calc(var(--tall) * 0.257); height: var(--tall); }
+.hero__product { position: absolute; left: 50%; bottom: 0; width: auto; max-width: none; height: 100%; opacity: 0; transform: translate(-50%, 26%) rotate(18deg); filter: drop-shadow(-14px 14px 18px rgba(10, 8, 6, 0.6)); transition: transform 0.8s var(--ease), opacity 0.35s ease-out; }
+.hero__product.is-on { opacity: 1; transform: translate(-50%, 0) rotate(9deg); }
+.hero__product--piel { height: 84%; bottom: 6%; }
+.hero__product--off { height: 68%; bottom: 10%; }
+.hero__product--off.is-on { transform: translate(-50%, 0) rotate(-7deg); }
+@media (prefers-reduced-motion: reduce) { .hero__product, .hero__light, .hero h1 button { transition: none; } }
 
-.hero__foot { position: absolute; z-index: 4; left: var(--margin); right: var(--margin); bottom: 22px; display: flex; flex-direction: column-reverse; gap: 18px; }
+.hero__foot { position: absolute; z-index: 4; left: var(--margin); right: var(--margin); bottom: 62px; display: flex; flex-direction: column-reverse; gap: 18px; }
 .hero__foot p { width: 215px; margin: 0; }
 .hero__foot .button { width: 100%; }
 
+.hero .hero__legal { position: absolute; z-index: 4; left: var(--margin); right: var(--margin); bottom: 14px; margin: 0; font-size: 13px; }
+
+/* Mientras está el aviso de privacidad, la portada le deja lugar */
+@media (max-width: 639px) {
+  :root:has(.cookie-banner) .hero__inner { height: clamp(456px, 100svh - var(--header) - var(--utility) - 100px, 660px); }
+  :root:has(.cookie-banner button + button) .hero__inner { height: clamp(456px, 100svh - var(--header) - var(--utility) - 140px, 660px); }
+  :root:has(.cookie-banner) .hero__foot { bottom: 54px; gap: 12px; }
+}
 @media (max-width: 379px) {
-  .hero h1 { font-size: 72px; }
+  .hero h1 { font-size: 66px; }
+  :root:has(.cookie-banner) .hero__stage { --tall: 370px; left: 72%; }
   .hero__foot p { width: 180px; }
 }
 @media (min-width: 640px) {
@@ -19,23 +42,31 @@
   .hero h1 { top: 48px; font-size: 112px; }
   .hero__break { display: none; }
   .hero__disc { left: 50%; width: 480px; height: 480px; top: 90px; }
-  .hero__bottle { left: 80%; }
-  .hero__bottle img { height: 620px; }
-  .hero__foot { flex-direction: row; justify-content: flex-start; align-items: center; gap: 28px; bottom: 38px; }
-  .hero__foot p { width: auto; font-size: 20px; }
+  .hero__stage { --tall: 620px; left: 78%; }
+  .hero__foot { flex-direction: row; justify-content: flex-start; align-items: center; gap: 28px; bottom: 66px; }
+  .hero__foot p { width: auto; max-width: 330px; font-size: 20px; }
   .hero__foot .button { width: auto; flex: none; }
 }
 @media (min-width: 960px) {
   .hero h1 { font-size: 150px; top: 72px; }
   .hero__disc { left: 58%; }
-  .hero__bottle img { height: 680px; }
+  .hero__stage { --tall: 680px; }
 }
 @media (min-width: 1200px) {
+  .hero__foot p { max-width: none; }
   .hero__inner { height: 812px; }
   .hero h1 { left: 52px; top: 62px; font-size: 178px; }
   .hero__disc { left: 860px; top: 20px; width: 660px; height: 660px; }
   .hero__disc { left: 59.7%; }
-  .hero__bottle { left: 78%; top: -90px; }
-  .hero__bottle img { height: 810px; filter: drop-shadow(-30px 26px 34px rgba(42, 21, 0, 0.66)); }
+  .hero__stage { --tall: 810px; left: 78%; top: -90px; }
+  .hero__product { filter: drop-shadow(-30px 26px 34px rgba(10, 8, 6, 0.6)); }
 }
 @media (min-width: 1400px) { .hero h1 { font-size: 210px; } }
+
+/* Notebooks: la portada entra completa, con el botón a la vista */
+@media (min-width: 1200px) and (max-height: 959px) {
+  .hero__inner { height: max(520px, 100svh - var(--header) - var(--utility)); }
+  .hero h1 { top: 4svh; font-size: clamp(110px, 20svh, 178px); }
+  .hero__disc { width: 74svh; height: 74svh; }
+  .hero__stage { --tall: 88svh; }
+}

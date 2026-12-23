@@ -1,5 +1,7 @@
 import { business } from '../config/business.js'
 import { formatPrice } from './formatPrice.js'
+import { getLabel } from './promoLabel.js'
+import { findProduct } from '../context/CartContext.jsx'
 
 // Construye el link wa.me con el mensaje ya codificado.
 // encodeURIComponent se encarga correctamente de acentos, ñ, saltos de
@@ -13,10 +15,11 @@ export function buildWhatsAppOrderLink(cartItems) {
   let total = 0
 
   for (const item of cartItems) {
-    const subtotal = item.price * item.quantity
+    const subtotal = item.unitPrice * item.quantity
     total += subtotal
+    const { name, detail } = getLabel(findProduct(item.id) || item)
     lines.push(
-      `• ${item.name} x${item.quantity} — ${formatPrice(item.price)} c/u — Subtotal: ${formatPrice(subtotal)}`
+      `• ${name}${detail ? ` (${detail})` : ''} x${item.quantity} — ${formatPrice(item.unitPrice)} c/u${item.unitPrice < item.price ? ' (precio por cantidad)' : ''} — Subtotal: ${formatPrice(subtotal)}`
     )
   }
 

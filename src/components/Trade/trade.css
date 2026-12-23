@@ -1,8 +1,11 @@
-.trade { padding: 56px 0 72px; overflow: hidden; background: var(--night); background-image: var(--spotlight); color: var(--cream); }
+.trade { padding: 56px 0 72px; overflow: hidden; background: var(--night); background-image: var(--grain), var(--spotlight); color: var(--cream); }
 .trade h2 { line-height: 1.02; }
 .trade__text p { max-width: 430px; margin: 20px 0 24px; }
+.trade__text .alcohol-notice { margin: 16px 0 0; font-size: 14px; }
 .trade__stage { position: relative; width: 100%; max-width: 400px; height: 330px; margin: 48px auto 0; }
-.trade__item { position: absolute; }
+.trade__item { position: absolute; transition: transform 0.7s var(--ease), opacity 0.3s ease-out; transition-delay: calc(var(--order) * 90ms); }
+.trade__stage[data-arrived='false'] .trade__item { opacity: 0; transform: translateX(60px); }
+@media (prefers-reduced-motion: reduce) { .trade__stage[data-arrived] .trade__item { opacity: 1; transform: none; transition: none; } }
 .trade__item img { display: block; width: auto; max-width: none; height: 100%; }
 .trade__item .trade__reflection { position: absolute; top: 100%; left: 0; opacity: 0.3; transform: scaleY(-1); -webkit-mask-image: linear-gradient(transparent 70%, #000); mask-image: linear-gradient(transparent 70%, #000); }
 

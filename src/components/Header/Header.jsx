@@ -5,6 +5,7 @@ import { PromoBar } from '../PromoExclusiva/PromoExclusiva.jsx'
 import SearchBar from '../SearchBar/SearchBar.jsx'
 import { useSearch } from '../../context/SearchContext.jsx'
 import { useGoToSection } from '../../hooks/useGoToSection.js'
+import UtilityBar from '../UtilityBar/UtilityBar.jsx'
 import './header.css'
 
 export default function Header() {
@@ -21,6 +22,7 @@ export default function Header() {
       <a href="#/" className="skip-link" onClick={skipToContent}>
         Saltar al contenido
       </a>
+      <UtilityBar />
       <PromoBar />
       <header className="site-header is-dark">
         <div className="container site-header__inner">

@@ -53,10 +53,23 @@ export default function Home() {
     if (searching) scrollToId('catalogo')
   }, [searching])
 
+  // Si estabas muy abajo, al filtrar vuelve al principio de la lista
+  // (si no, la lista se acorta y quedás en otra sección).
+  function backToCatalogTop() {
+    const list = document.getElementById('catalogo')
+    if (list && list.getBoundingClientRect().top < 0) list.scrollIntoView({ behavior: 'instant', block: 'start' })
+  }
+
   function changeCategory(id) {
     setSearch('')
     setCategory(id)
     setSubcategory(null)
+    backToCatalogTop()
+  }
+
+  function changeSubcategory(id) {
+    setSubcategory(id)
+    backToCatalogTop()
   }
 
   function searchFor(text) {
@@ -88,7 +101,7 @@ export default function Home() {
 
       <section className="best container" aria-labelledby="best-title">
         <h2 id="best-title">Lo que más sale</h2>
-        <ul className="grid">
+        <ul className={`grid best__list ${best.length % 4 !== 0 && best.length % 3 === 0 ? 'best__list--thirds' : ''}`}>
           {best.map((product) => (
             <li key={product.id}>
               <ProductCard product={product} onOpen={setOpen} />
@@ -104,7 +117,7 @@ export default function Home() {
         subcategory={subcategory}
         sort={sort}
         onCategory={changeCategory}
-        onSubcategory={setSubcategory}
+        onSubcategory={changeSubcategory}
         onSort={setSort}
         onReset={() => changeCategory(null)}
         onOpen={setOpen}

@@ -1,6 +1,7 @@
 import { useCart } from '../context/CartContext.jsx'
 import { MinusIcon, PlusIcon } from './Icons/Icons.jsx'
 import { waLink } from '../utils/whatsapp.js'
+import { track } from '../utils/track.js'
 
 // Control para pedir: "Agregar", o sumar/restar si ya está en el pedido.
 export default function Quantity({ product }) {
@@ -14,15 +15,21 @@ export default function Quantity({ product }) {
         href={waLink(`Hola! ¿Tienen ${product.name}?`)}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => track('consultar-sin-stock', { producto: product.name })}
       >
         Consultar
       </a>
     )
   }
 
+  function add() {
+    addItem(product, 1)
+    track('agregar-producto', { producto: product.name, rubro: product.category || 'promo' })
+  }
+
   if (!inCart) {
     return (
-      <button type="button" className="add-button" onClick={() => addItem(product, 1)} aria-label={`Agregar ${product.name}`}>
+      <button type="button" className="add-button" onClick={add} aria-label={`Agregar ${product.name}`}>
         Agregar
       </button>
     )

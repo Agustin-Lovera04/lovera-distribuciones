@@ -2,17 +2,28 @@ import { useEffect, useState } from 'react'
 import ProductCard from '../ProductCard/ProductCard.jsx'
 import { categories, drinkTypes } from '../../data/categories.js'
 import { waLink } from '../../utils/whatsapp.js'
+import { track } from '../../utils/track.js'
+import AlcoholNotice from '../AlcoholNotice.jsx'
 import './catalog.css'
 
-const PAGE_SIZE = 12 // cuántos productos se muestran por vez
+const FIRST_PAGE = 12 // cuántos productos se muestran al principio
+const NEXT_PAGE = 24 // cuántos se suman con "Ver más"
 
 export default function Catalog({ products, search, category, subcategory, sort, onCategory, onSubcategory, onSort, onReset, onOpen }) {
-  const [limit, setLimit] = useState(PAGE_SIZE)
+  const [limit, setLimit] = useState(FIRST_PAGE)
 
   // al cambiar filtros, búsqueda u orden, vuelve a empezar
   useEffect(() => {
-    setLimit(PAGE_SIZE)
+    setLimit(FIRST_PAGE)
   }, [products])
+
+  // Lo que la gente busca y no encuentra: sirve para saber qué sumar al catálogo.
+  const missed = products.length === 0 ? search.trim() : ''
+  useEffect(() => {
+    if (missed.length < 3) return
+    const timer = setTimeout(() => track('busqueda-sin-resultado', { texto: missed.slice(0, 60) }), 1500)
+    return () => clearTimeout(timer)
+  }, [missed])
 
   return (
     <section className="catalog" id="catalogo" aria-labelledby="catalog-title">
@@ -62,6 +73,7 @@ export default function Catalog({ products, search, category, subcategory, sort,
           {products.length} {products.length === 1 ? 'producto' : 'productos'}
           {search.trim() && ` para “${search.trim()}”`}
         </p>
+        {products.some((p) => p.category === 'bebidas') && <AlcoholNotice />}
 
         {products.length === 0 ? (
           <div className="catalog__empty">
@@ -84,9 +96,14 @@ export default function Catalog({ products, search, category, subcategory, sort,
         )}
 
         {products.length > limit && (
-          <button type="button" className="button button--line catalog__more" onClick={() => setLimit(limit + PAGE_SIZE)}>
+          <>
+          <p className="catalog__progress">
+            Viste {limit} de {products.length}
+          </p>
+          <button type="button" className="button button--line catalog__more" onClick={() => setLimit(limit + NEXT_PAGE)}>
             Ver más productos
           </button>
+          </>
         )}
       </div>
     </section>

@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useReducer } from 'react'
 import { products } from '../data/products.js'
 import { activeOffers } from '../config/promo.js'
+import { getUnitPrice } from '../utils/bulk.js'
 
 const STORAGE_KEY = 'lovera-cart-v1'
 const MAX_QTY = 99 // tope razonable para evitar errores de tipeo / abuso
@@ -29,13 +30,18 @@ function readInitialCart() {
       // Se toma el precio actual, no el guardado. Lo que ya no está a la venta
       // (o era de una promo apagada) se quita del pedido.
       .flatMap((item) => {
-        const current = [...activeOffers, ...products].find((p) => p.id === item.id)
+        const current = findProduct(item.id)
         if (!current || current.available === false || !current.price) return []
         return [{ id: current.id, name: current.name, price: current.price, image: current.image, quantity: clampQty(item.quantity) }]
       })
   } catch {
     return []
   }
+}
+
+// Producto (o promo) tal como está cargado hoy, a partir de su id.
+export function findProduct(id) {
+  return [...activeOffers, ...products].find((p) => p.id === id)
 }
 
 function clampQty(qty) {
@@ -82,30 +88,34 @@ function cartReducer(state, action) {
 }
 
 export function CartProvider({ children }) {
-  const [items, dispatch] = useReducer(cartReducer, undefined, readInitialCart)
+  const [stored, dispatch] = useReducer(cartReducer, undefined, readInitialCart)
 
   useEffect(() => {
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
     } catch {
       // Si localStorage falla (modo privado, cuota llena, etc.) el carrito
       // sigue funcionando en memoria durante la sesión.
     }
-  }, [items])
+  }, [stored])
 
   const api = useMemo(() => {
+    // `price` es el precio de lista; `unitPrice`, el que corresponde por la cantidad.
+    const items = stored.map((item) => ({ ...item, unitPrice: getUnitPrice(findProduct(item.id) || item, item.quantity) }))
     const totalItems = items.reduce((sum, i) => sum + i.quantity, 0)
-    const totalPrice = items.reduce((sum, i) => sum + i.quantity * i.price, 0)
+    const totalPrice = items.reduce((sum, i) => sum + i.quantity * i.unitPrice, 0)
+    const totalSaved = items.reduce((sum, i) => sum + i.quantity * (i.price - i.unitPrice), 0)
     return {
       items,
       totalItems,
       totalPrice,
+      totalSaved,
       addItem: (product, quantity = 1) => dispatch({ type: 'ADD', product, quantity }),
       removeItem: (id) => dispatch({ type: 'REMOVE', id }),
       setQuantity: (id, quantity) => dispatch({ type: 'SET_QTY', id, quantity }),
       clear: () => dispatch({ type: 'CLEAR' }),
     }
-  }, [items])
+  }, [stored])
 
   return <CartContext.Provider value={api}>{children}</CartContext.Provider>
 }

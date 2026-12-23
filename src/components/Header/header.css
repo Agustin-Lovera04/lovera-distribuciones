@@ -5,6 +5,7 @@
 .site-header .search-bar { flex: 1; }
 .site-nav { display: none; }
 .site-nav a { padding: 12px 14px; font-weight: 500; text-decoration: none; }
+.site-nav a { transition: color 0.2s; }
 .site-nav a:hover { color: var(--gold); }
 
 @media (min-width: 960px) {
@@ -12,3 +13,4 @@
   .site-header__brand img { height: 60px; }
   .site-nav { display: flex; }
 }
+@media (max-width: 379px) { .site-header__inner { gap: 8px; } .site-header__brand img { height: 36px; } }

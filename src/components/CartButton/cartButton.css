@@ -1,4 +1,4 @@
-.cart-button { flex: none; height: 46px; padding: 0 14px; background: var(--gold); color: var(--navy); border: 0; font-size: 16px; font-weight: 700; white-space: nowrap; }
+.cart-button { flex: none; height: 46px; padding: 0 14px; background: var(--gold); color: var(--navy); border: 0; font-size: 16px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; transition: background-color 0.2s; }
 .cart-button:hover { background: var(--gold-light); }
 .cart-button__long { display: none; }
 @media (min-width: 900px) {

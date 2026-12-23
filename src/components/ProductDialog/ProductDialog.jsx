@@ -4,6 +4,9 @@ import { CloseIcon } from '../Icons/Icons.jsx'
 import { formatPrice } from '../../utils/formatPrice.js'
 import { assetUrl } from '../../utils/assetUrl.js'
 import { getBulk, getDescription } from '../../utils/bulk.js'
+import { getLabel } from '../../utils/promoLabel.js'
+import { track } from '../../utils/track.js'
+import AlcoholNotice from '../AlcoholNotice.jsx'
 import './productDialog.css'
 
 // Detalle del producto: foto grande y descripción completa.
@@ -11,10 +14,12 @@ export default function ProductDialog({ product, onClose }) {
   const ref = useRef(null)
   useEffect(() => {
     ref.current.showModal()
-  }, [])
+    track('ver-producto', { producto: product.name })
+  }, [product])
 
   const bulk = getBulk(product)
-  const description = getDescription(product)
+  const label = getLabel(product)
+  const description = label.detail || getDescription(product)
   const soldOut = product.available === false || !product.price
 
   return (
@@ -33,7 +38,8 @@ export default function ProductDialog({ product, onClose }) {
           <img src={assetUrl(product.image)} alt={product.name} onError={(e) => (e.currentTarget.style.display = 'none')} />
         )}
         <div className="detail__body">
-          <h2 id="detail-title">{product.name}</h2>
+          <h2 id="detail-title">{label.name}</h2>
+          {label.isPromo && <p className="detail__promo">Promo semanal</p>}
           <p className="detail__price">{soldOut ? 'Sin stock' : formatPrice(product.price)}</p>
           {bulk && (
             <p className="card__bulk">
@@ -42,6 +48,7 @@ export default function ProductDialog({ product, onClose }) {
           )}
           {description && <p className="detail__text">{description}</p>}
           <Quantity product={product} />
+          {product.category === 'bebidas' && <AlcoholNotice />}
         </div>
       </div>
     </dialog>

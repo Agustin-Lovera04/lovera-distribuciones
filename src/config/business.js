@@ -22,12 +22,16 @@ export const business = {
   facebook: '',
 
   // Datos para pie de página / páginas legales.
-  // TODO(dato pendiente): completar antes de publicar. No se inventan.
+  // Se muestran en el pie, Términos, Privacidad y Arrepentimiento.
   legal: {
-    razonSocial: '', // Nombre completo del titular o razón social
-    cuit: '',
-    domicilioFiscal: '',
+    razonSocial: 'Agustin Lovera', // Nombre completo del titular o razón social
+    cuit: '23-45507271-9',
+    domicilioFiscal: 'San Lorenzo 8535',
     localidad: 'Santa Fe, Argentina',
-    emailContacto: '',
+    emailContacto: 'agustinlovera.dev@gmail.com',
+
+    // Link del QR "Data Fiscal" (Formulario 960/D) que da ARCA con clave fiscal.
+    // Al pegarlo aparece solo en el pie de página.
+    dataFiscalUrl: '',
   },
 }

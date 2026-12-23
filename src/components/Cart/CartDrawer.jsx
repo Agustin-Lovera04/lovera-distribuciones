@@ -1,18 +1,34 @@
 import { useEffect, useRef } from 'react'
-import { useCart } from '../../context/CartContext.jsx'
+import { createPortal } from 'react-dom'
+import { Link } from 'react-router-dom'
+import { findProduct, useCart } from '../../context/CartContext.jsx'
 import { formatPrice } from '../../utils/formatPrice.js'
 import { assetUrl } from '../../utils/assetUrl.js'
 import { buildWhatsAppOrderLink } from '../../utils/whatsapp.js'
-import { CloseIcon, MinusIcon, PlusIcon, TrashIcon } from '../Icons/Icons.jsx'
+import { getBulk } from '../../utils/bulk.js'
+import { getLabel } from '../../utils/promoLabel.js'
+import { track } from '../../utils/track.js'
+import { CloseIcon, MinusIcon, PlusIcon, TrashIcon, WhatsAppIcon } from '../Icons/Icons.jsx'
+import AlcoholNotice from '../AlcoholNotice.jsx'
 import './cartDrawer.css'
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])'
 
+// Cuánto falta para el precio por cantidad, o que ya está aplicado.
+function bulkHint(product, quantity) {
+  const bulk = product && getBulk(product)
+  if (!bulk) return ''
+  const missing = bulk.qty - quantity
+  if (missing > 0) return `Sumá ${missing} más y te queda a ${formatPrice(bulk.price)} c/u`
+  return `Precio por cantidad aplicado: ahorrás ${formatPrice((product.price - bulk.price) * quantity)}`
+}
+
 export default function CartDrawer({ onClose }) {
-  const { items, totalPrice, removeItem, setQuantity, clear } = useCart()
+  const { items, totalItems, totalPrice, totalSaved, removeItem, setQuantity, clear } = useCart()
   const dialogRef = useRef(null)
 
   useEffect(() => {
+    track('abrir-pedido')
     dialogRef.current?.focus()
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden' // evita scroll de fondo mientras está abierto
@@ -41,9 +57,11 @@ export default function CartDrawer({ onClose }) {
     }
   }
 
+  const hasAlcohol = items.some((item) => findProduct(item.id)?.category === 'bebidas')
   const whatsappLink = items.length > 0 ? buildWhatsAppOrderLink(items) : null
 
-  return (
+  // Se dibuja en <body> para que nada (encabezado, barra de pedido) quede por encima.
+  return createPortal(
     <div className="cart-overlay" onClick={onClose}>
       <aside
         className="cart-drawer"
@@ -73,7 +91,11 @@ export default function CartDrawer({ onClose }) {
         ) : (
           <>
             <ul className="cart-drawer__list">
-              {items.map((item) => (
+              {items.map((item) => {
+                const product = findProduct(item.id)
+                const label = getLabel(product || item)
+                const hint = bulkHint(product, item.quantity)
+                return (
                 <li key={item.id} className="cart-item">
                   <div className="cart-item__thumb">
                     {item.image && (
@@ -81,8 +103,9 @@ export default function CartDrawer({ onClose }) {
                     )}
                   </div>
                   <div className="cart-item__info">
-                    <p className="cart-item__name">{item.name}</p>
-                    <p className="cart-item__unit">{formatPrice(item.price)} c/u</p>
+                    <p className="cart-item__name">{label.name}</p>
+                    {label.detail && <p className="cart-item__detail">{label.detail}</p>}
+                    <p className="cart-item__unit">{item.unitPrice < item.price && <s>{formatPrice(item.price)}</s>} {formatPrice(item.unitPrice)} c/u</p>
                     <div className="stepper" role="group" aria-label={`Cantidad de ${item.name}`}>
                       <button
                         type="button"
@@ -102,9 +125,10 @@ export default function CartDrawer({ onClose }) {
                         <PlusIcon size={18} />
                       </button>
                     </div>
+                    {hint && <p className="cart-item__hint">{hint}</p>}
                   </div>
                   <div className="cart-item__side">
-                    <p className="cart-item__subtotal">{formatPrice(item.price * item.quantity)}</p>
+                    <p className="cart-item__subtotal">{formatPrice(item.unitPrice * item.quantity)}</p>
                     <button
                       type="button"
                       className="icon-button"
@@ -115,7 +139,8 @@ export default function CartDrawer({ onClose }) {
                     </button>
                   </div>
                 </li>
-              ))}
+                )
+              })}
             </ul>
 
             <div className="cart-drawer__foot">
@@ -123,10 +148,24 @@ export default function CartDrawer({ onClose }) {
                 <span>Total estimado</span>
                 <strong>{formatPrice(totalPrice)}</strong>
               </div>
+              {totalSaved > 0 && (
+                <p className="cart-drawer__saved">
+                  <span>Ahorro por cantidad</span>
+                  <strong>{formatPrice(totalSaved)}</strong>
+                </p>
+              )}
               <p className="cart-drawer__note">
-                Te confirmamos precio, stock y entrega por WhatsApp. Si llevás por caja o pack, te pasamos el precio con descuento.
+                Te confirmamos stock, precio final, pago y entrega por WhatsApp. Tenés 10 días corridos para <Link to="/arrepentimiento" onClick={onClose}>arrepentirte</Link>. Mirá los <Link to="/terminos" onClick={onClose}>términos</Link>.
               </p>
-              <a className="button button--block" href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              {hasAlcohol && <AlcoholNotice />}
+              <a
+                className="button button--block"
+                href={whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => track('enviar-pedido', { productos: totalItems, total: totalPrice })}
+              >
+                <WhatsAppIcon />
                 Enviar pedido por WhatsApp
               </a>
               <button type="button" className="text-button" onClick={clear}>
@@ -136,6 +175,7 @@ export default function CartDrawer({ onClose }) {
           </>
         )}
       </aside>
-    </div>
+    </div>,
+    document.body
   )
 }

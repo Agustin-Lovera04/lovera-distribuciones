@@ -7,10 +7,12 @@ import '@fontsource-variable/hanken-grotesk'
 // Animaciones de entrada
 import 'aos/dist/aos.css'
 import { loadPrices } from './data/livePrices.js'
+import { startAnalytics } from './utils/track.js'
 import './index.css'
 
 // Primero se leen los precios de la planilla y después se dibuja la web.
 async function start() {
+  startAnalytics()
   await loadPrices()
   const { default: App } = await import('./App.jsx')
   const { CartProvider } = await import('./context/CartContext.jsx')

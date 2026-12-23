@@ -43,7 +43,18 @@ Paleta y tipografías están al principio de `src/index.css` (variables `--green
 
 `src/config/business.js`: número de WhatsApp (formato `5493424076088`, sin `+` ni espacios),
 Instagram y datos legales (razón social, CUIT, domicilio, email).
-Buscá "DATO PENDIENTE" en `src/pages/` para completar las páginas legales.
+Esos datos se muestran en el pie, Términos, Privacidad y Botón de arrepentimiento.
+Para mostrar el Data Fiscal de ARCA, pegá su link en `dataFiscalUrl`.
+
+## Medir visitas y pedidos
+
+1. Creá una cuenta en https://cloud.umami.is y agregá el sitio.
+2. Pegá el "Website ID" en `src/config/analytics.js` y publicá.
+
+Se registran: `ver-producto`, `agregar-producto`, `abrir-pedido`, `enviar-pedido` (cantidad y
+total), `consultar-sin-stock`, `lista-mayorista`, `busqueda-sin-resultado`, `whatsapp-pie` e
+`instagram`. `enviar-pedido` cuenta toques en el botón, no ventas confirmadas. Solo mide el
+sitio publicado, no las pruebas en tu computadora, y solo a quien lo acepta en el aviso.
 
 ## Publicar en GitHub Pages (una sola vez)
 
@@ -78,7 +89,8 @@ Se vuelve a publicar solo en 1–2 minutos.
 - Los precios se calculan en el navegador y son solo informativos: el negocio siempre
   confirma precio y stock por WhatsApp.
 - El carrito vive en el navegador de cada visitante (localStorage).
-- No hay formularios, cookies de seguimiento ni servicios de terceros. Las tipografías
-  (Newsreader y Hanken Grotesk) están incluidas en el sitio, no se piden a Google.
-- Las páginas legales son un borrador: revisalas con un profesional antes de publicar.
+- No hay formularios ni cookies de seguimiento. Los precios se leen de una planilla de Google.
+  La medición (ver abajo) viene apagada. Las tipografías (League Gothic y Hanken Grotesk) están incluidas en el sitio, no se piden a Google.
+- Las páginas legales describen cómo funciona el sitio hoy. Revisalas con un profesional y
+  actualizalas si cambia algo.
 - Correr `npm audit` de vez en cuando.
