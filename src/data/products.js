@@ -1244,11 +1244,20 @@ export const products = [
     name: "Protector Solar NIVEA SUN Protect & Hydrate invisible Finish FPS 50",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     price: 16300, // solo número, sin $ ni puntos
-    image:
-      "/products/ProtectorSolarNIVEASUNProtect&HydrateInvisibleFinishFPS50.png",
+    image: "/products/6301-Nivea-Protect-Hydrate-Invisible-FPS50.jpg",
     description: "Pack de 3 u. $15.000 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
+  },
+  {
+    id: "6306",
+    name: "Protector Solar NIVEA SUN Protect & Bronze FPS 30",
+    category: "nivea",
+    price: 15600,
+    image: "/products/6306-Nivea-Protect-Bronze-FPS30.png",
+    description: "Pack de 3 u. $14.300 c/u",
+    available: true,
+    featured: false,
   },
     {
     id: "6310", // único, sin espacios, no lo cambies después
