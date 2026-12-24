@@ -1,0 +1,5 @@
+.utility-bar { background: var(--night); color: var(--cream); font-size: 14px; }
+.utility-bar__inner { min-height: var(--utility); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.utility-bar a { padding: 8px 0; font-weight: 600; text-underline-offset: 4px; }
+.utility-bar a:hover { color: var(--gold); }
+.utility-bar :focus-visible { outline-color: var(--gold); }

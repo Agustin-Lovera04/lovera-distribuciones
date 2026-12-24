@@ -1,0 +1,15 @@
+.cookie-banner { position: fixed; z-index: 35; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); max-width: 560px; margin: 0 0 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 8px 8px 16px; background: var(--night); color: var(--cream); border: 1px solid #2a3a5e; font-size: var(--small); line-height: 1.35; animation: notice-in 0.36s var(--ease); }
+.cookie-banner p { flex: 1 1 170px; margin: 0; }
+.cookie-banner__actions { display: flex; margin-left: auto; }
+.cookie-banner a { text-underline-offset: 3px; }
+.cookie-banner a:hover { color: var(--gold); }
+.cookie-banner button { flex: none; min-height: 44px; padding: 0 14px; background: transparent; color: var(--gold); border: 0; font-weight: 700; }
+.cookie-banner button:hover { color: var(--gold-light); }
+.cookie-banner :focus-visible { outline-color: var(--gold); outline-offset: 0; }
+/* Con productos en el pedido, deja lugar a la barra de abajo */
+.cookie-banner--raised { bottom: calc(100px + env(safe-area-inset-bottom)); }
+
+@media (max-width: 379px) { .cookie-banner { bottom: 8px; padding: 4px 4px 4px 12px; font-size: 14px; } }
+
+@keyframes notice-in { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .cookie-banner { animation: none; } }
