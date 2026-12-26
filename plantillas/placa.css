@@ -1,0 +1,10 @@
+@import url(node_modules/@fontsource/league-gothic/400.css);
+@import url(node_modules/@fontsource/hanken-grotesk/500.css);
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Hanken Grotesk';font-weight:500;color:#0B1F45;background:linear-gradient(115deg,#C6D1DE 0,#E2E8EE 48%,#F2F5F8 100%)}
+h1{position:absolute;left:60px;top:52px;font:400 250px/.88 'League Gothic';text-transform:uppercase;letter-spacing:-1px}
+h1 b{display:block;font-weight:400}
+p{position:absolute;left:66px;font-size:37px;line-height:1.34}
+.pr{position:absolute;filter:drop-shadow(46px 34px 44px #0B1F4560)}
+.lg{position:absolute;left:62px;bottom:62px;height:92px}
+.al{position:absolute;right:56px;bottom:40px;font-size:21px}
