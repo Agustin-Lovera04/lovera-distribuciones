@@ -38,6 +38,7 @@ P={
 'sc-4':pr('raid','right:100px;top:640px;height:1000px')+'<h1 style="font-size:300px">Para<b style="font-size:330px">la pieza.</b></h1><h1 style="top:660px;font-size:190px">$7.350</h1><p style="top:850px;width:470px;font-size:34px">Raid para moscas y mosquitos, 380 cc. Escribime y te armo el pedido, en Santa Fe.</p>'+LG,
 'st-laddie':pr('laddie','right:100px;top:900px;height:820px')+'<h1 style="font-size:300px;line-height:1.04">¿Cuánto<b>pagarías?</b></h1><p style="top:960px;width:480px;font-size:46px">La celeste de Islay. El precio está en el perfil.</p>'+LG+al('left:66px;right:auto;bottom:auto;top:1630px;font-size:24px'),
 'st-sc':pr('raid','right:90px;top:1020px;height:1000px')+'<h1 style="font-size:240px;line-height:1.02">¿Quién invitó<b>a los</b><b>mosquitos?</b></h1><p style="top:1120px;width:480px;font-size:46px">Espirales, Off y Raid con precio: están en el perfil.</p>'+LG,
+'st-queda-uno':pr('br','right:60px;top:900px;height:1200px')+'<h1 style="font-size:380px">Queda<b>uno.</b></h1><h1 style="top:1010px;font-size:200px">$12.500</h1><p style="top:1225px;width:470px;font-size:42px">Bronceador Nivea FPS 6, 200 ml. Lo tengo en casa: respondé y es tuyo.</p>'+LG,
 }
 os.makedirs('out',exist_ok=True)
 with sync_playwright() as p:
