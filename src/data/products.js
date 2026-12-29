@@ -1434,9 +1434,9 @@ export const products = [
     id: "6360", // único, sin espacios, no lo cambies después
     name: "Body Milk Nutritiva Piel Extra Seca 125ml",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
-    price: 4550, // solo número, sin $ ni puntos
+    price: 4600, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
-    description: "Pack de 3 u. $4.150 c/u",
+    description: "Pack de 3 u. $4.250 c/u",
     available: true, // false = muestra "Sin stock"
     featured: false, // true = aparece en "Destacados" (máximo 3)
   },
