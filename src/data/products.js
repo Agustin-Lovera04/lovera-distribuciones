@@ -4,10 +4,10 @@ export const products = [
     name: "PACK x4 Terra Andina Malbec - Promo semanal",
     category: "bebidas", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "vinos", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 14600, // solo número, sin $ ni puntos
+    price: 14000, // solo número, sin $ ni puntos
     image: "/products/TerraAndina.jpeg",
     description:
-      "Doña Paula Terra Andina Malbec 750ml - Pack de 4 u. $3.650 c/u",
+      "Doña Paula Terra Andina Malbec 750ml - Pack de 4 u. $3.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   }, 
@@ -16,10 +16,10 @@ export const products = [
     name: "PACK DE 3u. - Promo semanal",
     category: "nivea", // bebidas | powerful | croppers | nivea | sc-johnson
     subcategory: "", // solo bebidas: vinos | whisky | ron | conac | gin
-    price: 12500, // solo número, sin $ ni puntos
+    price: 13500, // solo número, sin $ ni puntos
     image: "/products/Body Milk Nutritiva Piel Extra Seca 125ml.png",
     description:
-      "Body Milk Nutritiva Piel Extra Seca 125ml - Pack de 3u. $4.167 c/u",
+      "Body Milk Nutritiva Piel Extra Seca 125ml - Pack de 3u. $4.500 c/u",
     available: true, // false = muestra "Sin stock"
     featured: true, // true = aparece en "Destacados" (máximo 3)
   },
