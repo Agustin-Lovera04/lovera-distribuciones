@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { products } from '../data/products.js'
 import { categories } from '../data/categories.js'
 import Hero from '../components/Hero/Hero.jsx'
@@ -25,7 +26,22 @@ export default function Home() {
   const [category, setCategory] = useState(null)
   const [subcategory, setSubcategory] = useState(null)
   const [sort, setSort] = useState('')
-  const [open, setOpen] = useState(null) // producto abierto en detalle
+
+  // El producto abierto va en la dirección (?producto=ID): así cada uno tiene
+  // su link para compartir y el botón "atrás" del celular cierra el detalle.
+  const [params] = useSearchParams()
+  const location = useLocation()
+  const navigate = useNavigate()
+  const open = products.find((p) => p.id === params.get('producto'))
+
+  function openProduct(product) {
+    navigate(`/?producto=${product.id}`, { state: { fromCatalog: true } })
+  }
+
+  function closeProduct() {
+    if (location.state?.fromCatalog) navigate(-1)
+    else navigate('/', { replace: true }) // entró directo por el link
+  }
 
   const visible = useMemo(() => {
     const words = normalizeText(search).split(/\s+/).filter(Boolean)
@@ -104,7 +120,7 @@ export default function Home() {
         <ul className={`grid best__list ${best.length % 4 !== 0 && best.length % 3 === 0 ? 'best__list--thirds' : ''}`}>
           {best.map((product) => (
             <li key={product.id}>
-              <ProductCard product={product} onOpen={setOpen} />
+              <ProductCard product={product} onOpen={openProduct} />
             </li>
           ))}
         </ul>
@@ -120,13 +136,13 @@ export default function Home() {
         onSubcategory={changeSubcategory}
         onSort={setSort}
         onReset={() => changeCategory(null)}
-        onOpen={setOpen}
+        onOpen={openProduct}
       />
 
       <DayNight onSearch={searchFor} />
       <Trade />
 
-      {open && <ProductDialog product={open} onClose={() => setOpen(null)} />}
+      {open && <ProductDialog product={open} onClose={closeProduct} />}
     </>
   )
 }

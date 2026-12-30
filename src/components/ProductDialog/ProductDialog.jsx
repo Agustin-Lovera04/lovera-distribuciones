@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import Quantity from '../Quantity.jsx'
+import ShareButton from '../ShareButton/ShareButton.jsx'
 import { CloseIcon } from '../Icons/Icons.jsx'
 import { formatPrice } from '../../utils/formatPrice.js'
 import { assetUrl } from '../../utils/assetUrl.js'
@@ -48,6 +49,7 @@ export default function ProductDialog({ product, onClose }) {
           )}
           {description && <p className="detail__text">{description}</p>}
           <Quantity product={product} />
+          <ShareButton product={product} title={label.name} />
           {product.category === 'bebidas' && <AlcoholNotice />}
         </div>
       </div>

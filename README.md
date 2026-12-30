@@ -34,6 +34,13 @@ Las fotos van en `public/products/`. Mejor todas cuadradas y con fondo blanco o 
 Marcá 2 o 3 productos con `featured: true` para activar la sección "Destacados", que se
 muestra recién cuando hay productos marcados.
 
+## Compartir un producto
+
+Al abrir un producto aparece "Compartir producto": en el celular abre el menú para mandarlo
+por WhatsApp y en la computadora copia el link (`.../p/ID/`). Las páginas con la foto y el
+nombre para la vista previa se crean solas al publicar (`scripts/share-pages.mjs`). Si cambiás
+el `id` de un producto, los links que ya mandaste dejan de abrirlo y llevan al catálogo.
+
 ## Cambiar el look
 
 Paleta y tipografías están al principio de `src/index.css` (variables `--green`, `--ground`,
@@ -51,7 +58,7 @@ Para mostrar el Data Fiscal de ARCA, pegá su link en `dataFiscalUrl`.
 1. Creá una cuenta en https://cloud.umami.is y agregá el sitio.
 2. Pegá el "Website ID" en `src/config/analytics.js` y publicá.
 
-Se registran: `ver-producto`, `agregar-producto`, `abrir-pedido`, `enviar-pedido` (cantidad y
+Se registran: `ver-producto`, `compartir-producto`, `agregar-producto`, `abrir-pedido`, `enviar-pedido` (cantidad y
 total), `consultar-sin-stock`, `lista-mayorista`, `busqueda-sin-resultado`, `whatsapp-pie` e
 `instagram`. `enviar-pedido` cuenta toques en el botón, no ventas confirmadas. Solo mide el
 sitio publicado, no las pruebas en tu computadora, y solo a quien lo acepta en el aviso.
