@@ -62,6 +62,14 @@ export const TrashIcon = (p) => (
   </Svg>
 )
 
+export const ShareIcon = (p) => (
+  <Svg {...p}>
+    <path d="M12 15V3" />
+    <path d="m7 8 5-5 5 5" />
+    <path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" />
+  </Svg>
+)
+
 export const SearchIcon = (p) => (
   <Svg {...p}>
     <circle cx="11" cy="11" r="8" />
